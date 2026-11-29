@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-29T15:34:49Z",
+  "revision": "20261129T153449Z-00c6cacb61337a43",
+  "feeds": [
+    {
+      "scope": "全部平台",
+      "slug": "all",
+      "json": "feeds/all.json",
+      "rss": "feeds/all.xml",
+      "atom": "feeds/all.atom"
+    },
+    {
+      "scope": "云平台",
+      "slug": "category-cloud",
+      "json": "feeds/category-cloud.json",
+      "rss": "feeds/category-cloud.xml",
+      "atom": "feeds/category-cloud.atom"
+    },
+    {
+      "scope": "AI 服务",
+      "slug": "category-ai",
+      "json": "feeds/category-ai.json",
+      "rss": "feeds/category-ai.xml",
+      "atom": "feeds/category-ai.atom"
+    },
+    {
+      "scope": "开发工具",
+      "slug": "category-devtool",
+      "json": "feeds/category-devtool.json",
+      "rss": "feeds/category-devtool.xml",
+      "atom": "feeds/category-devtool.atom"
+    },
+    {
+      "scope": "通信与协作",
+      "slug": "category-communication",
+      "json": "feeds/category-communication.json",
+      "rss": "feeds/category-communication.xml",
+      "atom": "feeds/category-communication.atom"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>StatePage · 全部平台</title>
+  <id>https://debug-zhang.github.io/statepage/全部平台</id>
+  <updated>2026-11-29T14:55:46Z</updated>
+  <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+  <author><name>StatePage</name></author>
+  <entry>
+    <title>Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</title>
+    <id>twilio:q0wmp98qd05h</id>
+    <updated>2026-11-29T14:55:46Z</updated>
+    <link rel="alternate" href="https://stspg.io/tbsjgc4grpsw"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] identified · Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from Twilio to MTN Yemen</title>
+    <id>twilio:028bbnwt1p52</id>
+    <updated>2026-11-29T06:48:51Z</updated>
+    <link rel="alternate" href="https://stspg.io/8gnhykvbr6sg"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] identified · Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia</title>
+    <id>twilio:5zr9yh0c6f8g</id>
+    <updated>2026-11-29T03:53:38Z</updated>
+    <link rel="alternate" href="https://stspg.io/kckjlns5dw48"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Claude for Microsoft 365 add-in missing for some users</title>
+    <id>anthropic:3vbyqgnswwxq</id>
+    <updated>2026-11-27T19:48:22Z</updated>
+    <link rel="alternate" href="https://stspg.io/ffdq2qfv8frk"/>
+    <category term="Anthropic (Claude)"/>
+    <summary>[Anthropic (Claude)] monitoring · Our upstream provider has applied a mitigation for the issue that caused the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account, and we are monitoring for recovery. If Claude is still missing, try adding it again from Microsoft Marketplace, or use the web versions of Excel, Word, and PowerPoint at office.com, where Claude remains available for many users. We will provide another update as soon as possible.</summary>
+  </entry>
+  <entry>
+    <title>Black Friday and Cyber Monday (November 27–30, 2026)</title>
+    <id>twilio:yd4mkydzk7dt</id>
+    <updated>2026-11-27T13:00:40Z</updated>
+    <link rel="alternate" href="https://stspg.io/v1kl9d0j12hb"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] investigating · Due to expected high traffic on US mobile networks during Black Friday and Cyber Monday (November 27–30, 2026), you may experience temporary SMS and MMS delivery delays. Please visit our Help Center for additional information at Twilio Help Center: https://help.twilio.com/articles/58869431409947-Advisory-Potential-Message-Delays-During-Black-Friday-Cyber-Monday-2026.</summary>
+  </entry>
+  <entry>
+    <title>Network maintenance in LHR</title>
+    <id>flyio:01M8D4WPHDX80K71KJC2KKDPX1</id>
+    <updated>2026-11-27T00:01:12Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <category term="Fly.io"/>
+    <summary>[Fly.io] scheduled · An upstream provider is performing network maintenance on a subset of hosts in LHR on 2026-12-05 from 03:00 to 05:00 UTC. A loss of connectivity for 5 minutes for apps on affected hosts is expected within the maintenance window.</summary>
+  </entry>
+  <entry>
+    <title>Network maintenance in DFW</title>
+    <id>flyio:01M8D4S3R0KN46HMR4FFHESHRY</id>
+    <updated>2026-11-26T23:59:14Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <category term="Fly.io"/>
+    <summary>[Fly.io] scheduled · An upstream provider is performing network maintenance on a subset of hosts in DFW on 2026-12-03 from 10:00 to 12:00 UTC (04:00 to 06:00 local time). A loss of connectivity for 5 minutes for apps on affected hosts is expected within the maintenance window.</summary>
+  </entry>
+  <entry>
+    <title>Scheduled maintenance: Shared Pooler (Supavisor), ap-south-1</title>
+    <id>supabase:01M8AXJNMXQMPJYXTS8TQRTSKN</id>
+    <updated>2026-11-26T03:14:54Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <category term="Supabase"/>
+    <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the ap-south-1 region on Thursday, December 10, from 11:00 to 13:00 UTC.
+
+During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
+
+Direct database connections and the Dedicated Pooler are not affected</summary>
+  </entry>
+  <entry>
+    <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-north-1</title>
+    <id>supabase:01M85Y2NGV5PRYDSGPV90QJ3BM</id>
+    <updated>2026-11-24T04:47:26Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <category term="Supabase"/>
+    <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-north-1 region on Tuesday, December 8, from 13:00 to 15:00 UTC.
+
+During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
+
+Direct database connections and the Dedicated Pooler are not affected.</summary>
+  </entry>
+  <entry>
+    <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-west-3</title>
+    <id>supabase:01M85MEFQYHD9K46JB4P6V64Q9</id>
+    <updated>2026-11-24T01:59:08Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <category term="Supabase"/>
+    <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-west-3 region on Wednesday, December 9, from 15:00 to 17:00 UTC.
+
+During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
+
+Direct database connections and the Dedicated Pooler are not affected</summary>
+  </entry>
+  <entry>
+    <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-west-2</title>
+    <id>supabase:01M85M9GFT3B2EQXS8XZK8229E</id>
+    <updated>2026-11-24T01:56:25Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <category term="Supabase"/>
+    <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-west-2 region on Wednesday, December 9, from 13:00 to 15:00 UTC.
+
+During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
+
+Direct database connections and the Dedicated Pooler are not affected.</summary>
+  </entry>
+  <entry>
+    <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-central-2</title>
+    <id>supabase:01M7AHYK73ZAAYG8CSRJBMDTWH</id>
+    <updated>2026-11-13T13:36:00Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <category term="Supabase"/>
+    <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-central-2 region on Monday, November 30, from 13:00 to 15:00 UTC.
+
+During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
+
+Direct database connections and the Dedicated Pooler are not affected.</summary>
+  </entry>
+  <entry>
+    <title>Changes to Cloudflare Workers are not producing Event Subscription events</title>
+    <id>cloudflare:0ocqieaifg7h</id>
+    <updated>2026-11-11T05:05:06Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] identified · The issue has been identified and a fix is being implemented.</summary>
+  </entry>
+  <entry>
+    <title>Russia SMS Carrier Maintenance - Tele2</title>
+    <id>twilio:1843shy1mtt7</id>
+    <updated>2026-11-02T20:01:08Z</updated>
+    <link rel="alternate" href="https://stspg.io/wlfdmphtfk8f"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+</feed>

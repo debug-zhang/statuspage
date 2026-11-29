@@ -1,0 +1,75 @@
+name: collect
+
+# 定时采集各厂商官方状态源，更新 data 分支并重新发布 Pages。
+# 5 分钟是 GitHub 允许的最小粒度；这里用 10 分钟，配合前端 60 秒检查快照。
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: statepage-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 恢复上一轮 data 分支
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch origin data --depth=1
+            rm -rf data
+            mkdir -p data
+            git archive origin/data | tar -x -C data
+            echo "已恢复 data 分支"
+          else
+            echo "data 分支尚不存在，使用仓库内的种子数据"
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 采集
+        run: python3 -m collector --root .
+
+      - name: 构建站点
+        run: python3 scripts/build_site.py
+
+      - name: 归档 data 分支（单提交 force push，避免仓库膨胀）
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          REV=$(python3 -c "import json;print(json.load(open('data/index.json'))['revision'])")
+          rm -rf /tmp/statepage-data && mkdir -p /tmp/statepage-data
+          cp -R data/. /tmp/statepage-data/
+          cd /tmp/statepage-data
+          git init -q -b data
+          git config user.name "statepage-bot"
+          git config user.email "statepage-bot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "data: ${REV}"
+          git push --force \
+            "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-29T15:34:49Z",
+  "revision": "20261129T153449Z-00c6cacb61337a43",
+  "site": "StatePage",
+  "scope": "通信与协作",
+  "items": [
+    {
+      "id": "twilio:q0wmp98qd05h",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+      "impact": "minor",
+      "status": "identified",
+      "started_at": "2026-11-02T05:41:31Z",
+      "updated_at": "2026-11-29T14:55:46Z",
+      "url": "https://stspg.io/tbsjgc4grpsw",
+      "summary": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+      "id": "twilio:028bbnwt1p52",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to MTN Yemen",
+      "impact": "minor",
+      "status": "identified",
+      "started_at": "2026-11-28T15:30:21Z",
+      "updated_at": "2026-11-29T06:48:51Z",
+      "url": "https://stspg.io/8gnhykvbr6sg",
+      "summary": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
+    {
+      "id": "twilio:5zr9yh0c6f8g",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "impact": "minor",
+      "status": "monitoring",
+      "started_at": "2026-11-18T15:56:21Z",
+      "updated_at": "2026-11-29T03:53:38Z",
+      "url": "https://stspg.io/kckjlns5dw48",
+      "summary": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+      "id": "twilio:yd4mkydzk7dt",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Black Friday and Cyber Monday (November 27–30, 2026)",
+      "impact": "none",
+      "status": "investigating",
+      "started_at": "2026-11-27T13:00:40Z",
+      "updated_at": "2026-11-27T13:00:40Z",
+      "url": "https://stspg.io/v1kl9d0j12hb",
+      "summary": "Due to expected high traffic on US mobile networks during Black Friday and Cyber Monday (November 27–30, 2026), you may experience temporary SMS and MMS delivery delays. Please visit our Help Center for additional information at Twilio Help Center: https://help.twilio.com/articles/58869431409947-Advisory-Potential-Message-Delays-During-Black-Friday-Cyber-Monday-2026."
+    },
+    {
+      "id": "twilio:1843shy1mtt7",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Russia SMS Carrier Maintenance - Tele2",
+      "impact": "maintenance",
+      "status": "in_progress",
+      "started_at": "2026-11-02T20:00:00Z",
+      "updated_at": "2026-11-02T20:01:08Z",
+      "url": "https://stspg.io/wlfdmphtfk8f",
+      "summary": "Scheduled maintenance is currently in progress. We will provide updates as necessary."
+    }
+  ]
+}

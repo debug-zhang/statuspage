@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "days": {
+    "2026-11-29": {
+      "cloudflare": {
+        "samples": 4,
+        "counts": {
+          "degraded": 4
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "digitalocean": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "flyio": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "azure": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "gcloud": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "aliyun": {
+        "samples": 3,
+        "counts": {
+          "blocked": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "tencent": {
+        "samples": 3,
+        "counts": {
+          "blocked": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "openai": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "anthropic": {
+        "samples": 4,
+        "counts": {
+          "degraded": 4
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "deepseek": {
+        "samples": 3,
+        "counts": {
+          "blocked": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "minimax": {
+        "samples": 3,
+        "counts": {
+          "blocked": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "github": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "npm": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "vercel": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "netlify": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "render": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "circleci": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "sentry": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "atlassian": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "supabase": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "mongodb": {
+        "samples": 4,
+        "counts": {
+          "major_outage": 2,
+          "operational": 2
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "twilio": {
+        "samples": 4,
+        "counts": {
+          "degraded": 4
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "slack": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      },
+      "discord": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-29T15:31:52Z",
+        "last_at": "2026-11-29T15:34:49Z"
+      }
+    }
+  },
+  "updated_at": "2026-11-29T15:34:49Z"
+}

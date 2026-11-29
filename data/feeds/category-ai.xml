@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>StatePage · AI 服务</title>
+    <link>https://debug-zhang.github.io/statepage</link>
+    <description>各厂商官方 Status Page 事件聚合</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sun, 29 Nov 2026 15:34:49 +0000</lastBuildDate>
+    <item>
+      <title>Claude for Microsoft 365 add-in missing for some users</title>
+      <link>https://stspg.io/ffdq2qfv8frk</link>
+      <guid isPermaLink="false">anthropic:3vbyqgnswwxq</guid>
+      <pubDate>Tue, 24 Nov 2026 00:10:40 +0000</pubDate>
+      <category>Anthropic (Claude)</category>
+      <description>[Anthropic (Claude)] monitoring · Our upstream provider has applied a mitigation for the issue that caused the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account, and we are monitoring for recovery. If Claude is still missing, try adding it again from Microsoft Marketplace, or use the web versions of Excel, Word, and PowerPoint at office.com, where Claude remains available for many users. We will provide another update as soon as possible.</description>
+    </item>
+  </channel>
+</rss>

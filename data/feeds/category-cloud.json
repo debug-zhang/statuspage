@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-29T15:34:49Z",
+  "revision": "20261129T153449Z-00c6cacb61337a43",
+  "site": "StatePage",
+  "scope": "云平台",
+  "items": [
+    {
+      "id": "flyio:01M8D4WPHDX80K71KJC2KKDPX1",
+      "platform": "flyio",
+      "platform_name": "Fly.io",
+      "title": "Network maintenance in LHR",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-27T00:01:12Z",
+      "updated_at": "2026-11-27T00:01:12Z",
+      "url": "",
+      "summary": "An upstream provider is performing network maintenance on a subset of hosts in LHR on 2026-12-05 from 03:00 to 05:00 UTC. A loss of connectivity for 5 minutes for apps on affected hosts is expected within the maintenance window."
+    },
+    {
+      "id": "flyio:01M8D4S3R0KN46HMR4FFHESHRY",
+      "platform": "flyio",
+      "platform_name": "Fly.io",
+      "title": "Network maintenance in DFW",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-26T23:59:14Z",
+      "updated_at": "2026-11-26T23:59:14Z",
+      "url": "",
+      "summary": "An upstream provider is performing network maintenance on a subset of hosts in DFW on 2026-12-03 from 10:00 to 12:00 UTC (04:00 to 06:00 local time). A loss of connectivity for 5 minutes for apps on affected hosts is expected within the maintenance window."
+    },
+    {
+      "id": "cloudflare:0ocqieaifg7h",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "impact": "minor",
+      "status": "identified",
+      "started_at": "2026-11-10T01:53:58Z",
+      "updated_at": "2026-11-11T05:05:06Z",
+      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
+      "summary": "The issue has been identified and a fix is being implemented."
+    }
+  ]
+}

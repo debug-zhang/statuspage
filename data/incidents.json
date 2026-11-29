@@ -1,0 +1,1485 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-29T15:34:49Z",
+  "incidents": [
+    {
+      "id": "twilio:q0wmp98qd05h",
+      "title": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+      "impact": "minor",
+      "status": "identified",
+      "started_at": "2026-11-02T05:41:31Z",
+      "updated_at": "2026-11-29T14:55:46Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/tbsjgc4grpsw",
+      "updates": [
+        {
+          "at": "2026-11-22T14:32:13Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-23T14:40:11Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-24T14:40:33Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-25T14:40:56Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-26T14:41:38Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-27T14:42:36Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-28T14:55:16Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-29T14:55:46Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:028bbnwt1p52",
+      "title": "SMS Delivery Delays from Twilio to MTN Yemen",
+      "impact": "minor",
+      "status": "identified",
+      "started_at": "2026-11-28T15:30:21Z",
+      "updated_at": "2026-11-29T06:48:51Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/8gnhykvbr6sg",
+      "updates": [
+        {
+          "at": "2026-11-28T15:30:21Z",
+          "status": "investigating",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-28T15:34:09Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-28T16:34:58Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-28T18:35:27Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-28T22:35:57Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-29T06:48:51Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:5zr9yh0c6f8g",
+      "title": "Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "impact": "minor",
+      "status": "monitoring",
+      "started_at": "2026-11-18T15:56:21Z",
+      "updated_at": "2026-11-29T03:53:38Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/kckjlns5dw48",
+      "updates": [
+        {
+          "at": "2026-11-24T21:31:48Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call silent and one-way audio from network subscribers in Colombia to a subset of Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-25T21:32:22Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing silent and one-way audio for voice calls from network subscribers in Colombia to a subset of Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-26T21:35:32Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-26T23:36:04Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-27T03:36:30Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-27T11:43:05Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-28T03:43:31Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-29T03:53:38Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "anthropic:3vbyqgnswwxq",
+      "title": "Claude for Microsoft 365 add-in missing for some users",
+      "impact": "major",
+      "status": "monitoring",
+      "started_at": "2026-11-24T00:10:40Z",
+      "updated_at": "2026-11-27T19:48:22Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/ffdq2qfv8frk",
+      "updates": [
+        {
+          "at": "2026-11-24T00:10:40Z",
+          "status": "investigating",
+          "body": "We are investigating an issue causing the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account. Work and school accounts do not appear affected, and Claude's other apps are unaffected. We will provide an update as soon as possible."
+        },
+        {
+          "at": "2026-11-24T01:31:04Z",
+          "status": "investigating",
+          "body": "We are continuing to investigate an issue causing the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account. In the meantime, we recommend using the web versions of Excel, Word, and PowerPoint at office.com, where Claude remains available for many users. Work and school accounts do not appear affected. We will provide another update as soon as possible."
+        },
+        {
+          "at": "2026-11-25T20:21:12Z",
+          "status": "identified",
+          "body": "We have identified an issue with an upstream provider that is causing the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account. We are in contact with them. In the meantime, we recommend using the web versions of Excel, Word, and PowerPoint at office.com, where Claude remains available for many users. We will provide another update as soon as possible."
+        },
+        {
+          "at": "2026-11-27T19:48:22Z",
+          "status": "monitoring",
+          "body": "Our upstream provider has applied a mitigation for the issue that caused the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account, and we are monitoring for recovery. If Claude is still missing, try adding it again from Microsoft Marketplace, or use the web versions of Excel, Word, and PowerPoint at office.com, where Claude remains available for many users. We will provide another update as soon as possible."
+        }
+      ],
+      "platform": "anthropic",
+      "platform_name": "Anthropic (Claude)"
+    },
+    {
+      "id": "twilio:yd4mkydzk7dt",
+      "title": "Black Friday and Cyber Monday (November 27–30, 2026)",
+      "impact": "none",
+      "status": "investigating",
+      "started_at": "2026-11-27T13:00:40Z",
+      "updated_at": "2026-11-27T13:00:40Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/v1kl9d0j12hb",
+      "updates": [
+        {
+          "at": "2026-11-27T13:00:40Z",
+          "status": "investigating",
+          "body": "Due to expected high traffic on US mobile networks during Black Friday and Cyber Monday (November 27–30, 2026), you may experience temporary SMS and MMS delivery delays. Please visit our Help Center for additional information at Twilio Help Center: https://help.twilio.com/articles/58869431409947-Advisory-Potential-Message-Delays-During-Black-Friday-Cyber-Monday-2026."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "flyio:01M8D4WPHDX80K71KJC2KKDPX1",
+      "title": "Network maintenance in LHR",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-27T00:01:12Z",
+      "updated_at": "2026-11-27T00:01:12Z",
+      "resolved_at": null,
+      "url": "",
+      "updates": [
+        {
+          "at": "2026-11-27T00:01:12Z",
+          "status": "investigating",
+          "body": "An upstream provider is performing network maintenance on a subset of hosts in LHR on 2026-12-05 from 03:00 to 05:00 UTC. A loss of connectivity for 5 minutes for apps on affected hosts is expected within the maintenance window."
+        }
+      ],
+      "platform": "flyio",
+      "platform_name": "Fly.io"
+    },
+    {
+      "id": "flyio:01M8D4S3R0KN46HMR4FFHESHRY",
+      "title": "Network maintenance in DFW",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-26T23:59:14Z",
+      "updated_at": "2026-11-26T23:59:14Z",
+      "resolved_at": null,
+      "url": "",
+      "updates": [
+        {
+          "at": "2026-11-26T23:59:14Z",
+          "status": "investigating",
+          "body": "An upstream provider is performing network maintenance on a subset of hosts in DFW on 2026-12-03 from 10:00 to 12:00 UTC (04:00 to 06:00 local time). A loss of connectivity for 5 minutes for apps on affected hosts is expected within the maintenance window."
+        }
+      ],
+      "platform": "flyio",
+      "platform_name": "Fly.io"
+    },
+    {
+      "id": "supabase:01M8AXJNMXQMPJYXTS8TQRTSKN",
+      "title": "Scheduled maintenance: Shared Pooler (Supavisor), ap-south-1",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-26T03:14:54Z",
+      "updated_at": "2026-11-26T03:14:54Z",
+      "resolved_at": null,
+      "url": "",
+      "updates": [
+        {
+          "at": "2026-11-26T03:14:54Z",
+          "status": "investigating",
+          "body": "We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the ap-south-1 region on Thursday, December 10, from 11:00 to 13:00 UTC.\n\nDuring the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.\n\nDirect database connections and the Dedicated Pooler are not affected"
+        }
+      ],
+      "platform": "supabase",
+      "platform_name": "Supabase"
+    },
+    {
+      "id": "supabase:01M85Y2NGV5PRYDSGPV90QJ3BM",
+      "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-north-1",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-24T04:47:26Z",
+      "updated_at": "2026-11-24T04:47:26Z",
+      "resolved_at": null,
+      "url": "",
+      "updates": [
+        {
+          "at": "2026-11-24T04:47:26Z",
+          "status": "investigating",
+          "body": "We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-north-1 region on Tuesday, December 8, from 13:00 to 15:00 UTC.\n\nDuring the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.\n\nDirect database connections and the Dedicated Pooler are not affected."
+        }
+      ],
+      "platform": "supabase",
+      "platform_name": "Supabase"
+    },
+    {
+      "id": "supabase:01M85MEFQYHD9K46JB4P6V64Q9",
+      "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-west-3",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-24T01:59:08Z",
+      "updated_at": "2026-11-24T01:59:08Z",
+      "resolved_at": null,
+      "url": "",
+      "updates": [
+        {
+          "at": "2026-11-24T01:59:08Z",
+          "status": "investigating",
+          "body": "We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-west-3 region on Wednesday, December 9, from 15:00 to 17:00 UTC.\n\nDuring the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.\n\nDirect database connections and the Dedicated Pooler are not affected"
+        }
+      ],
+      "platform": "supabase",
+      "platform_name": "Supabase"
+    },
+    {
+      "id": "supabase:01M85M9GFT3B2EQXS8XZK8229E",
+      "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-west-2",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-24T01:56:25Z",
+      "updated_at": "2026-11-24T01:56:25Z",
+      "resolved_at": null,
+      "url": "",
+      "updates": [
+        {
+          "at": "2026-11-24T01:56:25Z",
+          "status": "investigating",
+          "body": "We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-west-2 region on Wednesday, December 9, from 13:00 to 15:00 UTC.\n\nDuring the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.\n\nDirect database connections and the Dedicated Pooler are not affected."
+        }
+      ],
+      "platform": "supabase",
+      "platform_name": "Supabase"
+    },
+    {
+      "id": "supabase:01M7AHYK73ZAAYG8CSRJBMDTWH",
+      "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-central-2",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-13T13:36:00Z",
+      "updated_at": "2026-11-13T13:36:00Z",
+      "resolved_at": null,
+      "url": "",
+      "updates": [
+        {
+          "at": "2026-11-13T13:36:00Z",
+          "status": "investigating",
+          "body": "We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-central-2 region on Monday, November 30, from 13:00 to 15:00 UTC.\n\nDuring the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.\n\nDirect database connections and the Dedicated Pooler are not affected."
+        }
+      ],
+      "platform": "supabase",
+      "platform_name": "Supabase"
+    },
+    {
+      "id": "cloudflare:0ocqieaifg7h",
+      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "impact": "minor",
+      "status": "identified",
+      "started_at": "2026-11-10T01:53:58Z",
+      "updated_at": "2026-11-11T05:05:06Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
+      "updates": [
+        {
+          "at": "2026-11-10T01:53:58Z",
+          "status": "investigating",
+          "body": "Changes to Cloudflare Workers are temporarily not producing Event Subscription events. We have intentionally disabled this feature due to an on-going issue. We are actively working to restore it, but this, regrettably, may take a while. Changes to Workers themselves are working normally. Already deployed Workers are entirely unaffected."
+        },
+        {
+          "at": "2026-11-11T05:05:06Z",
+          "status": "identified",
+          "body": "The issue has been identified and a fix is being implemented."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "twilio:1843shy1mtt7",
+      "title": "Russia SMS Carrier Maintenance - Tele2",
+      "impact": "maintenance",
+      "status": "in_progress",
+      "started_at": "2026-11-02T20:00:00Z",
+      "updated_at": "2026-11-02T20:01:08Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/wlfdmphtfk8f",
+      "updates": [
+        {
+          "at": "2026-11-02T11:45:23Z",
+          "status": "scheduled",
+          "body": "<p>The Tele2 network in Russia is conducting a series of planned maintenances from 02 November 2026 at 12:00 PST until 30 November 2026 at 16:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Tele2 Belgium handsets.<br><br>Note, the maintenance will be carried out on each of the following dates and times:<br><br>02 November 2026 at 12:00 PST until 02 November 2026 at 16:00 PST<br>09 November 2026 at 12:00 PST until 09 November 2026 at 16:00 PST<br>11 November 2026 at 12:00 PST until 11 November 2026 at 16:00 PST<br>16 November 2026 at 12:00 PST until 16 November 2026 at 16:00 PST<br>18 November 2026 at 12:00 PST until 18 November 2026 at 16:00 PST<br>23 November 2026 at 12:00 PST until 23 November 2026 at 16:00 PST<br>25 November 2026 at 12:00 PST until 25 November 2026 at 16:00 PST<br>30 November 2026 at 12:00 PST until 30 November 2026 at 16:00 PST<br><br>We are aware of the short notice and are working with our Carrier Partners to provide earlier notification where possible.</p>"
+        },
+        {
+          "at": "2026-11-02T19:00:47Z",
+          "status": "scheduled",
+          "body": "Maintenance will begin as scheduled in 60 minutes."
+        },
+        {
+          "at": "2026-11-02T20:01:08Z",
+          "status": "in_progress",
+          "body": "Scheduled maintenance is currently in progress. We will provide updates as necessary."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "mongodb:yhvvsfvwyf1h",
+      "title": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
+      "impact": "major",
+      "status": "monitoring",
+      "started_at": "2026-09-03T16:44:43Z",
+      "updated_at": "2026-09-03T16:47:21Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/jwd31x8yx3q5",
+      "updates": [
+        {
+          "at": "2026-09-03T16:44:43Z",
+          "status": "monitoring",
+          "body": "Please follow <a href=\"https://status.mongodb.com/incidents/7g5qmxgkc2y4\">the original status post</a> for updates on AWS me-central-1 and AWS me-south-1 issues."
+        },
+        {
+          "at": "2026-09-03T16:47:21Z",
+          "status": "monitoring",
+          "body": "We are continuing to monitor for any further issues."
+        }
+      ],
+      "platform": "mongodb",
+      "platform_name": "MongoDB Atlas"
+    },
+    {
+      "id": "twilio:zcgwh45sx2hh",
+      "title": "Russia SMS Carrier Maintenance - MegaFon",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T20:00:00Z",
+      "updated_at": "2026-11-29T10:57:04Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/8yzxq6jdsl71",
+      "updates": [
+        {
+          "at": "2026-11-29T10:57:04Z",
+          "status": "scheduled",
+          "body": "<p>The MegaFon network in Russia is conducting a planned maintenance from 03 December 2026 at 12:00 PST until 03 December 2026 at 16:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to MegaFon Russia handsets.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:819zg9fz88c8",
+      "title": "Russia SMS Carrier Maintenance - MegaFon",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T20:00:00Z",
+      "updated_at": "2026-11-29T10:56:49Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/psnqtj6cphx3",
+      "updates": [
+        {
+          "at": "2026-11-29T10:56:49Z",
+          "status": "scheduled",
+          "body": "<p>The MegaFon network in Russia is conducting a planned maintenance from 01 December 2026 at 12:00 PST until 01 December 2026 at 16:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to MegaFon Russia handsets.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "cloudflare:h23ef3f8088k",
+      "title": "BNA (Nashville) on 2026-12-03",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T09:00:00Z",
+      "updated_at": "2026-11-28T21:05:46Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/h23ef3f8088k",
+      "updates": [
+        {
+          "at": "2026-11-28T21:05:46Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in BNA (Nashville) datacenter on 2026-12-03 between 09:00 and 15:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "twilio:w3qn6yylpn79",
+      "title": "United Kingdom Account Security Carrier Partner Maintenance - Vodafone",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-29T21:00:00Z",
+      "updated_at": "2026-11-28T14:42:55Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/pzz99hgb1mrk",
+      "updates": [
+        {
+          "at": "2026-11-28T14:42:55Z",
+          "status": "scheduled",
+          "body": "<p>Our carrier partner Vodafone United Kingdom is conducting a planned maintenance from 29 November 2026 at 13:00 PST until 29 November 2026 at 18:40 PST. During the maintenance window, there could be intermittent API request failures for Vodafone United Kingdom customers.<br><br>Impacted Products: Verify Silent Network Auth, Lookup Identity Match, Lookup SIM Swap, Legacy Identity MatchAndAttributes</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "cloudflare:fkduf0icbw1h",
+      "title": "DUB (Dublin) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T05:00:00Z",
+      "updated_at": "2026-11-27T19:52:06Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/fkduf0icbw1h",
+      "updates": [
+        {
+          "at": "2026-11-27T19:52:06Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in DUB (Dublin) datacenter on 2026-12-02 between 05:00 and 22:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:3zp9qkrb2btb",
+      "title": "DTW (Detroit) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T07:00:00Z",
+      "updated_at": "2026-11-27T19:40:46Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/3zp9qkrb2btb",
+      "updates": [
+        {
+          "at": "2026-11-27T19:40:46Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in DTW (Detroit) datacenter on 2026-12-01 between 07:00 and 13:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:zfi1rom15m2b",
+      "title": "SMF (Sacramento) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T09:00:00Z",
+      "updated_at": "2026-11-27T19:29:36Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/zfi1rom15m2b",
+      "updates": [
+        {
+          "at": "2026-11-27T19:29:36Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in SMF (Sacramento) datacenter on 2026-12-01 between 09:00 and 15:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "twilio:x7v1bg2w605v",
+      "title": "Indonesia SMS Carrier Maintenance - XL Axiata",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T17:00:00Z",
+      "updated_at": "2026-11-27T09:00:36Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/d3blgn6vzwr0",
+      "updates": [
+        {
+          "at": "2026-11-27T09:00:36Z",
+          "status": "scheduled",
+          "body": "<p>The XL Axiata network in Indonesia is conducting a planned maintenance from 01 December 2026 at 09:00 PST until 01 December 2026 at 12:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to XL Axiata Indonesia handsets.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:l590qy77wgbs",
+      "title": "Japan SMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-15T14:00:00Z",
+      "updated_at": "2026-11-27T09:00:24Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/3tgjz04k26qn",
+      "updates": [
+        {
+          "at": "2026-11-27T09:00:24Z",
+          "status": "scheduled",
+          "body": "<p>Our SMS carrier partner in Japan is conducting a planned maintenance from 15 December 2026 at 06:00 PST until 15 December 2026 at 07:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to NTT docomo Japan handsets.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:618dkh1x1920",
+      "title": "Australia Voice Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T11:00:00Z",
+      "updated_at": "2026-11-27T05:26:50Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/r59vjgl9xywf",
+      "updates": [
+        {
+          "at": "2026-11-27T05:26:50Z",
+          "status": "scheduled",
+          "body": "<p>Our Voice carrier partner in Australia is conducting a planned maintenance from 03 December 2026 at 03:00 PST until 03 December 2026 at 03:45 PST. During the maintenance window, there could be intermittent call disconnects or call failures from and to Twilio Australia phone numbers.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "cloudflare:4lkl20ufn3l5",
+      "title": "NRT (Tokyo) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T16:00:00Z",
+      "updated_at": "2026-11-27T03:08:47Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/4lkl20ufn3l5",
+      "updates": [
+        {
+          "at": "2026-11-20T02:47:25Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in NRT (Tokyo) datacenter on 2026-12-02 between 16:00 and 23:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "twilio:bj6b7c4xlnss",
+      "title": "Multiple Destination Voice Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T22:00:00Z",
+      "updated_at": "2026-11-26T23:18:48Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/kwv5syd8t6yr",
+      "updates": [
+        {
+          "at": "2026-11-26T23:18:48Z",
+          "status": "scheduled",
+          "body": "<p>Our Voice carrier partner in New Zealand and Australia is conducting a planned maintenance from 02 December 2026 at 14:00 PST until 02 December 2026 at 15:00 PST. During the maintenance window, there could be intermittent call disconnects or call failures from and to subset of Twilio New Zealand and Australia mobile phone numbers.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:qmx762hb6z3r",
+      "title": "Germany Voice Carrier Partner Maintenance - O2",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T21:00:00Z",
+      "updated_at": "2026-11-26T23:09:46Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/yg80jfvj54d2",
+      "updates": [
+        {
+          "at": "2026-11-26T23:09:46Z",
+          "status": "scheduled",
+          "body": "<p>The O2 network in Germany is conducting a planned maintenance from 30 November 2026 at 13:00 PST until 30 November 2026 at 21:00 PST. During the maintenance window, there could be intermittent call disconnects or call failures from and to subset of Twilio Germany mobile and landline phone numbers.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "cloudflare:y2ip0cx7dhi4",
+      "title": "MIA (Miami) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T07:00:00Z",
+      "updated_at": "2026-11-26T14:22:36Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/y2ip0cx7dhi4",
+      "updates": [
+        {
+          "at": "2026-11-26T14:22:36Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in MIA (Miami) datacenter on 2026-12-01 between 07:00 and 12:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "twilio:jpsdtlsb0nqb",
+      "title": "India SMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-08T19:00:00Z",
+      "updated_at": "2026-11-26T07:05:32Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/3m5g0kxm2zl9",
+      "updates": [
+        {
+          "at": "2026-11-26T07:05:32Z",
+          "status": "scheduled",
+          "body": "<p>Our SMS carrier partner in India is conducting a planned maintenance from 08 December 2026 at 11:00 PST until 08 December 2026 at 17:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to India handsets.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:3f914stmfb6n",
+      "title": "Flex Insights Historical Reporting",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-09T08:00:00Z",
+      "updated_at": "2026-11-26T05:56:16Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/qdj24s5fh7zx",
+      "updates": [
+        {
+          "at": "2026-11-26T05:56:16Z",
+          "status": "scheduled",
+          "body": "The Flex Insights Historical Reporting team in Twilio will be conducting planned maintenance on Wed, Dec 9, 2026, at 9 AM Central European Time. The maintenance window is expected to last up to 2 hours. During this time, Flex Insights Historical Reporting platform will be unavailable."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "cloudflare:lic3t84ni6yx",
+      "title": "PDX (Portland) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T17:00:00Z",
+      "updated_at": "2026-11-25T18:17:55Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/lic3t84ni6yx",
+      "updates": [
+        {
+          "at": "2026-11-25T18:17:55Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in PDX (Portland) datacenter on 2026-12-01 between 17:00 and 18:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:qgqjt98fev44",
+      "title": "PDX (Portland) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T18:00:00Z",
+      "updated_at": "2026-11-25T18:17:55Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/qgqjt98fev44",
+      "updates": [
+        {
+          "at": "2026-11-25T18:17:55Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in PDX (Portland) datacenter on 2026-12-01 between 18:00 and 19:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "twilio:6mh5wbsgmw3s",
+      "title": "United Kingdom SMS Carrier Maintenance - Sky UK Limited",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T09:00:00Z",
+      "updated_at": "2026-11-25T11:22:45Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/2q1dddb8h5k3",
+      "updates": [
+        {
+          "at": "2026-11-25T11:22:45Z",
+          "status": "scheduled",
+          "body": "<p>The Sky UK Limited network in the United Kingdom is conducting a planned maintenance from 03 December 2026 at 01:00 PST until 03 December 2026 at 09:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Sky UK Limited United Kingdom handsets.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:w0fysx7zmmd8",
+      "title": "United Kingdom Account Security Carrier Partner Maintenance - Three",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T05:00:00Z",
+      "updated_at": "2026-11-25T11:02:02Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/y79z1cthkl07",
+      "updates": [
+        {
+          "at": "2026-11-25T11:02:02Z",
+          "status": "scheduled",
+          "body": "<p>Our carrier partner Three United Kingdom is conducting a planned maintenance from 01 December 2026 at 21:00 PST until 01 December 2026 at 23:00 PST. During the maintenance window, there could be intermittent API request failures for Three United Kingdom customers.<br><br>Impacted Products: Verify Silent Network Auth, Lookup Identity Match, Legacy Identity MatchAndAttributes, Lookup SIM Swap</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:2vrqw2f3ppjz",
+      "title": "Malaysia SMS Carrier Maintenance - Red One",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T17:00:00Z",
+      "updated_at": "2026-11-24T14:44:58Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/8ls0fh4w5my6",
+      "updates": [
+        {
+          "at": "2026-11-24T14:44:58Z",
+          "status": "scheduled",
+          "body": "<p>The Red One network in Malaysia is conducting a planned maintenance from 01 December 2026 at 09:00 PST until 01 December 2026 at 13:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Red One Malaysia handsets.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:2jcqpxzqd6c3",
+      "title": "Malaysia SMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T17:00:00Z",
+      "updated_at": "2026-11-24T12:39:04Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/wbxbysy00t39",
+      "updates": [
+        {
+          "at": "2026-11-24T12:39:04Z",
+          "status": "scheduled",
+          "body": "<p>Our SMS carrier partner in Malaysia is conducting a planned maintenance from 01 December 2026 at 09:00 PST until 01 December 2026 at 13:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Malaysia handsets.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "cloudflare:lnfh4mu7qryo",
+      "title": "TLH (Tallahassee) on 2026-12-03",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T07:00:00Z",
+      "updated_at": "2026-11-24T05:36:25Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/lnfh4mu7qryo",
+      "updates": [
+        {
+          "at": "2026-11-24T05:36:25Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in TLH (Tallahassee) datacenter on 2026-12-03 between 07:00 and 11:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:3fome5aealdi",
+      "title": "GDL (Guadalajara) on 2026-12-03",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T08:00:00Z",
+      "updated_at": "2026-11-24T05:34:04Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/3fome5aealdi",
+      "updates": [
+        {
+          "at": "2026-11-24T05:34:04Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in GDL (Guadalajara) datacenter on 2026-12-03 between 08:00 and 12:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:hjaw8njpfmi5",
+      "title": "RIC (Richmond) on 2026-12-03",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T07:00:00Z",
+      "updated_at": "2026-11-24T05:31:54Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/hjaw8njpfmi5",
+      "updates": [
+        {
+          "at": "2026-11-24T05:31:54Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in RIC (Richmond) datacenter on 2026-12-03 between 07:00 and 11:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "twilio:qbffc0rrbm3d",
+      "title": "Malaysia SMS Carrier Maintenance - Celcom",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T17:00:00Z",
+      "updated_at": "2026-11-24T01:40:48Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/t4x268vq74g6",
+      "updates": [
+        {
+          "at": "2026-11-24T01:40:48Z",
+          "status": "scheduled",
+          "body": "<p>The Celcom network in Malaysia is conducting a planned maintenance from 01 December 2026 at 09:00 PST until 01 December 2026 at 13:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Celcom Malaysia handsets.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "cloudflare:psu1jxawmljw",
+      "title": "GRU (São Paulo) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T09:00:00Z",
+      "updated_at": "2026-11-23T16:18:55Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/psu1jxawmljw",
+      "updates": [
+        {
+          "at": "2026-11-23T16:18:55Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in GRU (São Paulo) datacenter on 2026-12-02 between 09:00 and 15:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "twilio:g9bhlzzyxv3s",
+      "title": "Ecuador SMS Carrier Maintenance - Conecel",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T23:00:00Z",
+      "updated_at": "2026-11-23T09:18:07Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/51587508v1wm",
+      "updates": [
+        {
+          "at": "2026-11-23T09:18:07Z",
+          "status": "scheduled",
+          "body": "<p>The Conecel network in Ecuador is conducting a planned maintenance from 30 November 2026 at 15:00 PST until 30 November 2026 at 19:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Conecel Ecuador handsets.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:wk51wdbn1b04",
+      "title": "Singapore SMS Carrier Maintenance - SingTel",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T17:00:00Z",
+      "updated_at": "2026-11-20T10:21:00Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/pfm1f9009zjr",
+      "updates": [
+        {
+          "at": "2026-11-20T10:21:00Z",
+          "status": "scheduled",
+          "body": "&#60;p&#62;The SingTel network in Singapore is conducting a planned maintenance from 30 November 2026 at 09:00 PST until 30 November 2026 at 14:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to and from SingTel Singapore handsets.&#60;/p&#62;"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "cloudflare:xhm28sbusivc",
+      "title": "IST (Istanbul) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T00:30:00Z",
+      "updated_at": "2026-11-20T06:07:00Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/xhm28sbusivc",
+      "updates": [
+        {
+          "at": "2026-11-19T07:59:31Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in IST (Istanbul) datacenter between 2026-12-02 00:30 and 2026-12-03 18:29 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:gnhvm6xros0l",
+      "title": "TEZ (Nagaon) on 2026-11-30",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/gnhvm6xros0l",
+      "updates": [
+        {
+          "at": "2026-11-19T20:15:01Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in TEZ (Nagaon) datacenter between 2026-11-30 21:00 and 2026-12-01 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:5irbg7yaj5hg",
+      "title": "JAI (“Jaipur”) on 2026-11-30",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/5irbg7yaj5hg",
+      "updates": [
+        {
+          "at": "2026-11-19T20:15:01Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in JAI (“Jaipur”) datacenter between 2026-11-30 21:00 and 2026-12-01 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:y9aw5isyv7mk",
+      "title": "AGR (Agra) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/y9aw5isyv7mk",
+      "updates": [
+        {
+          "at": "2026-11-19T20:15:01Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in AGR (Agra) datacenter between 2026-12-01 21:00 and 2026-12-02 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:xc88fcvzoagy",
+      "title": "PNQ (Pune) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/xc88fcvzoagy",
+      "updates": [
+        {
+          "at": "2026-11-19T20:15:01Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in PNQ (Pune) datacenter between 2026-12-01 21:00 and 2026-12-02 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:el4mm179uqri",
+      "title": "UDR (Udaipur) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/el4mm179uqri",
+      "updates": [
+        {
+          "at": "2026-11-19T20:15:01Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in UDR (Udaipur) datacenter between 2026-12-01 21:00 and 2026-12-02 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:101afvbco2xk",
+      "title": "JRG (Sambalpur) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/101afvbco2xk",
+      "updates": [
+        {
+          "at": "2026-11-19T20:15:01Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in JRG (Sambalpur) datacenter between 2026-12-01 21:00 and 2026-12-02 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:j0xtu2ifwhja",
+      "title": "CJB (Coimbatore) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/j0xtu2ifwhja",
+      "updates": [
+        {
+          "at": "2026-11-19T20:15:01Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in CJB (Coimbatore) datacenter between 2026-12-02 21:00 and 2026-12-03 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:6psccf4p9k4j",
+      "title": "IXC (Chandigarh) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/6psccf4p9k4j",
+      "updates": [
+        {
+          "at": "2026-11-19T20:15:01Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in IXC (Chandigarh) datacenter between 2026-12-02 21:00 and 2026-12-03 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:vy1tu9u47ua4",
+      "title": "COK (Kochi) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/vy1tu9u47ua4",
+      "updates": [
+        {
+          "at": "2026-11-19T20:15:01Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in COK (Kochi) datacenter between 2026-12-02 21:00 and 2026-12-03 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:tkp0np67req4",
+      "title": "LUH (Ludhiana) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/tkp0np67req4",
+      "updates": [
+        {
+          "at": "2026-11-19T20:15:01Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in LUH (Ludhiana) datacenter between 2026-12-02 21:00 and 2026-12-03 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:gjgsvg5r6bjf",
+      "title": "ATL (Atlanta) on 2026-12-03",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T07:00:00Z",
+      "updated_at": "2026-11-19T16:27:55Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/gjgsvg5r6bjf",
+      "updates": [
+        {
+          "at": "2026-11-19T16:27:55Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in ATL (Atlanta) datacenter on 2026-12-03 between 07:00 and 11:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "cloudflare:2f3zy7smmcl1",
+      "title": "AKL (Auckland) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T13:00:00Z",
+      "updated_at": "2026-11-19T15:42:55Z",
+      "resolved_at": null,
+      "url": "https://www.cloudflarestatus.com/incidents/2f3zy7smmcl1",
+      "updates": [
+        {
+          "at": "2026-11-17T23:05:31Z",
+          "status": "scheduled",
+          "body": "We will be performing scheduled maintenance in AKL (Auckland) datacenter on 2026-12-02 between 13:00 and 17:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
+        }
+      ],
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare"
+    },
+    {
+      "id": "twilio:9r1f560kzt35",
+      "title": "TNX-DE1 Interconnect Services - Network Infrastructure Upgrade",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2027-02-12T23:00:00Z",
+      "updated_at": "2026-11-19T12:58:15Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/5rbvkhm4r89j",
+      "updates": [
+        {
+          "at": "2026-11-19T12:46:59Z",
+          "status": "scheduled",
+          "body": "We’re conducting a planned maintenance in Germany (TNX-DE1) between 3:00 PM and 7:00 PM Pacific Time on 02/12/2027. During the maintenance window, customers using TNX-DE1 interconnect services—including those with redundant connections—could experience a brief (30–60 second) service disruption while we perform a Junos OS upgrade on the DE1 Edge1 Juniper QFX10K network gear."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:ltkmf1rg2wn9",
+      "title": "TNX-DE1 Interconnect Services - Network Infrastructure Upgrade",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2027-02-19T23:00:00Z",
+      "updated_at": "2026-11-19T12:55:55Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/18wv9yk0vydd",
+      "updates": [
+        {
+          "at": "2026-11-19T12:55:55Z",
+          "status": "scheduled",
+          "body": "We’re conducting a planned maintenance in Germany (TNX-DE1) between 3:00 PM and 7:00 PM Pacific Time on 02/19/2027. During the maintenance window, customers using TNX-DE1 interconnect services—including those with redundant connections—could experience a brief (30–60 second) service disruption while we perform a Junos OS upgrade on the DE1 Edge2 Juniper QFX10K network gear."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:fx4fsywrsnrg",
+      "title": "TNX-AU1 Interconnect Services - Network Infrastructure Upgrade",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2027-01-29T13:00:00Z",
+      "updated_at": "2026-11-19T12:05:58Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/zhbp94vdckdt",
+      "updates": [
+        {
+          "at": "2026-11-19T12:05:58Z",
+          "status": "scheduled",
+          "body": "We’re conducting a planned maintenance in Australia (TNX-AU1) between 5:00 AM and 9:00 AM Pacific Time on 01/29/2027. During the maintenance window, customers using TNX-AU1 interconnect services—including those with redundant connections—could experience a brief (30–60 second) service disruption while we perform a Junos OS upgrade on the AU1 Edge2 Juniper QFX10K network gear."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:ptrdzhdc3yl0",
+      "title": "TNX-AU1 Interconnect Services - Network Infrastructure Upgrade",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2027-01-22T13:00:00Z",
+      "updated_at": "2026-11-19T12:03:07Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/y2xvlc37q8js",
+      "updates": [
+        {
+          "at": "2026-11-19T12:03:07Z",
+          "status": "scheduled",
+          "body": "We’re conducting a planned maintenance in Australia (TNX-AU1) between 5:00 AM and 9:00 AM Pacific Time on 01/22/2027. During the maintenance window, customers using TNX-AU1 interconnect services—including those with redundant connections—could experience a brief (30–60 second) service disruption while we perform a Junos OS upgrade on the AU1 Edge1 Juniper QFX10K network gear."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:3646rys5qm3c",
+      "title": "Multiple Destination SMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T23:00:00Z",
+      "updated_at": "2026-11-19T01:52:30Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/32sh73j38vvk",
+      "updates": [
+        {
+          "at": "2026-11-19T01:52:30Z",
+          "status": "scheduled",
+          "body": "&#60;p&#62;Our SMS carrier partner in Gabon, Peru and Ecuador is conducting a planned maintenance from 30 November 2026 at 15:00 PST until 30 November 2026 at 19:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Libertis Gabon, Claro Peru and Conecel Ecuador handsets.&#60;/p&#62;"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:th4gsrjhmd5m",
+      "title": "Slovenia SMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T23:00:00Z",
+      "updated_at": "2026-11-19T01:52:08Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/fqqtkt4qtr3m",
+      "updates": [
+        {
+          "at": "2026-11-19T01:52:08Z",
+          "status": "scheduled",
+          "body": "&#60;p&#62;Our SMS carrier partner in Slovenia is conducting a planned maintenance from 30 November 2026 at 15:00 PST until 30 November 2026 at 19:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to and from Novatel Slovenia, Si.mobil Slovenia, Mobitel Slovenia, T-2 Slovenia and Telemach Slovenia handsets via subset of Slovenia long codes.&#60;/p&#62;"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:8p3g1bbzkx97",
+      "title": "United Kingdom Account Security Carrier Partner Maintenance - Three",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-06T17:00:00Z",
+      "updated_at": "2026-11-18T12:02:06Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/ln5j0gb8dsg3",
+      "updates": [
+        {
+          "at": "2026-11-18T12:02:06Z",
+          "status": "scheduled",
+          "body": "&#60;p&#62;Our carrier partner Three United Kingdom is conducting a planned maintenance from 06 December 2026 at 09:00 PST until 07 December 2026 at 00:30 PST. During the maintenance window, there could be intermittent API request failures for Three United Kingdom customers.&#60;br&#62;&#60;br&#62;Impacted Products: Verify Silent Network Auth, Lookup SIM Swap, Lookup Identity Match, Legacy Identity MatchAndAttributes&#60;/p&#62;"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:mw4mvtq9vy7c",
+      "title": "New Zealand Voice Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T11:00:00Z",
+      "updated_at": "2026-11-18T00:15:43Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/9yw612mjllnf",
+      "updates": [
+        {
+          "at": "2026-11-18T00:15:43Z",
+          "status": "scheduled",
+          "body": "&#60;p&#62;Our Voice carrier partner in New Zealand is conducting a planned maintenance from 01 December 2026 at 03:00 PST until 01 December 2026 at 04:00 PST. During the maintenance window, there could be intermittent call disconnects or call failures from and to Twilio New Zealand phone numbers.&#60;/p&#62;"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:2msgrnb8zth0",
+      "title": "United States MMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T09:00:00Z",
+      "updated_at": "2026-11-13T23:12:12Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/jh5ljbyv4krz",
+      "updates": [
+        {
+          "at": "2026-11-13T23:12:12Z",
+          "status": "scheduled",
+          "body": "&#60;p&#62;Our MMS carrier partner in the United States is conducting a planned maintenance from 03 December 2026 at 01:00 PST until 03 December 2026 at 02:00 PST. During the maintenance window, there could be intermittent delays delivering MMS to T-Mobile United States, AT&T United States and Verizon United States handsets via United States short codes.&#60;/p&#62;"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:j311yrw5hlk8",
+      "title": "United States and Canada Twilio SMS and MMS Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-23T04:00:00Z",
+      "updated_at": "2026-11-06T18:27:44Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/3b4vb758pl29",
+      "updates": [
+        {
+          "at": "2026-11-06T18:27:44Z",
+          "status": "scheduled",
+          "body": "<p>Twilio is conducting a planned maintenance from 22 December 2026 at 20:00 PST until 23 December 2026 at 00:00 PST. During the maintenance window, there could be intermittent delays or failures delivering SMS and MMS to and from United States and Canada handsets when sending via subset of long codes, short codes and toll free numbers.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:ynq680hgdf8w",
+      "title": "United States and Canada Twilio SMS and MMS Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-17T04:00:00Z",
+      "updated_at": "2026-11-06T18:27:06Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/kyf5x2r024jn",
+      "updates": [
+        {
+          "at": "2026-11-06T18:27:06Z",
+          "status": "scheduled",
+          "body": "<p>Twilio is conducting a planned maintenance from 16 December 2026 at 20:00 PST until 17 December 2026 at 00:00 PST. During the maintenance window, there could be intermittent delays or failures delivering SMS and MMS to and from United States and Canada handsets when sending via subset of long codes, short codes and toll free numbers.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:7vn9h4b8j1yx",
+      "title": "United States and Canada Twilio SMS and MMS Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-10T04:00:00Z",
+      "updated_at": "2026-11-06T18:26:44Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/g08sfkl26wd3",
+      "updates": [
+        {
+          "at": "2026-11-06T18:26:44Z",
+          "status": "scheduled",
+          "body": "<p>Twilio is conducting a planned maintenance from 09 December 2026 at 20:00 PST until 10 December 2026 at 00:00 PST. During the maintenance window, there could be intermittent delays or failures delivering SMS and MMS to and from United States and Canada handsets when sending via subset of long codes, short codes and toll free numbers.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:5h34hptzryy1",
+      "title": "United States and Canada Twilio SMS and MMS Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T04:00:00Z",
+      "updated_at": "2026-11-06T18:26:30Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/gtkv7cc0jly0",
+      "updates": [
+        {
+          "at": "2026-11-06T18:26:30Z",
+          "status": "scheduled",
+          "body": "<p>Twilio is conducting a planned maintenance from 02 December 2026 at 20:00 PST until 03 December 2026 at 00:00 PST. During the maintenance window, there could be intermittent delays or failures delivering SMS and MMS to and from United States and Canada handsets when sending via subset of long codes, short codes and toll free numbers.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "twilio:5cwbvdycbmxj",
+      "title": "Philippines SMS Carrier Maintenance - Globe Telecom",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-29T19:00:00Z",
+      "updated_at": "2026-10-29T10:34:13Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/k20hfdr0r52s",
+      "updates": [
+        {
+          "at": "2026-10-29T10:34:13Z",
+          "status": "scheduled",
+          "body": "<p>The Globe Telecom network in the Philippines is conducting a planned maintenance from 29 November 2026 at 11:00 PST until 29 November 2026 at 13:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Globe Telecom Philippines handsets.</p>"
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    }
+  ]
+}
