@@ -63,7 +63,7 @@ def _write(store, name, text):
     store.write_text(store.path("feeds", name), text)
 
 
-def write_all(store, snapshot, incidents, site_url, site_name="StatePage", categories=None,
+def write_all(store, snapshot, incidents, site_url, site_name="StatusPage", categories=None,
               revision=None, generated_at=None):
     platform_names = {p["id"]: p["name"] for p in snapshot.get("platforms", [])}
     categories = categories or []

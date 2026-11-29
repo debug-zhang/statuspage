@@ -1,4 +1,4 @@
-# StatePage
+# StatusPage
 
 各家的 Status Page，一个链接就够了。
 

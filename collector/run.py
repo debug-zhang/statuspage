@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""StatePage 采集主流程。
+"""StatusPage 采集主流程。
 
 一轮采集 = 并发抓取 → 归一化 → 与上轮可信状态合并 → 写观测/账本/历史/快照/订阅。
 """
@@ -14,9 +14,9 @@ from . import adapters, feeds, http, model
 from .config import CATEGORIES, SOURCES
 from .store import Store
 
-SITE_NAME = "StatePage"
+SITE_NAME = "StatusPage"
 SITE_TAGLINE = "各家的 Status Page，一个链接就够了"
-SITE_URL = "https://debug-zhang.github.io/statepage"
+SITE_URL = "https://debug-zhang.github.io/statuspage"
 SCHEMA = 1
 POLL_INTERVAL_MINUTES = 10
 
@@ -346,7 +346,7 @@ def _feed_items(snapshot_incidents):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="StatePage 采集器")
+    parser = argparse.ArgumentParser(description="StatusPage 采集器")
     parser.add_argument("--root", default=".", help="仓库根目录（默认当前目录）")
     parser.add_argument("--only", default="", help="只采集指定来源，逗号分隔")
     parser.add_argument("--workers", type=int, default=8, help="并发抓取数")

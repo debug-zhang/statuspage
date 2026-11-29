@@ -14,7 +14,7 @@ import zlib
 
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 StatePage/1.0"
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 StatusPage/1.0"
 )
 
 DEFAULT_TIMEOUT = 25

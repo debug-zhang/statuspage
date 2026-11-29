@@ -13,7 +13,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: statepage-collect
+  group: statuspage-collect
   cancel-in-progress: false
 
 jobs:
@@ -54,12 +54,12 @@ jobs:
         run: |
           set -euo pipefail
           REV=$(python3 -c "import json;print(json.load(open('data/index.json'))['revision'])")
-          rm -rf /tmp/statepage-data && mkdir -p /tmp/statepage-data
-          cp -R data/. /tmp/statepage-data/
-          cd /tmp/statepage-data
+          rm -rf /tmp/statuspage-data && mkdir -p /tmp/statuspage-data
+          cp -R data/. /tmp/statuspage-data/
+          cd /tmp/statuspage-data
           git init -q -b data
-          git config user.name "statepage-bot"
-          git config user.email "statepage-bot@users.noreply.github.com"
+          git config user.name "statuspage-bot"
+          git config user.email "statuspage-bot@users.noreply.github.com"
           git add -A
           git commit -q -m "data: ${REV}"
           git push --force \

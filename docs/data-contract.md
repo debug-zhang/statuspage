@@ -1,4 +1,4 @@
-# StatePage 数据契约 v1
+# StatusPage 数据契约 v1
 
 前端（`web/`）只消费构建产物 `site/` 下的静态文件，站点根相对路径固定如下：
 
@@ -41,7 +41,7 @@
     { "scope": "全部平台", "slug": "all", "json": "feeds/all.json", "rss": "feeds/all.xml", "atom": "feeds/all.atom" },
     { "scope": "云平台", "slug": "category-cloud", "json": "feeds/category-cloud.json", "rss": "feeds/category-cloud.xml", "atom": "feeds/category-cloud.atom" }
   ],
-  "site": { "name": "StatePage", "tagline": "各家的 Status Page，一个链接就够了" },
+  "site": { "name": "StatusPage", "tagline": "各家的 Status Page，一个链接就够了" },
   "categories": [
     { "id": "cloud", "name": "云平台" },
     { "id": "ai", "name": "AI 服务" },

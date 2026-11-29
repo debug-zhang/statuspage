@@ -12,7 +12,7 @@ import sys
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="StatePage 本地预览")
+    parser = argparse.ArgumentParser(description="StatusPage 本地预览")
     parser.add_argument("--port", type=int, default=8000)
     parser.add_argument("--root", default=".")
     args = parser.parse_args(argv)
@@ -24,7 +24,7 @@ def main(argv=None):
 
     handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=site)
     server = http.server.ThreadingHTTPServer(("127.0.0.1", args.port), handler)
-    print("StatePage 预览：http://127.0.0.1:%d/" % args.port)
+    print("StatusPage 预览：http://127.0.0.1:%d/" % args.port)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
