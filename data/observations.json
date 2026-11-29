@@ -3,199 +3,198 @@
   "days": {
     "2026-11-29": {
       "cloudflare": {
-        "samples": 4,
+        "samples": 1,
         "counts": {
-          "degraded": 4
+          "degraded": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "digitalocean": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "flyio": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "azure": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "gcloud": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "aliyun": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "blocked": 3
+          "blocked": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "tencent": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "blocked": 3
+          "blocked": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "openai": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "anthropic": {
-        "samples": 4,
+        "samples": 1,
         "counts": {
-          "degraded": 4
+          "degraded": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "deepseek": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "blocked": 3
+          "blocked": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "minimax": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "blocked": 3
+          "blocked": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "github": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "npm": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "vercel": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "netlify": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "render": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "circleci": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "sentry": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "atlassian": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "supabase": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "mongodb": {
-        "samples": 4,
+        "samples": 1,
         "counts": {
-          "major_outage": 2,
-          "operational": 2
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "twilio": {
-        "samples": 4,
+        "samples": 1,
         "counts": {
-          "degraded": 4
+          "degraded": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "slack": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       },
       "discord": {
-        "samples": 3,
+        "samples": 1,
         "counts": {
-          "operational": 3
+          "operational": 1
         },
-        "first_at": "2026-11-29T15:31:52Z",
-        "last_at": "2026-11-29T15:34:49Z"
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
       }
     }
   },
-  "updated_at": "2026-11-29T15:34:49Z"
+  "updated_at": "2026-11-29T15:43:48Z"
 }

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>StatePage · 通信与协作</title>
-    <link>https://debug-zhang.github.io/statepage</link>
+    <title>StatusPage · 通信与协作</title>
+    <link>https://debug-zhang.github.io/statuspage</link>
     <description>各厂商官方 Status Page 事件聚合</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:34:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:43:48 +0000</lastBuildDate>
     <item>
       <title>Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</title>
       <link>https://stspg.io/tbsjgc4grpsw</link>

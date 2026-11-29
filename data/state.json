@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T15:34:49Z",
+  "generated_at": "2026-11-29T15:43:48Z",
   "platforms": {
     "cloudflare": {
       "id": "cloudflare",
@@ -11,12 +11,12 @@
       "status": "degraded",
       "indicator": "minor",
       "description": "部分服务降级",
-      "updated_at": "2026-11-29T15:19:14Z",
+      "updated_at": "2026-11-29T15:41:45Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 5284
+        "latency_ms": 3804
       },
       "components": [
         {
@@ -81,7 +81,7 @@
         },
         {
           "name": "Dammam, Saudi Arabia - (DMM)",
-          "status": "partial_outage",
+          "status": "maintenance",
           "group": "Middle East"
         },
         {
@@ -435,9 +435,9 @@
       "updated_at": "2026-11-19T18:04:36Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 5074
+        "latency_ms": 2989
       },
       "components": [
         {
@@ -856,9 +856,9 @@
       "updated_at": "2026-11-27T00:01:12Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 5289
+        "latency_ms": 5430
       },
       "components": [
         {
@@ -1002,9 +1002,9 @@
       "updated_at": "2026-11-05T06:17:42Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 5663
+        "latency_ms": 3239
       },
       "components": [],
       "regions_note": "来自官方 incidents 接口，未结束的事件计为进行中",
@@ -1019,12 +1019,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "官方 RSS 无进行中事件",
-      "updated_at": "2026-11-29T15:34:00Z",
+      "updated_at": "2026-11-29T15:43:00Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 4517
+        "latency_ms": 2327
       },
       "components": [],
       "regions_note": "官方 RSS 只发布进行中的全球事件，区域级细节请查看官方状态页",
@@ -1082,9 +1082,9 @@
       "updated_at": "2026-11-29T12:24:36Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 10460
+        "latency_ms": 8124
       },
       "components": [
         {
@@ -1198,9 +1198,9 @@
       "updated_at": "2026-10-16T20:01:40Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 7802
+        "latency_ms": 3602
       },
       "components": [
         {
@@ -1344,9 +1344,9 @@
       "updated_at": "2026-11-29T12:24:17Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 4993
+        "latency_ms": 2759
       },
       "components": [],
       "regions_note": null,
@@ -1364,9 +1364,9 @@
       "updated_at": "2026-11-29T12:24:07Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 5323
+        "latency_ms": 2836
       },
       "components": [
         {
@@ -1585,9 +1585,9 @@
       "updated_at": "2026-11-29T12:24:16Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 3681
+        "latency_ms": 2498
       },
       "components": [
         {
@@ -1666,9 +1666,9 @@
       "updated_at": "2026-11-29T14:59:05Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 7516
+        "latency_ms": 7490
       },
       "components": [
         {
@@ -1737,9 +1737,9 @@
       "updated_at": "2026-11-29T12:24:18Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 4290
+        "latency_ms": 3143
       },
       "components": [
         {
@@ -1968,9 +1968,9 @@
       "updated_at": "2026-11-29T12:24:21Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 5079
+        "latency_ms": 2857
       },
       "components": [
         {
@@ -2274,9 +2274,9 @@
       "updated_at": "2026-11-29T12:24:06Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 3948
+        "latency_ms": 2873
       },
       "components": [
         {
@@ -2500,9 +2500,9 @@
       "updated_at": "2026-11-26T03:14:54Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 3230
+        "latency_ms": 3186
       },
       "components": [
         {
@@ -2526,9 +2526,9 @@
       "updated_at": "2026-11-29T12:24:22Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 3698
+        "latency_ms": 4031
       },
       "components": [
         {
@@ -2842,9 +2842,9 @@
       "updated_at": "2026-11-29T12:24:09Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 3405
+        "latency_ms": 3876
       },
       "components": [
         {
@@ -2893,9 +2893,9 @@
       "updated_at": "2026-11-29T12:24:24Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 3520
+        "latency_ms": 3844
       },
       "components": [
         {
@@ -3064,9 +3064,9 @@
       "updated_at": "2026-11-11T18:58:05Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 8541
+        "latency_ms": 6980
       },
       "components": [
         {
@@ -3090,9 +3090,9 @@
       "updated_at": "2026-11-29T14:55:46Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 8757
+        "latency_ms": 2685
       },
       "components": [
         {

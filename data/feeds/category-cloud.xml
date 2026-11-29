@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>StatePage · 云平台</title>
-    <link>https://debug-zhang.github.io/statepage</link>
+    <title>StatusPage · 云平台</title>
+    <link>https://debug-zhang.github.io/statuspage</link>
     <description>各厂商官方 Status Page 事件聚合</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:34:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:43:48 +0000</lastBuildDate>
     <item>
       <title>Network maintenance in LHR</title>
-      <link>https://debug-zhang.github.io/statepage</link>
+      <link>https://debug-zhang.github.io/statuspage</link>
       <guid isPermaLink="false">flyio:01M8D4WPHDX80K71KJC2KKDPX1</guid>
       <pubDate>Fri, 27 Nov 2026 00:01:12 +0000</pubDate>
       <category>Fly.io</category>
@@ -16,7 +16,7 @@
     </item>
     <item>
       <title>Network maintenance in DFW</title>
-      <link>https://debug-zhang.github.io/statepage</link>
+      <link>https://debug-zhang.github.io/statuspage</link>
       <guid isPermaLink="false">flyio:01M8D4S3R0KN46HMR4FFHESHRY</guid>
       <pubDate>Thu, 26 Nov 2026 23:59:14 +0000</pubDate>
       <category>Fly.io</category>

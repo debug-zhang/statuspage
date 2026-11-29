@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>StatePage · 开发工具</title>
-  <id>https://debug-zhang.github.io/statepage/开发工具</id>
+  <title>StatusPage · 开发工具</title>
+  <id>https://debug-zhang.github.io/statuspage/开发工具</id>
   <updated>2026-11-26T03:14:54Z</updated>
-  <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
-  <author><name>StatePage</name></author>
+  <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+  <author><name>StatusPage</name></author>
   <entry>
     <title>Scheduled maintenance: Shared Pooler (Supavisor), ap-south-1</title>
     <id>supabase:01M8AXJNMXQMPJYXTS8TQRTSKN</id>
     <updated>2026-11-26T03:14:54Z</updated>
-    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
     <category term="Supabase"/>
     <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the ap-south-1 region on Thursday, December 10, from 11:00 to 13:00 UTC.
 
@@ -21,7 +21,7 @@ Direct database connections and the Dedicated Pooler are not affected</summary>
     <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-north-1</title>
     <id>supabase:01M85Y2NGV5PRYDSGPV90QJ3BM</id>
     <updated>2026-11-24T04:47:26Z</updated>
-    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
     <category term="Supabase"/>
     <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-north-1 region on Tuesday, December 8, from 13:00 to 15:00 UTC.
 
@@ -33,7 +33,7 @@ Direct database connections and the Dedicated Pooler are not affected.</summary>
     <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-west-3</title>
     <id>supabase:01M85MEFQYHD9K46JB4P6V64Q9</id>
     <updated>2026-11-24T01:59:08Z</updated>
-    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
     <category term="Supabase"/>
     <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-west-3 region on Wednesday, December 9, from 15:00 to 17:00 UTC.
 
@@ -45,7 +45,7 @@ Direct database connections and the Dedicated Pooler are not affected</summary>
     <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-west-2</title>
     <id>supabase:01M85M9GFT3B2EQXS8XZK8229E</id>
     <updated>2026-11-24T01:56:25Z</updated>
-    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
     <category term="Supabase"/>
     <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-west-2 region on Wednesday, December 9, from 13:00 to 15:00 UTC.
 
@@ -57,7 +57,7 @@ Direct database connections and the Dedicated Pooler are not affected.</summary>
     <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-central-2</title>
     <id>supabase:01M7AHYK73ZAAYG8CSRJBMDTWH</id>
     <updated>2026-11-13T13:36:00Z</updated>
-    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
     <category term="Supabase"/>
     <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-central-2 region on Monday, November 30, from 13:00 to 15:00 UTC.
 

@@ -31,6 +31,11 @@ def build(root):
 
     if os.path.isdir(data):
         shutil.copytree(data, os.path.join(site, "data"))
+        # 契约要求订阅文件在站点根 feeds/ 下；data/feeds 是采集产物，复制后提升一层
+        source_feeds = os.path.join(data, "feeds")
+        if os.path.isdir(source_feeds):
+            shutil.copytree(source_feeds, os.path.join(site, "feeds"))
+            shutil.rmtree(os.path.join(site, "data", "feeds"), ignore_errors=True)
     else:
         print("警告：缺少 data/，先运行 python3 -m collector --root %s" % root, file=sys.stderr)
 

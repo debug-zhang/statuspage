@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>StatePage · AI 服务</title>
-  <id>https://debug-zhang.github.io/statepage/AI 服务</id>
+  <title>StatusPage · AI 服务</title>
+  <id>https://debug-zhang.github.io/statuspage/AI 服务</id>
   <updated>2026-11-27T19:48:22Z</updated>
-  <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
-  <author><name>StatePage</name></author>
+  <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+  <author><name>StatusPage</name></author>
   <entry>
     <title>Claude for Microsoft 365 add-in missing for some users</title>
     <id>anthropic:3vbyqgnswwxq</id>

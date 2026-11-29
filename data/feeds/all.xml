@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>StatePage · 全部平台</title>
-    <link>https://debug-zhang.github.io/statepage</link>
+    <title>StatusPage · 全部平台</title>
+    <link>https://debug-zhang.github.io/statuspage</link>
     <description>各厂商官方 Status Page 事件聚合</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:34:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:43:48 +0000</lastBuildDate>
     <item>
       <title>Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</title>
       <link>https://stspg.io/tbsjgc4grpsw</link>
@@ -48,7 +48,7 @@
     </item>
     <item>
       <title>Network maintenance in LHR</title>
-      <link>https://debug-zhang.github.io/statepage</link>
+      <link>https://debug-zhang.github.io/statuspage</link>
       <guid isPermaLink="false">flyio:01M8D4WPHDX80K71KJC2KKDPX1</guid>
       <pubDate>Fri, 27 Nov 2026 00:01:12 +0000</pubDate>
       <category>Fly.io</category>
@@ -56,7 +56,7 @@
     </item>
     <item>
       <title>Network maintenance in DFW</title>
-      <link>https://debug-zhang.github.io/statepage</link>
+      <link>https://debug-zhang.github.io/statuspage</link>
       <guid isPermaLink="false">flyio:01M8D4S3R0KN46HMR4FFHESHRY</guid>
       <pubDate>Thu, 26 Nov 2026 23:59:14 +0000</pubDate>
       <category>Fly.io</category>
@@ -64,7 +64,7 @@
     </item>
     <item>
       <title>Scheduled maintenance: Shared Pooler (Supavisor), ap-south-1</title>
-      <link>https://debug-zhang.github.io/statepage</link>
+      <link>https://debug-zhang.github.io/statuspage</link>
       <guid isPermaLink="false">supabase:01M8AXJNMXQMPJYXTS8TQRTSKN</guid>
       <pubDate>Thu, 26 Nov 2026 03:14:54 +0000</pubDate>
       <category>Supabase</category>
@@ -76,7 +76,7 @@ Direct database connections and the Dedicated Pooler are not affected</descripti
     </item>
     <item>
       <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-north-1</title>
-      <link>https://debug-zhang.github.io/statepage</link>
+      <link>https://debug-zhang.github.io/statuspage</link>
       <guid isPermaLink="false">supabase:01M85Y2NGV5PRYDSGPV90QJ3BM</guid>
       <pubDate>Tue, 24 Nov 2026 04:47:26 +0000</pubDate>
       <category>Supabase</category>
@@ -88,7 +88,7 @@ Direct database connections and the Dedicated Pooler are not affected.</descript
     </item>
     <item>
       <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-west-3</title>
-      <link>https://debug-zhang.github.io/statepage</link>
+      <link>https://debug-zhang.github.io/statuspage</link>
       <guid isPermaLink="false">supabase:01M85MEFQYHD9K46JB4P6V64Q9</guid>
       <pubDate>Tue, 24 Nov 2026 01:59:08 +0000</pubDate>
       <category>Supabase</category>
@@ -100,7 +100,7 @@ Direct database connections and the Dedicated Pooler are not affected</descripti
     </item>
     <item>
       <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-west-2</title>
-      <link>https://debug-zhang.github.io/statepage</link>
+      <link>https://debug-zhang.github.io/statuspage</link>
       <guid isPermaLink="false">supabase:01M85M9GFT3B2EQXS8XZK8229E</guid>
       <pubDate>Tue, 24 Nov 2026 01:56:25 +0000</pubDate>
       <category>Supabase</category>
@@ -112,7 +112,7 @@ Direct database connections and the Dedicated Pooler are not affected.</descript
     </item>
     <item>
       <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-central-2</title>
-      <link>https://debug-zhang.github.io/statepage</link>
+      <link>https://debug-zhang.github.io/statuspage</link>
       <guid isPermaLink="false">supabase:01M7AHYK73ZAAYG8CSRJBMDTWH</guid>
       <pubDate>Fri, 13 Nov 2026 13:36:00 +0000</pubDate>
       <category>Supabase</category>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" data-theme-mode="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0d1117">
+  <title>StatusPage · 服务商状态聚合看板</title>
+  <meta name="description" content="把各家云、AI 与开发平台的官方状态页聚合到一张看板：状态总览、全局搜索、30 天轨迹与事件时间线。">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var mode = 'system';
+      try {
+        var saved = localStorage.getItem('statuspage.theme');
+        if (saved === 'light' || saved === 'dark' || saved === 'system') mode = saved;
+      } catch (e) {}
+      var dark = mode === 'dark' || (mode === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      root.setAttribute('data-theme', dark ? 'dark' : 'light');
+      root.setAttribute('data-theme-mode', mode);
+    })();
+  </script>
+  <style>html{background:#0d1117}html[data-theme="light"]{background:#f6f8fa}</style>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="shell">
+    <header class="masthead">
+      <a class="brand" href="#/" aria-label="StatusPage 总览">
+        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="var(--panel-2)" stroke="var(--border)"/>
+          <rect x="7.5" y="7.5" width="7" height="7" rx="1.6" fill="var(--st-operational)"/>
+          <rect x="17.5" y="7.5" width="7" height="7" rx="1.6" fill="var(--st-operational)" opacity=".45"/>
+          <rect x="7.5" y="17.5" width="7" height="7" rx="1.6" fill="var(--st-degraded)"/>
+          <rect x="17.5" y="17.5" width="7" height="7" rx="1.6" fill="var(--st-major-outage)"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name" id="brand-name">StatusPage</span>
+          <span class="brand-tagline" id="brand-tagline">各家的 Status Page，一个链接就够了</span>
+        </span>
+      </a>
+
+      <div class="masthead-side">
+        <nav class="top-nav" aria-label="视图切换">
+          <a href="#/" data-nav="overview">总览</a>
+          <a href="#/history" data-nav="history">30 天轨迹</a>
+        </nav>
+        <div class="theme-switch" role="group" aria-label="主题模式">
+          <button type="button" class="theme-btn" data-theme-option="system" aria-pressed="true" title="跟随系统">
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <rect x="1.8" y="3" width="12.4" height="8.4" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M5.6 13.6h4.8M8 11.4v2.2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+            <span class="theme-label">跟随</span>
+          </button>
+          <button type="button" class="theme-btn" data-theme-option="light" aria-pressed="false" title="浅色模式">
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <circle cx="8" cy="8" r="3.1" fill="none" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M8 1.4v1.7M8 12.9v1.7M1.4 8h1.7M12.9 8h1.7M3.4 3.4l1.2 1.2M11.4 11.4l1.2 1.2M12.6 3.4l-1.2 1.2M4.6 11.4l-1.2 1.2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+            <span class="theme-label">浅色</span>
+          </button>
+          <button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" title="深色模式">
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M13.2 9.7A5.7 5.7 0 0 1 6.3 2.8 5.8 5.8 0 1 0 13.2 9.7Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+            </svg>
+            <span class="theme-label">深色</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1" aria-busy="true">
+      <div class="boot-state" aria-label="正在加载">
+        <div class="boot-line">
+          <span class="boot-spinner" aria-hidden="true"></span>
+          <span>正在加载状态数据…</span>
+        </div>
+        <div class="skeleton skeleton-summary"></div>
+        <div class="skeleton skeleton-toolbar"></div>
+        <div class="skeleton-grid" aria-hidden="true">
+          <div class="skeleton skeleton-card"></div>
+          <div class="skeleton skeleton-card"></div>
+          <div class="skeleton skeleton-card"></div>
+          <div class="skeleton skeleton-card"></div>
+          <div class="skeleton skeleton-card"></div>
+          <div class="skeleton skeleton-card"></div>
+          <div class="skeleton skeleton-card"></div>
+          <div class="skeleton skeleton-card"></div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer" id="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <span class="footer-brand-name">StatusPage</span>
+          <p>把各家公开的 Status Page 聚合到一张看板。数据为公开信息镜像，状态以官方页面为准。</p>
+        </div>
+        <div class="footer-block">
+          <h2>订阅</h2>
+          <ul class="feed-list" id="feed-list">
+            <li class="footer-pending">等待数据加载…</li>
+          </ul>
+        </div>
+        <div class="footer-block">
+          <h2>视图</h2>
+          <ul class="footer-links">
+            <li><a href="#/">状态总览</a></li>
+            <li><a href="#/history">30 天轨迹</a></li>
+          </ul>
+        </div>
+        <div class="footer-block footer-data">
+          <h2>数据</h2>
+          <p class="mono" id="footer-revision">rev —</p>
+          <p class="mono" id="footer-generated">generated_at —</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>非官方聚合 · 各平台公开状态页 · 日期按 UTC+8 切日</span>
+        <span id="footer-poll">每 60 秒轮询 · 页面隐藏时暂停</span>
+      </div>
+    </footer>
+  </div>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <noscript>
+    <div class="noscript">此看板需要启用 JavaScript 才能加载状态数据。</div>
+  </noscript>
+</body>
+</html>

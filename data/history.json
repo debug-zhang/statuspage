@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T15:34:49Z",
+  "generated_at": "2026-11-29T15:43:48Z",
   "days": [
     "2026-10-31",
     "2026-11-01",
@@ -212,7 +212,7 @@
         },
         "2026-11-29": {
           "worst": "blocked",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -397,7 +397,7 @@
         },
         "2026-11-29": {
           "worst": "degraded",
-          "samples": 4,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -582,7 +582,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -767,7 +767,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -952,7 +952,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -1137,7 +1137,7 @@
         },
         "2026-11-29": {
           "worst": "degraded",
-          "samples": 4,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -1322,7 +1322,7 @@
         },
         "2026-11-29": {
           "worst": "blocked",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -1507,7 +1507,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -1692,7 +1692,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -1877,7 +1877,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -2062,7 +2062,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -2247,7 +2247,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -2432,7 +2432,7 @@
         },
         "2026-11-29": {
           "worst": "blocked",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -2616,8 +2616,8 @@
           "incidents": 0
         },
         "2026-11-29": {
-          "worst": "major_outage",
-          "samples": 4,
+          "worst": "operational",
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -2802,7 +2802,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -2987,7 +2987,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -3172,7 +3172,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -3357,7 +3357,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -3542,7 +3542,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -3727,7 +3727,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -3912,7 +3912,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -4097,7 +4097,7 @@
         },
         "2026-11-29": {
           "worst": "blocked",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -4282,7 +4282,7 @@
         },
         "2026-11-29": {
           "worst": "degraded",
-          "samples": 4,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }
@@ -4467,7 +4467,7 @@
         },
         "2026-11-29": {
           "worst": "operational",
-          "samples": 3,
+          "samples": 1,
           "coverage": "partial",
           "incidents": 0
         }

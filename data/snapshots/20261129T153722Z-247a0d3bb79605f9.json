@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "20261129T153449Z-00c6cacb61337a43",
-  "generated_at": "2026-11-29T15:34:49Z",
+  "revision": "20261129T153722Z-247a0d3bb79605f9",
+  "generated_at": "2026-11-29T15:37:22Z",
   "site": {
-    "name": "StatePage",
+    "name": "StatusPage",
     "tagline": "各家的 Status Page，一个链接就够了",
-    "url": "https://debug-zhang.github.io/statepage"
+    "url": "https://debug-zhang.github.io/statuspage"
   },
   "platforms": [
     {
@@ -20,9 +20,9 @@
       "updated_at": "2026-11-29T15:19:14Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 5284
+        "latency_ms": 5652
       },
       "components": [
         {
@@ -441,9 +441,9 @@
       "updated_at": "2026-11-19T18:04:36Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 5074
+        "latency_ms": 6284
       },
       "components": [
         {
@@ -862,9 +862,9 @@
       "updated_at": "2026-11-27T00:01:12Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 5289
+        "latency_ms": 3676
       },
       "components": [
         {
@@ -1008,9 +1008,9 @@
       "updated_at": "2026-11-05T06:17:42Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 5663
+        "latency_ms": 5328
       },
       "components": [],
       "regions_note": "来自官方 incidents 接口，未结束的事件计为进行中",
@@ -1025,12 +1025,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "官方 RSS 无进行中事件",
-      "updated_at": "2026-11-29T15:34:00Z",
+      "updated_at": "2026-11-29T15:37:00Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 4517
+        "latency_ms": 7493
       },
       "components": [],
       "regions_note": "官方 RSS 只发布进行中的全球事件，区域级细节请查看官方状态页",
@@ -1088,9 +1088,9 @@
       "updated_at": "2026-11-29T12:24:36Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 10460
+        "latency_ms": 8327
       },
       "components": [
         {
@@ -1204,9 +1204,9 @@
       "updated_at": "2026-10-16T20:01:40Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 7802
+        "latency_ms": 6203
       },
       "components": [
         {
@@ -1350,9 +1350,9 @@
       "updated_at": "2026-11-29T12:24:17Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 4993
+        "latency_ms": 3245
       },
       "components": [],
       "regions_note": null,
@@ -1370,9 +1370,9 @@
       "updated_at": "2026-11-29T12:24:07Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 5323
+        "latency_ms": 3020
       },
       "components": [
         {
@@ -1591,9 +1591,9 @@
       "updated_at": "2026-11-29T12:24:16Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 3681
+        "latency_ms": 5028
       },
       "components": [
         {
@@ -1672,9 +1672,9 @@
       "updated_at": "2026-11-29T14:59:05Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 7516
+        "latency_ms": 7728
       },
       "components": [
         {
@@ -1743,9 +1743,9 @@
       "updated_at": "2026-11-29T12:24:18Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 4290
+        "latency_ms": 5376
       },
       "components": [
         {
@@ -1974,9 +1974,9 @@
       "updated_at": "2026-11-29T12:24:21Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 5079
+        "latency_ms": 3427
       },
       "components": [
         {
@@ -2280,9 +2280,9 @@
       "updated_at": "2026-11-29T12:24:06Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 3948
+        "latency_ms": 5124
       },
       "components": [
         {
@@ -2506,9 +2506,9 @@
       "updated_at": "2026-11-26T03:14:54Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 3230
+        "latency_ms": 3306
       },
       "components": [
         {
@@ -2532,9 +2532,9 @@
       "updated_at": "2026-11-29T12:24:22Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 3698
+        "latency_ms": 5601
       },
       "components": [
         {
@@ -2848,9 +2848,9 @@
       "updated_at": "2026-11-29T12:24:09Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 3405
+        "latency_ms": 2881
       },
       "components": [
         {
@@ -2899,9 +2899,9 @@
       "updated_at": "2026-11-29T12:24:24Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 3520
+        "latency_ms": 3596
       },
       "components": [
         {
@@ -3070,9 +3070,9 @@
       "updated_at": "2026-11-11T18:58:05Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 8541
+        "latency_ms": 11059
       },
       "components": [
         {
@@ -3096,9 +3096,9 @@
       "updated_at": "2026-11-29T14:55:46Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:34:49Z",
+        "last_success_at": "2026-11-29T15:37:22Z",
         "error": null,
-        "latency_ms": 8757
+        "latency_ms": 4320
       },
       "components": [
         {

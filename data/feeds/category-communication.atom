@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>StatePage · 通信与协作</title>
-  <id>https://debug-zhang.github.io/statepage/通信与协作</id>
+  <title>StatusPage · 通信与协作</title>
+  <id>https://debug-zhang.github.io/statuspage/通信与协作</id>
   <updated>2026-11-29T14:55:46Z</updated>
-  <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
-  <author><name>StatePage</name></author>
+  <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+  <author><name>StatusPage</name></author>
   <entry>
     <title>Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</title>
     <id>twilio:q0wmp98qd05h</id>

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>StatePage · 云平台</title>
-  <id>https://debug-zhang.github.io/statepage/云平台</id>
+  <title>StatusPage · 云平台</title>
+  <id>https://debug-zhang.github.io/statuspage/云平台</id>
   <updated>2026-11-27T00:01:12Z</updated>
-  <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
-  <author><name>StatePage</name></author>
+  <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+  <author><name>StatusPage</name></author>
   <entry>
     <title>Network maintenance in LHR</title>
     <id>flyio:01M8D4WPHDX80K71KJC2KKDPX1</id>
     <updated>2026-11-27T00:01:12Z</updated>
-    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
     <category term="Fly.io"/>
     <summary>[Fly.io] scheduled · An upstream provider is performing network maintenance on a subset of hosts in LHR on 2026-12-05 from 03:00 to 05:00 UTC. A loss of connectivity for 5 minutes for apps on affected hosts is expected within the maintenance window.</summary>
   </entry>
@@ -17,7 +17,7 @@
     <title>Network maintenance in DFW</title>
     <id>flyio:01M8D4S3R0KN46HMR4FFHESHRY</id>
     <updated>2026-11-26T23:59:14Z</updated>
-    <link rel="alternate" href="https://debug-zhang.github.io/statepage"/>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
     <category term="Fly.io"/>
     <summary>[Fly.io] scheduled · An upstream provider is performing network maintenance on a subset of hosts in DFW on 2026-12-03 from 10:00 to 12:00 UTC (04:00 to 06:00 local time). A loss of connectivity for 5 minutes for apps on affected hosts is expected within the maintenance window.</summary>
   </entry>

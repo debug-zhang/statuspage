@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "20261129T153335Z-e0f1417782dbe05e",
-  "generated_at": "2026-11-29T15:33:35Z",
+  "revision": "20261129T154348Z-ec65354fa6145e99",
+  "generated_at": "2026-11-29T15:43:48Z",
   "site": {
-    "name": "StatePage",
+    "name": "StatusPage",
     "tagline": "各家的 Status Page，一个链接就够了",
-    "url": "https://debug-zhang.github.io/statepage"
+    "url": "https://debug-zhang.github.io/statuspage"
   },
   "platforms": [
     {
@@ -17,12 +17,12 @@
       "status": "degraded",
       "indicator": "minor",
       "description": "部分服务降级",
-      "updated_at": "2026-11-29T15:19:14Z",
+      "updated_at": "2026-11-29T15:41:45Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 5055
+        "latency_ms": 3804
       },
       "components": [
         {
@@ -87,7 +87,7 @@
         },
         {
           "name": "Dammam, Saudi Arabia - (DMM)",
-          "status": "partial_outage",
+          "status": "maintenance",
           "group": "Middle East"
         },
         {
@@ -427,17 +427,7 @@
         }
       ],
       "regions_note": "组件覆盖全球各数据中心，状态取自官方 Statuspage API",
-      "active_incidents": [
-        {
-          "id": "cloudflare:0ocqieaifg7h",
-          "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
-          "impact": "minor",
-          "status": "identified",
-          "started_at": "2026-11-10T01:53:58Z",
-          "updated_at": "2026-11-11T05:05:06Z",
-          "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
-        }
-      ]
+      "active_incidents": []
     },
     {
       "id": "digitalocean",
@@ -451,9 +441,9 @@
       "updated_at": "2026-11-19T18:04:36Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 7430
+        "latency_ms": 2989
       },
       "components": [
         {
@@ -872,9 +862,9 @@
       "updated_at": "2026-11-27T00:01:12Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 4182
+        "latency_ms": 5430
       },
       "components": [
         {
@@ -1018,9 +1008,9 @@
       "updated_at": "2026-11-05T06:17:42Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 7454
+        "latency_ms": 3239
       },
       "components": [],
       "regions_note": "来自官方 incidents 接口，未结束的事件计为进行中",
@@ -1035,12 +1025,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "官方 RSS 无进行中事件",
-      "updated_at": "2026-11-29T15:33:00Z",
+      "updated_at": "2026-11-29T15:43:00Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 4627
+        "latency_ms": 2327
       },
       "components": [],
       "regions_note": "官方 RSS 只发布进行中的全球事件，区域级细节请查看官方状态页",
@@ -1098,9 +1088,9 @@
       "updated_at": "2026-11-29T12:24:36Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 9186
+        "latency_ms": 8124
       },
       "components": [
         {
@@ -1214,9 +1204,9 @@
       "updated_at": "2026-10-16T20:01:40Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 2398
+        "latency_ms": 3602
       },
       "components": [
         {
@@ -1360,9 +1350,9 @@
       "updated_at": "2026-11-29T12:24:17Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 4069
+        "latency_ms": 2759
       },
       "components": [],
       "regions_note": null,
@@ -1380,9 +1370,9 @@
       "updated_at": "2026-11-29T12:24:07Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 4155
+        "latency_ms": 2836
       },
       "components": [
         {
@@ -1601,9 +1591,9 @@
       "updated_at": "2026-11-29T12:24:16Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 7475
+        "latency_ms": 2498
       },
       "components": [
         {
@@ -1676,15 +1666,15 @@
       "category": "devtool",
       "adapter": "statuspage",
       "official_url": "https://status.cloud.mongodb.com/",
-      "status": "major_outage",
+      "status": "operational",
       "indicator": "none",
       "description": "全部系统运行正常",
       "updated_at": "2026-11-29T14:59:05Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 8024
+        "latency_ms": 7490
       },
       "components": [
         {
@@ -1739,17 +1729,7 @@
         }
       ],
       "regions_note": null,
-      "active_incidents": [
-        {
-          "id": "mongodb:yhvvsfvwyf1h",
-          "title": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
-          "impact": "major",
-          "status": "monitoring",
-          "started_at": "2026-09-03T16:44:43Z",
-          "updated_at": "2026-09-03T16:47:21Z",
-          "url": "https://stspg.io/jwd31x8yx3q5"
-        }
-      ]
+      "active_incidents": []
     },
     {
       "id": "netlify",
@@ -1763,9 +1743,9 @@
       "updated_at": "2026-11-29T12:24:18Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 5766
+        "latency_ms": 3143
       },
       "components": [
         {
@@ -1994,9 +1974,9 @@
       "updated_at": "2026-11-29T12:24:21Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 3945
+        "latency_ms": 2857
       },
       "components": [
         {
@@ -2300,9 +2280,9 @@
       "updated_at": "2026-11-29T12:24:06Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 2865
+        "latency_ms": 2873
       },
       "components": [
         {
@@ -2526,9 +2506,9 @@
       "updated_at": "2026-11-26T03:14:54Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 4455
+        "latency_ms": 3186
       },
       "components": [
         {
@@ -2552,9 +2532,9 @@
       "updated_at": "2026-11-29T12:24:22Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 3133
+        "latency_ms": 4031
       },
       "components": [
         {
@@ -2868,9 +2848,9 @@
       "updated_at": "2026-11-29T12:24:09Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 2408
+        "latency_ms": 3876
       },
       "components": [
         {
@@ -2919,9 +2899,9 @@
       "updated_at": "2026-11-29T12:24:24Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 6122
+        "latency_ms": 3844
       },
       "components": [
         {
@@ -3090,9 +3070,9 @@
       "updated_at": "2026-11-11T18:58:05Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 8770
+        "latency_ms": 6980
       },
       "components": [
         {
@@ -3116,9 +3096,9 @@
       "updated_at": "2026-11-29T14:55:46Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-29T15:33:35Z",
+        "last_success_at": "2026-11-29T15:43:48Z",
         "error": null,
-        "latency_ms": 4309
+        "latency_ms": 2685
       },
       "components": [
         {
@@ -3559,15 +3539,6 @@
           "started_at": "2026-11-27T13:00:40Z",
           "updated_at": "2026-11-27T13:00:40Z",
           "url": "https://stspg.io/v1kl9d0j12hb"
-        },
-        {
-          "id": "twilio:1843shy1mtt7",
-          "title": "Russia SMS Carrier Maintenance - Tele2",
-          "impact": "maintenance",
-          "status": "in_progress",
-          "started_at": "2026-11-02T20:00:00Z",
-          "updated_at": "2026-11-02T20:01:08Z",
-          "url": "https://stspg.io/wlfdmphtfk8f"
         }
       ]
     }
