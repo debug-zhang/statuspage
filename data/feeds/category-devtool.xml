@@ -5,7 +5,15 @@
     <link>https://debug-zhang.github.io/statuspage</link>
     <description>各厂商官方 Status Page 事件聚合</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 02:00:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:30:51 +0000</lastBuildDate>
+    <item>
+      <title>用户接收邮件时曾遇到延迟。</title>
+      <link>https://debug-zhang.github.io/statuspage</link>
+      <guid isPermaLink="false">apple:iCloud 邮件-1000006004</guid>
+      <pubDate>Fri, 27 Nov 2026 15:00:00 +0000</pubDate>
+      <category>Apple（中国）</category>
+      <description>[Apple（中国）] resolved · 已恢复</description>
+    </item>
     <item>
       <title>Scheduled maintenance: Shared Pooler (Supavisor), ap-south-1</title>
       <link>https://debug-zhang.github.io/statuspage</link>
@@ -17,54 +25,6 @@
 During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
 
 Direct database connections and the Dedicated Pooler are not affected</description>
-    </item>
-    <item>
-      <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-north-1</title>
-      <link>https://debug-zhang.github.io/statuspage</link>
-      <guid isPermaLink="false">supabase:01M85Y2NGV5PRYDSGPV90QJ3BM</guid>
-      <pubDate>Tue, 24 Nov 2026 04:47:26 +0000</pubDate>
-      <category>Supabase</category>
-      <description>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-north-1 region on Tuesday, December 8, from 13:00 to 15:00 UTC.
-
-During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
-
-Direct database connections and the Dedicated Pooler are not affected.</description>
-    </item>
-    <item>
-      <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-west-3</title>
-      <link>https://debug-zhang.github.io/statuspage</link>
-      <guid isPermaLink="false">supabase:01M85MEFQYHD9K46JB4P6V64Q9</guid>
-      <pubDate>Tue, 24 Nov 2026 01:59:08 +0000</pubDate>
-      <category>Supabase</category>
-      <description>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-west-3 region on Wednesday, December 9, from 15:00 to 17:00 UTC.
-
-During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
-
-Direct database connections and the Dedicated Pooler are not affected</description>
-    </item>
-    <item>
-      <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-west-2</title>
-      <link>https://debug-zhang.github.io/statuspage</link>
-      <guid isPermaLink="false">supabase:01M85M9GFT3B2EQXS8XZK8229E</guid>
-      <pubDate>Tue, 24 Nov 2026 01:56:25 +0000</pubDate>
-      <category>Supabase</category>
-      <description>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-west-2 region on Wednesday, December 9, from 13:00 to 15:00 UTC.
-
-During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
-
-Direct database connections and the Dedicated Pooler are not affected.</description>
-    </item>
-    <item>
-      <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-central-2</title>
-      <link>https://debug-zhang.github.io/statuspage</link>
-      <guid isPermaLink="false">supabase:01M7AHYK73ZAAYG8CSRJBMDTWH</guid>
-      <pubDate>Fri, 13 Nov 2026 13:36:00 +0000</pubDate>
-      <category>Supabase</category>
-      <description>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-central-2 region on Monday, November 30, from 13:00 to 15:00 UTC.
-
-During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
-
-Direct database connections and the Dedicated Pooler are not affected.</description>
     </item>
   </channel>
 </rss>

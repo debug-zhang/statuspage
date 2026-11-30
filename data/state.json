@@ -1,7 +1,828 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T02:00:35Z",
+  "generated_at": "2026-11-30T15:30:51Z",
   "platforms": {
+    "aws": {
+      "id": "aws",
+      "name": "AWS（中国）",
+      "category": "cloud",
+      "adapter": "aws_cn",
+      "official_url": "https://health.amazonaws.cn/health/status",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部服务运行正常",
+      "updated_at": "2026-11-19T01:41:28Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:30:51Z",
+        "error": null,
+        "latency_ms": 155
+      },
+      "components": [
+        {
+          "name": "Amazon Certificate Manager（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Certificate Manager（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon API Gateway（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon API Gateway（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Backup（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Backup（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "AWS Elemental（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Health",
+          "status": "operational",
+          "group": "AWS 中国区"
+        },
+        {
+          "name": "Amazon VPC IP Address Manager（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon VPC IP Address Manager（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Network Firewall（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Network Firewall（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Partner Central",
+          "status": "operational",
+          "group": "AWS 中国区"
+        },
+        {
+          "name": "Amazon Resource Explorer（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Resource Explorer（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Resource Groups（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Resource Groups（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon S3 Replication Time Control（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon S3 Replication Time Control（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Account Management",
+          "status": "operational",
+          "group": "AWS 中国区"
+        },
+        {
+          "name": "Amazon Verified Permissions（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Verified Permissions（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon App Mesh（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon App Mesh（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon AppConfig（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon AppConfig（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon AppSync（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon AppSync（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Athena（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Athena（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Auto Scaling（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Auto Scaling（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Batch（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Batch（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Bedrock AgentCore（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Bedrock AgentCore（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Billing Console",
+          "status": "operational",
+          "group": "AWS 中国区"
+        },
+        {
+          "name": "Amazon Cloud Map（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Cloud Map（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon CloudFormation（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon CloudFormation（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon CloudFront",
+          "status": "operational",
+          "group": "AWS 中国区"
+        },
+        {
+          "name": "Amazon CloudTrail（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon CloudTrail（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon CloudWatch（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon CloudWatch（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon CloudWatch Application Insights（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon CloudWatch Application Insights（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon CloudWatch Synthetics（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon CloudWatch Synthetics（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon CodeBuild（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon CodeBuild（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon CodeCommit（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon CodeCommit（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon CodeDeploy（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon CodeDeploy（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon CodePipeline（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon CodePipeline（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Cognito（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Compute Optimizer（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Compute Optimizer（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Config（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Config（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Data Lifecycle Manager（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Data Lifecycle Manager（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon DataSync（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon DataSync（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Glue DataBrew（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Glue DataBrew（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Database Migration Service（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Database Migration Service（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Direct Connect（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Direct Connect（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Directory Service（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Directory Service（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon DocumentDB（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon DocumentDB（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon DynamoDB（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon DynamoDB（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Elastic Compute Cloud（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Elastic Compute Cloud（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon EC2 Instance Connect（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon EC2 Instance Connect（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "EC2 Serial Console（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "EC2 Serial Console（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Elastic Container Registry（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Elastic Container Registry（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Elastic File System（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Elastic File System（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Elastic Load Balancing（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Elastic Load Balancing（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Elastic MapReduce（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Elastic MapReduce（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon EMR Serverless（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon EMR Serverless（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon ElastiCache（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon ElastiCache（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Elastic Beanstalk（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Elastic Beanstalk（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Elastic Container Service（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Elastic Container Service（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Elastic Kubernetes Service（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Elastic Kubernetes Service（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon EventBridge（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon EventBridge（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon EventBridge Scheduler（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon EventBridge Scheduler（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon FSx（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon FSx（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Fargate（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Fargate（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Firewall Manager（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Firewall Manager（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon FreeRTOS（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon FreeRTOS（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon GameLift Servers（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon GameLift Servers（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Glacier（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Glacier（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Glue（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Glue（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon IoT Greengrass（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon GuardDuty（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon GuardDuty（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Identity and Access Management",
+          "status": "operational",
+          "group": "AWS 中国区"
+        },
+        {
+          "name": "Amazon IAM Identity Center（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon IAM Identity Center（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Identity and Access Management Roles Anywhere（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Identity and Access Management Roles Anywhere（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "EC2 Image Builder（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "EC2 Image Builder（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Import/Export",
+          "status": "operational",
+          "group": "AWS 中国区"
+        },
+        {
+          "name": "Amazon Inspector（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Inspector（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Internet Connectivity（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Internet Connectivity（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon IoT Core（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon IoT Core（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon IoT Device Defender（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon IoT Device Defender（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon IoT Device Management（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon IoT Device Management（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon IoT SiteWise（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon IoT TwinMaker（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Key Management Service（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Key Management Service（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Kinesis Data Streams（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Kinesis Data Streams（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Managed Service for Apache Flink（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Managed Service for Apache Flink（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Data Firehose（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Data Firehose（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Kinesis Video Streams（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Lake Formation（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Lake Formation（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Lambda（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Lambda（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon Launch Wizard（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        },
+        {
+          "name": "Amazon Launch Wizard（Ningxia）",
+          "status": "operational",
+          "group": "Ningxia"
+        },
+        {
+          "name": "Amazon License Manager（Beijing）",
+          "status": "operational",
+          "group": "Beijing"
+        }
+      ],
+      "regions_note": "采集 cn-north-1 / cn-northwest-1 两个区域的公开事件与本地服务目录",
+      "active_incidents": []
+    },
     "cloudflare": {
       "id": "cloudflare",
       "name": "Cloudflare",
@@ -11,12 +832,12 @@
       "status": "degraded",
       "indicator": "minor",
       "description": "部分服务降级",
-      "updated_at": "2026-11-30T01:25:35Z",
+      "updated_at": "2026-11-30T15:30:14Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 6206
+        "latency_ms": 5755
       },
       "components": [
         {
@@ -35,14 +856,24 @@
           "group": "Latin America & the Caribbean"
         },
         {
-          "name": "Baghdad, Iraq - (BGW)",
-          "status": "maintenance",
+          "name": "Astara, Azerbaijan - (LLK)",
+          "status": "partial_outage",
           "group": "Middle East"
         },
         {
           "name": "Annaba, Algeria - (AAE)",
           "status": "partial_outage",
           "group": "Africa"
+        },
+        {
+          "name": "Baku, Azerbaijan - (GYD)",
+          "status": "maintenance",
+          "group": "Middle East"
+        },
+        {
+          "name": "Bangalore, India - (BLR)",
+          "status": "maintenance",
+          "group": "Asia"
         },
         {
           "name": "Canberra, Australia - (CBR)",
@@ -145,11 +976,6 @@
           "group": "Europe"
         },
         {
-          "name": "Hengshui, China - (SJW)",
-          "status": "maintenance",
-          "group": "Asia"
-        },
-        {
           "name": "Joinville, Brazil - (JOI)",
           "status": "partial_outage",
           "group": "Latin America & the Caribbean"
@@ -178,6 +1004,11 @@
           "name": "Jinan, China - (TNA)",
           "status": "maintenance",
           "group": "Asia"
+        },
+        {
+          "name": "Kampala, Uganda - (EBB)",
+          "status": "partial_outage",
+          "group": "Africa"
         },
         {
           "name": "Minsk, Belarus - (MSQ)",
@@ -233,6 +1064,11 @@
           "name": "Kuala Lumpur, Malaysia - (KUL)",
           "status": "maintenance",
           "group": "Asia"
+        },
+        {
+          "name": "Addis Ababa, Ethiopia - (ADD)",
+          "status": "partial_outage",
+          "group": "Africa"
         },
         {
           "name": "Saint Petersburg, Russia - (LED)",
@@ -325,7 +1161,7 @@
           "group": "Asia"
         },
         {
-          "name": "Chongqing, China - (CKG)",
+          "name": "Changzhou, China - (CZX)",
           "status": "partial_outage",
           "group": "Asia"
         },
@@ -340,8 +1176,8 @@
           "group": "Asia"
         },
         {
-          "name": "Chengdu, China - (CTU)",
-          "status": "maintenance",
+          "name": "Xingyi, China - (ACX)",
+          "status": "partial_outage",
           "group": "Asia"
         },
         {
@@ -403,21 +1239,6 @@
           "name": "Athens, Greece - (ATH)",
           "status": "operational",
           "group": "Europe"
-        },
-        {
-          "name": "Algiers, Algeria - (ALG)",
-          "status": "operational",
-          "group": "Africa"
-        },
-        {
-          "name": "Almaty, Kazakhstan - (ALA)",
-          "status": "operational",
-          "group": "Europe"
-        },
-        {
-          "name": "Astara, Azerbaijan - (LLK)",
-          "status": "operational",
-          "group": "Middle East"
         }
       ],
       "regions_note": "组件覆盖全球各数据中心，状态取自官方 Statuspage API",
@@ -435,9 +1256,9 @@
       "updated_at": "2026-11-19T18:04:36Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 3846
+        "latency_ms": 2358
       },
       "components": [
         {
@@ -856,9 +1677,9 @@
       "updated_at": "2026-11-27T00:01:12Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 3983
+        "latency_ms": 5348
       },
       "components": [
         {
@@ -1002,9 +1823,9 @@
       "updated_at": "2026-11-05T06:17:42Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 4077
+        "latency_ms": 8289
       },
       "components": [],
       "regions_note": "来自官方 incidents 接口，未结束的事件计为进行中",
@@ -1019,12 +1840,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "官方 RSS 无进行中事件",
-      "updated_at": "2026-11-30T02:00:00Z",
+      "updated_at": "2026-11-30T15:30:00Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 6172
+        "latency_ms": 2137
       },
       "components": [],
       "regions_note": "官方 RSS 只发布进行中的全球事件，区域级细节请查看官方状态页",
@@ -1034,20 +1855,821 @@
       "id": "tencent",
       "name": "腾讯云",
       "category": "cloud",
-      "adapter": "unavailable",
+      "adapter": "tencent",
       "official_url": "https://status.cloud.tencent.com/",
-      "status": "blocked",
-      "indicator": "blocked",
-      "description": "官方状态页无公开数据接口，请点官方链接查看",
-      "updated_at": null,
+      "status": "operational",
+      "indicator": "none",
+      "description": "所选地域产品运行正常（186 个）",
+      "updated_at": "2026-11-30T15:30:33Z",
       "collect": {
-        "state": "blocked",
-        "last_success_at": null,
-        "error": "官方状态页无公开数据接口，请点官方链接查看",
-        "latency_ms": null
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:30:51Z",
+        "error": null,
+        "latency_ms": 151
       },
-      "components": [],
-      "regions_note": "官方状态页为前端动态渲染，暂无公开数据接口",
+      "components": [
+        {
+          "name": "云服务器",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "轻量应用服务器",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "专用宿主机",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "弹性伸缩",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "自动化助手",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "批量计算",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "本地专用集群",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "专属可用区",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云托付物理服务器",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "容器服务",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "Serverless 容器服务",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "服务网格",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "容器镜像服务",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "Agent Runtime",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "消息队列 RocketMQ 版",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "消息队列 RabbitMQ 版",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "消息队列 Pulsar 版",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "消息队列 CMQ 版",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "消息队列 CKafka 版",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "弹性微服务",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "微服务引擎 TSE",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "微服务平台 TSF",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云函数",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "对象存储",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云硬盘",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "文件存储",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云 HDFS",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "智能媒资托管",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "数据万象",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "日志服务",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "TDSQL-C MySQL 版",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云数据库 MySQL",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云数据库 MariaDB",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云数据库 SQL Server",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云数据库 PostgreSQL",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "TDSQL MySQL 版",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "TDSQL PostgreSQL 版",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "腾讯云分布式缓存数据库",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云数据库 MongoDB",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "时序数据库 CTSDB",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "游戏数据库 TcaplusDB",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云数据库 KeeWiDB",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "数据库一体机 TData",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云数据库独享集群",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "数据传输服务",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "数据库智能管家 DBbrain",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "数据库备份服务",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "数据库管理",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "负载均衡",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "私有网络",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "专线接入",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云联网",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "NAT 网关",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "对等连接",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "VPN 连接",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "网络流日志",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "弹性公网 IP",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云游戏",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云桌面",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云加密机",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "密钥管理系统",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "凭据管理系统",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云访问安全代理",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "内容安全平台",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "设备安全",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "Web 应用防火墙",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "AI Agent安全网关",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "二进制软件成分分析",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "弹性 MapReduce",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "Elasticsearch Service",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "腾讯云数据仓库 TCHouse-P",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "腾讯云数据仓库 TCHouse-C",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "腾讯云数据仓库 TCHouse-D",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "流计算 Oceanus",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "数据湖计算 DLC",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "数据开发治理平台 WeData",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "人脸核身",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "语音识别",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "语音合成",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "文字识别",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "腾讯云大模型训推平台TI-ONE",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "机器翻译",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "Prometheus 监控服务",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云监控",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "应用性能观测",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云 API",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "私有域解析 Private DNS",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "短信",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "腾讯云区块链服务平台 TBaaS",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "微瓴同业开放平台",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "互动白板",
+          "status": "operational",
+          "group": "北京"
+        },
+        {
+          "name": "云服务器",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "轻量应用服务器",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "专用宿主机",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "弹性伸缩",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "自动化助手",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "批量计算",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "本地专用集群",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "专属可用区",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云托付物理服务器",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "Serverless 容器服务",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "容器服务",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "服务网格",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "容器镜像服务",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "Agent Runtime",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "消息队列 RocketMQ 版",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "消息队列 RabbitMQ 版",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "消息队列 Pulsar 版",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "消息队列 CMQ 版",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "消息队列 CKafka 版",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "弹性微服务",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "微服务引擎 TSE",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "微服务平台 TSF",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云函数",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "对象存储",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云硬盘",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "文件存储",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云 HDFS",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "智能媒资托管",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "数据万象",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "日志服务",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "TDSQL-C MySQL 版",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云数据库 MySQL",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云数据库 MariaDB",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云数据库 SQL Server",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云数据库 PostgreSQL",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "TDSQL MySQL 版",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "TDSQL PostgreSQL 版",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "腾讯云分布式缓存数据库",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云数据库 MongoDB",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "时序数据库 CTSDB",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "游戏数据库 TcaplusDB",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云数据库 KeeWiDB",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "数据库一体机 TData",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云数据库独享集群",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "数据传输服务",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "数据库智能管家 DBbrain",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "数据库备份服务",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "数据库管理",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "负载均衡",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "私有网络",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "专线接入",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云联网",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "NAT 网关",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "对等连接",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "VPN 连接",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "网络流日志",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "弹性公网 IP",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云游戏",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云桌面",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云加密机",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "密钥管理系统",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "凭据管理系统",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "云访问安全代理",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "内容安全平台",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "设备安全",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "Web 应用防火墙",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "AI Agent安全网关",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "二进制软件成分分析",
+          "status": "operational",
+          "group": "上海"
+        },
+        {
+          "name": "弹性 MapReduce",
+          "status": "operational",
+          "group": "上海"
+        }
+      ],
+      "regions_note": "采集北京、上海两个地域的产品状态，其他地域请查看官方页面",
       "active_incidents": []
     },
     "aliyun": {
@@ -1058,16 +2680,16 @@
       "official_url": "https://status.aliyun.com/",
       "status": "blocked",
       "indicator": "blocked",
-      "description": "官方状态页无公开数据接口，请点官方链接查看",
+      "description": "官方状态页依赖浏览器会话，暂不支持自动采集，请点官方链接查看",
       "updated_at": null,
       "collect": {
         "state": "blocked",
         "last_success_at": null,
-        "error": "官方状态页无公开数据接口，请点官方链接查看",
+        "error": "官方状态页依赖浏览器会话，暂不支持自动采集，请点官方链接查看",
         "latency_ms": null
       },
       "components": [],
-      "regions_note": "官方状态页为前端动态渲染，暂无公开数据接口",
+      "regions_note": "官方状态页的数据依赖浏览器会话内的私有接口，纯 HTTP 采集拿不到",
       "active_incidents": []
     },
     "anthropic": {
@@ -1075,16 +2697,16 @@
       "name": "Anthropic (Claude)",
       "category": "ai",
       "adapter": "statuspage",
-      "official_url": "https://status.anthropic.com/",
+      "official_url": "https://status.claude.com/",
       "status": "degraded",
       "indicator": "minor",
       "description": "部分服务降级",
-      "updated_at": "2026-11-30T01:49:07Z",
+      "updated_at": "2026-11-30T15:09:20Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 10150
+        "latency_ms": 2181
       },
       "components": [
         {
@@ -1150,40 +2772,354 @@
       "id": "deepseek",
       "name": "DeepSeek",
       "category": "ai",
-      "adapter": "unavailable",
-      "official_url": "https://www.deepseek.com/",
+      "adapter": "flashduty",
+      "official_url": "https://status.deepseek.com/",
       "status": "blocked",
       "indicator": "blocked",
-      "description": "官方未提供公开 Status Page，只能从官方渠道确认",
+      "description": "连接失败: EOF occurred in violation of protocol (_ssl.c:1129)",
       "updated_at": null,
       "collect": {
         "state": "blocked",
         "last_success_at": null,
-        "error": "官方未提供公开 Status Page，只能从官方渠道确认",
+        "error": "连接失败: EOF occurred in violation of protocol (_ssl.c:1129)",
         "latency_ms": null
       },
       "components": [],
-      "regions_note": "官方未提供公开 Status Page",
+      "regions_note": "FlashDuty 托管状态页，读取页面内嵌的组件与事件快照",
+      "active_incidents": []
+    },
+    "devin": {
+      "id": "devin",
+      "name": "Devin",
+      "category": "ai",
+      "adapter": "statuspage",
+      "official_url": "https://www.devinstatus.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-30T15:09:23Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:30:51Z",
+        "error": null,
+        "latency_ms": 5158
+      },
+      "components": [
+        {
+          "name": "Cloud Web Client",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Cloud Web Client (Enterprise)",
+          "status": "operational",
+          "group": "Enterprise"
+        },
+        {
+          "name": "Desktop Agent (Fedstart)",
+          "status": "operational",
+          "group": "Federal"
+        },
+        {
+          "name": "Cloud Agent",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Cloud Agent (Enterprise)",
+          "status": "operational",
+          "group": "Enterprise"
+        },
+        {
+          "name": "Enterprise Portal (Fedstart)",
+          "status": "operational",
+          "group": "Federal"
+        },
+        {
+          "name": "Desktop Agent",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Desktop Agent (Enterprise)",
+          "status": "operational",
+          "group": "Enterprise"
+        },
+        {
+          "name": "Desktop Tab (Fedstart)",
+          "status": "operational",
+          "group": "Federal"
+        },
+        {
+          "name": "Desktop Tab",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Desktop Tab (Enterprise)",
+          "status": "operational",
+          "group": "Enterprise"
+        },
+        {
+          "name": "Integrations",
+          "status": "operational",
+          "group": "核心服务"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    "factory": {
+      "id": "factory",
+      "name": "Factory (Droid)",
+      "category": "ai",
+      "adapter": "statuspage",
+      "official_url": "https://status.factory.ai/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-30T15:09:20Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:30:51Z",
+        "error": null,
+        "latency_ms": 3214
+      },
+      "components": [
+        {
+          "name": "api.factory.ai",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Anthropic",
+          "status": "operational",
+          "group": "Models"
+        },
+        {
+          "name": "Web App",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "OpenAI",
+          "status": "operational",
+          "group": "Models"
+        },
+        {
+          "name": "Gemini",
+          "status": "operational",
+          "group": "Models"
+        },
+        {
+          "name": "CLI",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Nemotron",
+          "status": "operational",
+          "group": "Models"
+        },
+        {
+          "name": "Desktop",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Droid Computers",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Grok",
+          "status": "operational",
+          "group": "Models"
+        },
+        {
+          "name": "GLM",
+          "status": "operational",
+          "group": "Models"
+        },
+        {
+          "name": "Kimi",
+          "status": "operational",
+          "group": "Models"
+        },
+        {
+          "name": "DeepSeek",
+          "status": "operational",
+          "group": "Models"
+        },
+        {
+          "name": "MiniMax",
+          "status": "operational",
+          "group": "Models"
+        }
+      ],
+      "regions_note": null,
       "active_incidents": []
     },
     "minimax": {
       "id": "minimax",
       "name": "MiniMax",
       "category": "ai",
-      "adapter": "unavailable",
-      "official_url": "https://status.minimax.io/",
-      "status": "blocked",
-      "indicator": "blocked",
-      "description": "官方状态页数据接口未公开，请点官方链接查看",
-      "updated_at": null,
+      "adapter": "flashduty",
+      "official_url": "https://status.minimax.cn/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部服务运行正常",
+      "updated_at": "2026-11-30T15:30:38Z",
       "collect": {
-        "state": "blocked",
-        "last_success_at": null,
-        "error": "官方状态页数据接口未公开，请点官方链接查看",
-        "latency_ms": null
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:30:51Z",
+        "error": null,
+        "latency_ms": 278
       },
-      "components": [],
-      "regions_note": "官方状态页由第三方托管，数据接口未公开",
+      "components": [
+        {
+          "name": "文本模型",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "图片生成",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Hailuo 系列",
+          "status": "operational",
+          "group": "视频生成"
+        },
+        {
+          "name": "语音合成",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "H3 系列",
+          "status": "operational",
+          "group": "视频生成"
+        }
+      ],
+      "regions_note": "FlashDuty 托管状态页，读取页面内嵌的组件与事件快照",
+      "active_incidents": []
+    },
+    "moonshot": {
+      "id": "moonshot",
+      "name": "Moonshot AI (Kimi)",
+      "category": "ai",
+      "adapter": "statuspage",
+      "official_url": "https://status.moonshot.cn/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-30T15:09:26Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:30:51Z",
+        "error": null,
+        "latency_ms": 924
+      },
+      "components": [
+        {
+          "name": "Website",
+          "status": "operational",
+          "group": "Kimi"
+        },
+        {
+          "name": "Open API",
+          "status": "operational",
+          "group": "SaaS"
+        },
+        {
+          "name": "K3.1 Pro",
+          "status": "operational",
+          "group": "Kimi Code"
+        },
+        {
+          "name": "API Service",
+          "status": "operational",
+          "group": "Kimi"
+        },
+        {
+          "name": "Open Platform Portal",
+          "status": "operational",
+          "group": "SaaS"
+        },
+        {
+          "name": "K3.1 Pro Highspeed",
+          "status": "operational",
+          "group": "Kimi Code"
+        },
+        {
+          "name": "Sign In / Sign Up",
+          "status": "operational",
+          "group": "Kimi"
+        },
+        {
+          "name": "K3",
+          "status": "operational",
+          "group": "Kimi Code"
+        },
+        {
+          "name": "File uploads",
+          "status": "operational",
+          "group": "Kimi"
+        },
+        {
+          "name": "K2.8 Preview",
+          "status": "operational",
+          "group": "Kimi Code"
+        },
+        {
+          "name": "K2.7 Code Highspeed",
+          "status": "operational",
+          "group": "Kimi Code"
+        },
+        {
+          "name": "Search",
+          "status": "operational",
+          "group": "Kimi"
+        },
+        {
+          "name": "Remote Control",
+          "status": "operational",
+          "group": "Kimi Code"
+        },
+        {
+          "name": "Model",
+          "status": "operational",
+          "group": "Kimi"
+        },
+        {
+          "name": "Vision Model",
+          "status": "operational",
+          "group": "Kimi"
+        },
+        {
+          "name": "Thinking Model",
+          "status": "operational",
+          "group": "Kimi"
+        },
+        {
+          "name": "Text Model",
+          "status": "operational",
+          "group": "Kimi"
+        },
+        {
+          "name": "Research Model",
+          "status": "operational",
+          "group": "Kimi"
+        },
+        {
+          "name": "K2 Model",
+          "status": "operational",
+          "group": "Kimi"
+        }
+      ],
+      "regions_note": null,
       "active_incidents": []
     },
     "openai": {
@@ -1198,9 +3134,9 @@
       "updated_at": "2026-10-16T20:01:40Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 2803
+        "latency_ms": 4706
       },
       "components": [
         {
@@ -1332,6 +3268,741 @@
       "regions_note": null,
       "active_incidents": []
     },
+    "opencode": {
+      "id": "opencode",
+      "name": "OpenCode",
+      "category": "ai",
+      "adapter": "opencode",
+      "official_url": "https://status.opencode.ai/",
+      "status": "degraded",
+      "indicator": "minor",
+      "description": "有 4 起进行中事件",
+      "updated_at": "2026-11-30T15:30:32Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:30:51Z",
+        "error": null,
+        "latency_ms": 3686
+      },
+      "components": [
+        {
+          "name": "Console API",
+          "status": "degraded",
+          "group": "Console"
+        },
+        {
+          "name": "Request logs",
+          "status": "operational",
+          "group": "Console"
+        },
+        {
+          "name": "Inference API",
+          "status": "operational",
+          "group": "Inference"
+        },
+        {
+          "name": "Go",
+          "status": "operational",
+          "group": "Inference"
+        },
+        {
+          "name": "Pay-as-you-go",
+          "status": "operational",
+          "group": "Inference"
+        },
+        {
+          "name": "Free inference",
+          "status": "degraded",
+          "group": "Inference"
+        }
+      ],
+      "regions_note": "来自官方状态接口；快照超过 3 分钟未更新视为监测断档",
+      "active_incidents": [
+        {
+          "id": "opencode:console-1795207592485",
+          "title": "错误率升高 · Console API",
+          "impact": "degraded",
+          "status": "in_progress",
+          "started_at": "2026-11-20T20:46:32Z",
+          "updated_at": "2026-11-20T20:46:32Z",
+          "url": "https://status.opencode.ai#incident-console-1795207592485"
+        },
+        {
+          "id": "opencode:go-1796050232502",
+          "title": "错误率升高 · Go（glm-5.3-flash）",
+          "impact": "degraded",
+          "status": "monitoring",
+          "started_at": "2026-11-30T14:50:32Z",
+          "updated_at": "2026-11-30T14:50:32Z",
+          "url": "https://status.opencode.ai#incident-go-1796050232502"
+        },
+        {
+          "id": "opencode:payg-1796050352502",
+          "title": "上游服务异常 · Pay-as-you-go（glm-5.3-flash）",
+          "impact": "degraded",
+          "status": "monitoring",
+          "started_at": "2026-11-30T14:52:32Z",
+          "updated_at": "2026-11-30T14:52:32Z",
+          "url": "https://status.opencode.ai#incident-go-1796050232502"
+        },
+        {
+          "id": "opencode:free-1796050412502",
+          "title": "响应变慢 · Free inference（beam-free）",
+          "impact": "degraded",
+          "status": "in_progress",
+          "started_at": "2026-11-30T14:53:32Z",
+          "updated_at": "2026-11-30T14:53:32Z",
+          "url": "https://status.opencode.ai#incident-free-1796050412502"
+        }
+      ]
+    },
+    "streamlake": {
+      "id": "streamlake",
+      "name": "StreamLake (快手)",
+      "category": "ai",
+      "adapter": "flashduty",
+      "official_url": "https://status.streamlake.com/",
+      "status": "blocked",
+      "indicator": "blocked",
+      "description": "连接失败: EOF occurred in violation of protocol (_ssl.c:1129)",
+      "updated_at": null,
+      "collect": {
+        "state": "blocked",
+        "last_success_at": null,
+        "error": "连接失败: EOF occurred in violation of protocol (_ssl.c:1129)",
+        "latency_ms": null
+      },
+      "components": [],
+      "regions_note": "FlashDuty 托管状态页，读取页面内嵌的组件与事件快照",
+      "active_incidents": []
+    },
+    "xai": {
+      "id": "xai",
+      "name": "xAI (Grok)",
+      "category": "ai",
+      "adapter": "xai",
+      "official_url": "https://status.x.ai/",
+      "status": "major_outage",
+      "indicator": "critical",
+      "description": "有 1 起进行中事件",
+      "updated_at": "2026-11-30T15:30:32Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:30:51Z",
+        "error": null,
+        "latency_ms": 2411
+      },
+      "components": [
+        {
+          "name": "Grok Build and Cursor: Desktop",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Build and Cursor: CLI",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Build and Cursor: iOS",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Build and Cursor: cursor.com",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Build and Cursor: Cloud Agents",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Build and Cursor: Automations",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Build and Cursor: Review Agents",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Build and Cursor: Review Agents (Bugbot)",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Build and Cursor: Review Agents (Security Review)",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Build and Cursor: Review Agents (Vulnerability Remediation)",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Build and Cursor: Review Agents (PR Routing & Approval)",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Build and Cursor: Review Agents (Rollouts)",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Build and Cursor: Agent SDK",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Build and Cursor: Dashboard",
+          "status": "operational",
+          "group": "Grok Build and Cursor"
+        },
+        {
+          "name": "Grok Bot",
+          "status": "operational",
+          "group": "Grok Bot"
+        },
+        {
+          "name": "Grok Bot: Desktop",
+          "status": "operational",
+          "group": "Grok Bot"
+        },
+        {
+          "name": "Grok Bot: iOS",
+          "status": "operational",
+          "group": "Grok Bot"
+        },
+        {
+          "name": "Grok Bot: Android",
+          "status": "operational",
+          "group": "Grok Bot"
+        },
+        {
+          "name": "Grok Bot: Bot computer",
+          "status": "operational",
+          "group": "Grok Bot"
+        },
+        {
+          "name": "Grok Bot: Voice",
+          "status": "operational",
+          "group": "Grok Bot"
+        },
+        {
+          "name": "Grok Bot: Imagine",
+          "status": "operational",
+          "group": "Grok Bot"
+        },
+        {
+          "name": "Grok: grok.com",
+          "status": "operational",
+          "group": "Grok"
+        },
+        {
+          "name": "Grok: iOS",
+          "status": "operational",
+          "group": "Grok"
+        },
+        {
+          "name": "Grok: Android",
+          "status": "operational",
+          "group": "Grok"
+        },
+        {
+          "name": "Grok: Grok in X",
+          "status": "operational",
+          "group": "Grok"
+        },
+        {
+          "name": "Grok: Voice",
+          "status": "operational",
+          "group": "Grok"
+        },
+        {
+          "name": "Grok: Imagine",
+          "status": "operational",
+          "group": "Grok"
+        },
+        {
+          "name": "Grok API: Chat",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Chat (Global, api.x.ai)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Chat (US, us.api.x.ai)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Chat (EU, eu-west-1.api.x.ai)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Imagine",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Imagine (Global)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Imagine (US)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Imagine (EU)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Voice",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Voice (v1/tts, Global)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Voice (v1/stt, Global)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Voice (v1/realtime, Global)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Voice (v1/tts, US)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Voice (v1/stt, US)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Voice (v1/realtime, US)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Voice (v1/tts, EU)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Voice (v1/stt, EU)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Voice (v1/realtime, EU)",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Tools, Files and Batches",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Grok API: Console",
+          "status": "operational",
+          "group": "Grok API"
+        },
+        {
+          "name": "Origin",
+          "status": "major_outage",
+          "group": "Origin"
+        },
+        {
+          "name": "Origin: Git hosting",
+          "status": "major_outage",
+          "group": "Origin"
+        },
+        {
+          "name": "Origin: Pull requests and merge queue",
+          "status": "major_outage",
+          "group": "Origin"
+        },
+        {
+          "name": "Accounts and Billing: Single Sign-On",
+          "status": "operational",
+          "group": "Accounts and Billing"
+        },
+        {
+          "name": "Accounts and Billing: Subscriptions and payments",
+          "status": "operational",
+          "group": "Accounts and Billing"
+        },
+        {
+          "name": "Accounts and Billing: Usage limits and credits",
+          "status": "operational",
+          "group": "Accounts and Billing"
+        },
+        {
+          "name": "Accounts and Billing: Admin APIs",
+          "status": "operational",
+          "group": "Accounts and Billing"
+        },
+        {
+          "name": "Accounts and Billing: Admin APIs (Cursor Admin API)",
+          "status": "operational",
+          "group": "Accounts and Billing"
+        },
+        {
+          "name": "Accounts and Billing: Admin APIs (Grok Management API)",
+          "status": "operational",
+          "group": "Accounts and Billing"
+        },
+        {
+          "name": "Websites: x.ai",
+          "status": "operational",
+          "group": "Websites"
+        },
+        {
+          "name": "Websites: Docs",
+          "status": "operational",
+          "group": "Websites"
+        },
+        {
+          "name": "Websites: Docs (docs.x.ai)",
+          "status": "operational",
+          "group": "Websites"
+        },
+        {
+          "name": "Websites: Docs (cursor.com/docs)",
+          "status": "operational",
+          "group": "Websites"
+        },
+        {
+          "name": "Third-party Model Providers",
+          "status": "operational",
+          "group": "Third-party Model Providers"
+        }
+      ],
+      "regions_note": "来自官方 /api/status 与进行中事件接口",
+      "active_incidents": [
+        {
+          "id": "xai:ps_5cb862f6c27e93ae",
+          "title": "Origin Reads and Writes Impacted",
+          "impact": "major_outage",
+          "status": "investigating",
+          "started_at": "2026-11-30T15:12:35Z",
+          "updated_at": "2026-11-30T15:12:35Z",
+          "url": "https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae"
+        }
+      ]
+    },
+    "apple": {
+      "id": "apple",
+      "name": "Apple（中国）",
+      "category": "devtool",
+      "adapter": "apple",
+      "official_url": "https://www.apple.com/cn/support/systemstatus/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部服务运行正常",
+      "updated_at": "2026-11-27T21:00:00Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:30:51Z",
+        "error": null,
+        "latency_ms": 2948
+      },
+      "components": [
+        {
+          "name": "App Store",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "Apple Creator Studio 内容中心",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "Apple Music",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "Apple Music 订阅",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "Apple Pay",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "Apple 活动邀请",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "Apple 校园教务管理",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "Apple 在线商店",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "Apple 账户",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "FaceTime 通话",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "Game Center",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "Global Service Exchange",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "HomeKit",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "HomeKit 安防视频",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 版 iWork",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 备忘录",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 储存空间升级",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 日历",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 书签和标签",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 提醒事项",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 联系人",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 网页 App（iCloud.com）",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 钥匙串",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 邮件",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 云备份",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 云盘",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 账户与登录",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iCloud 专用代理",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iMessage 信息",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iOS 设备激活",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "iWork 协作",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "macOS 软件更新",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "Mac App Store",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "Messages for Business",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "Siri",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "visionOS App Store",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "查找",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "地图 - 交通状况",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "地图 - 路线和导航",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "地图 - 搜索",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "地图 - 显示",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "股市",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "课堂时间",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "课业",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "屏幕使用时间",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "钱包",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "设备上的 AppleCare",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "天气",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "听写",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "通过 Apple 登录",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "邮包",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "与医生共享健康数据",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "照片",
+          "status": "operational",
+          "group": "Apple 服务"
+        },
+        {
+          "name": "专用云计算",
+          "status": "operational",
+          "group": "Apple 服务"
+        }
+      ],
+      "regions_note": "Apple 中国官网的服务状态数据（App Store、iCloud、Apple Music 等）",
+      "active_incidents": []
+    },
     "atlassian": {
       "id": "atlassian",
       "name": "Atlassian",
@@ -1341,12 +4012,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "全部系统运行正常",
-      "updated_at": "2026-11-30T01:48:29Z",
+      "updated_at": "2026-11-30T15:09:03Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 3152
+        "latency_ms": 2330
       },
       "components": [],
       "regions_note": null,
@@ -1361,12 +4032,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "全部系统运行正常",
-      "updated_at": "2026-11-30T01:47:49Z",
+      "updated_at": "2026-11-30T15:08:54Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 3005
+        "latency_ms": 1993
       },
       "components": [
         {
@@ -1582,12 +4253,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "全部系统运行正常",
-      "updated_at": "2026-11-30T01:48:20Z",
+      "updated_at": "2026-11-30T15:09:01Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 3366
+        "latency_ms": 2345
       },
       "components": [
         {
@@ -1663,12 +4334,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "全部系统运行正常",
-      "updated_at": "2026-11-30T01:49:06Z",
+      "updated_at": "2026-11-30T15:09:20Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 7666
+        "latency_ms": 5491
       },
       "components": [
         {
@@ -1734,12 +4405,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "全部系统运行正常",
-      "updated_at": "2026-11-30T01:48:30Z",
+      "updated_at": "2026-11-30T15:09:03Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 3073
+        "latency_ms": 2644
       },
       "components": [
         {
@@ -1965,12 +4636,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "全部系统运行正常",
-      "updated_at": "2026-11-30T01:48:44Z",
+      "updated_at": "2026-11-30T15:09:06Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 3188
+        "latency_ms": 2315
       },
       "components": [
         {
@@ -2271,12 +4942,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "全部系统运行正常",
-      "updated_at": "2026-11-30T01:47:47Z",
+      "updated_at": "2026-11-30T15:08:53Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 3867
+        "latency_ms": 3078
       },
       "components": [
         {
@@ -2500,9 +5171,9 @@
       "updated_at": "2026-11-26T03:14:54Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 3889
+        "latency_ms": 2483
       },
       "components": [
         {
@@ -2523,12 +5194,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "全部系统运行正常",
-      "updated_at": "2026-11-30T01:48:48Z",
+      "updated_at": "2026-11-30T15:09:07Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 3066
+        "latency_ms": 4148
       },
       "components": [
         {
@@ -2839,12 +5510,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "全部系统运行正常",
-      "updated_at": "2026-11-30T01:47:54Z",
+      "updated_at": "2026-11-30T15:08:55Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 2996
+        "latency_ms": 4296
       },
       "components": [
         {
@@ -2890,12 +5561,12 @@
       "status": "operational",
       "indicator": "none",
       "description": "全部系统运行正常",
-      "updated_at": "2026-11-30T01:48:53Z",
+      "updated_at": "2026-11-30T15:09:09Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 3144
+        "latency_ms": 3560
       },
       "components": [
         {
@@ -3064,9 +5735,9 @@
       "updated_at": "2026-11-11T18:58:05Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 6902
+        "latency_ms": 5142
       },
       "components": [
         {
@@ -3087,12 +5758,12 @@
       "status": "degraded",
       "indicator": "minor",
       "description": "部分服务降级",
-      "updated_at": "2026-11-30T01:47:49Z",
+      "updated_at": "2026-11-30T15:15:32Z",
       "collect": {
         "state": "ok",
-        "last_success_at": "2026-11-30T02:00:35Z",
+        "last_success_at": "2026-11-30T15:30:51Z",
         "error": null,
-        "latency_ms": 3288
+        "latency_ms": 3505
       },
       "components": [
         {
@@ -3106,28 +5777,8 @@
           "group": "CARRIER NETWORK"
         },
         {
-          "name": "SMS, Middle East & Africa",
+          "name": "Voice, Middle East & Africa",
           "status": "degraded",
-          "group": "CARRIER NETWORK"
-        },
-        {
-          "name": "Verify Silent Network Auth",
-          "status": "maintenance",
-          "group": "CARRIER NETWORK"
-        },
-        {
-          "name": "Lookup Identity Match",
-          "status": "maintenance",
-          "group": "CARRIER NETWORK"
-        },
-        {
-          "name": "Lookup SIM Swap",
-          "status": "maintenance",
-          "group": "CARRIER NETWORK"
-        },
-        {
-          "name": "Legacy Identity MatchAndAttributes",
-          "status": "maintenance",
           "group": "CARRIER NETWORK"
         },
         {
@@ -3494,18 +6145,38 @@
           "name": "Go Rooms",
           "status": "operational",
           "group": "PROGRAMMABLE VIDEO"
+        },
+        {
+          "name": "MMS Toll-Free, North America",
+          "status": "operational",
+          "group": "CARRIER NETWORK"
+        },
+        {
+          "name": "Bulk Export",
+          "status": "operational",
+          "group": "DEVELOPER TOOLS"
+        },
+        {
+          "name": "Flex Teams View",
+          "status": "operational",
+          "group": "FLEX"
+        },
+        {
+          "name": "Recording AU1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE AU1"
         }
       ],
       "regions_note": null,
       "active_incidents": [
         {
-          "id": "twilio:028bbnwt1p52",
-          "title": "SMS Delivery Delays from Twilio to MTN Yemen",
+          "id": "twilio:dqrbcq7tfy3j",
+          "title": "SMS Delivery Delays from Twilio to Orange Israel",
           "impact": "minor",
-          "status": "identified",
-          "started_at": "2026-11-28T15:30:21Z",
-          "updated_at": "2026-11-29T22:49:26Z",
-          "url": "https://stspg.io/8gnhykvbr6sg"
+          "status": "monitoring",
+          "started_at": "2026-11-30T07:58:44Z",
+          "updated_at": "2026-11-30T15:15:32Z",
+          "url": "https://stspg.io/5y85d17dy57g"
         },
         {
           "id": "twilio:q0wmp98qd05h",
@@ -3513,8 +6184,26 @@
           "impact": "minor",
           "status": "identified",
           "started_at": "2026-11-02T05:41:31Z",
-          "updated_at": "2026-11-29T14:55:46Z",
+          "updated_at": "2026-11-30T14:56:41Z",
           "url": "https://stspg.io/tbsjgc4grpsw"
+        },
+        {
+          "id": "twilio:kr49sgynyhk2",
+          "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt",
+          "impact": "minor",
+          "status": "identified",
+          "started_at": "2026-11-30T13:45:49Z",
+          "updated_at": "2026-11-30T14:49:35Z",
+          "url": "https://stspg.io/mk7xr8wvfwgz"
+        },
+        {
+          "id": "twilio:028bbnwt1p52",
+          "title": "SMS Delivery Delays from Twilio to MTN Yemen",
+          "impact": "minor",
+          "status": "identified",
+          "started_at": "2026-11-28T15:30:21Z",
+          "updated_at": "2026-11-30T14:21:51Z",
+          "url": "https://stspg.io/8gnhykvbr6sg"
         },
         {
           "id": "twilio:5zr9yh0c6f8g",
@@ -3522,7 +6211,7 @@
           "impact": "minor",
           "status": "monitoring",
           "started_at": "2026-11-18T15:56:21Z",
-          "updated_at": "2026-11-29T03:53:38Z",
+          "updated_at": "2026-11-30T03:59:59Z",
           "url": "https://stspg.io/kckjlns5dw48"
         },
         {
@@ -3533,24 +6222,6 @@
           "started_at": "2026-11-27T13:00:40Z",
           "updated_at": "2026-11-27T13:00:40Z",
           "url": "https://stspg.io/v1kl9d0j12hb"
-        },
-        {
-          "id": "twilio:g04jmfnsd54s",
-          "title": "United Kingdom Account Security Carrier Partner Maintenance - Vodafone",
-          "impact": "maintenance",
-          "status": "in_progress",
-          "started_at": "2026-11-29T22:00:00Z",
-          "updated_at": "2026-11-29T22:00:07Z",
-          "url": "https://stspg.io/fj8cyp4mdsvh"
-        },
-        {
-          "id": "twilio:w3qn6yylpn79",
-          "title": "United Kingdom Account Security Carrier Partner Maintenance - Vodafone",
-          "impact": "maintenance",
-          "status": "in_progress",
-          "started_at": "2026-11-29T21:00:00Z",
-          "updated_at": "2026-11-29T21:01:07Z",
-          "url": "https://stspg.io/pzz99hgb1mrk"
         }
       ]
     }

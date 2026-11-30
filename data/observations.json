@@ -197,198 +197,265 @@
     },
     "2026-11-30": {
       "cloudflare": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "degraded": 1
+          "degraded": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "digitalocean": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "flyio": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "azure": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "gcloud": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "aliyun": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "blocked": 1
+          "blocked": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "tencent": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "blocked": 1
+          "blocked": 1,
+          "operational": 3
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "openai": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "anthropic": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "degraded": 1
+          "degraded": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "deepseek": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "blocked": 1
+          "blocked": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "minimax": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "blocked": 1
+          "blocked": 1,
+          "operational": 3
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "github": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "npm": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "vercel": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "netlify": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "render": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "circleci": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "sentry": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "atlassian": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "supabase": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "mongodb": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "twilio": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "degraded": 1
+          "degraded": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "slack": {
-        "samples": 1,
+        "samples": 4,
         "counts": {
-          "operational": 1
+          "operational": 4
         },
         "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "last_at": "2026-11-30T15:30:51Z"
       },
       "discord": {
+        "samples": 4,
+        "counts": {
+          "operational": 4
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:30:51Z"
+      },
+      "moonshot": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-30T15:27:36Z",
+        "last_at": "2026-11-30T15:30:51Z"
+      },
+      "xai": {
+        "samples": 4,
+        "counts": {
+          "blocked": 1,
+          "major_outage": 3
+        },
+        "first_at": "2026-11-30T15:27:36Z",
+        "last_at": "2026-11-30T15:30:51Z"
+      },
+      "opencode": {
+        "samples": 3,
+        "counts": {
+          "degraded": 3
+        },
+        "first_at": "2026-11-30T15:27:36Z",
+        "last_at": "2026-11-30T15:30:51Z"
+      },
+      "devin": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-30T15:27:36Z",
+        "last_at": "2026-11-30T15:30:51Z"
+      },
+      "factory": {
+        "samples": 3,
+        "counts": {
+          "operational": 3
+        },
+        "first_at": "2026-11-30T15:27:36Z",
+        "last_at": "2026-11-30T15:30:51Z"
+      },
+      "streamlake": {
+        "samples": 3,
+        "counts": {
+          "blocked": 3
+        },
+        "first_at": "2026-11-30T15:27:36Z",
+        "last_at": "2026-11-30T15:30:51Z"
+      },
+      "aws": {
         "samples": 1,
         "counts": {
           "operational": 1
         },
-        "first_at": "2026-11-30T02:00:35Z",
-        "last_at": "2026-11-30T02:00:35Z"
+        "first_at": "2026-11-30T15:30:51Z",
+        "last_at": "2026-11-30T15:30:51Z"
+      },
+      "apple": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-30T15:30:51Z",
+        "last_at": "2026-11-30T15:30:51Z"
       }
     }
   },
-  "updated_at": "2026-11-30T02:00:35Z"
+  "updated_at": "2026-11-30T15:30:51Z"
 }

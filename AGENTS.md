@@ -4,7 +4,7 @@
 
 ## 目录职责
 
-- `collector/`：Python 采集器，只用标准库。新增厂商优先落在 `config.py` + `adapters/`。
+- `collector/`：Python 采集器，只用标准库。新增厂商优先落在 `config.py` + `adapters/`；协议相同的厂商（Statuspage、FlashDuty）只加配置，新协议才写适配器。
 - `web/`：纯静态前端，禁止引入构建链与外部 CDN。
 - `data/`：采集产物，同时作为 Pages 的种子数据提交。结构变更必须同步 `docs/data-contract.md`。
 - `docs/data-contract.md`：前端与采集器之间唯一的契约。改字段先改它。

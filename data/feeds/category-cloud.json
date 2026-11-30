@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T02:00:35Z",
-  "revision": "20261130T020035Z-ee398f3d1515f394",
+  "generated_at": "2026-11-30T15:30:51Z",
+  "revision": "20261130T153051Z-b11a58647d6f6b08",
   "site": "StatusPage",
   "scope": "云平台",
   "items": [
@@ -28,18 +28,6 @@
       "updated_at": "2026-11-26T23:59:14Z",
       "url": "",
       "summary": "An upstream provider is performing network maintenance on a subset of hosts in DFW on 2026-12-03 from 10:00 to 12:00 UTC (04:00 to 06:00 local time). A loss of connectivity for 5 minutes for apps on affected hosts is expected within the maintenance window."
-    },
-    {
-      "id": "cloudflare:0ocqieaifg7h",
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare",
-      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
-      "impact": "minor",
-      "status": "identified",
-      "started_at": "2026-11-10T01:53:58Z",
-      "updated_at": "2026-11-11T05:05:06Z",
-      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
-      "summary": "The issue has been identified and a fix is being implemented."
     }
   ]
 }

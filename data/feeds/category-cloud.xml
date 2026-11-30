@@ -5,7 +5,7 @@
     <link>https://debug-zhang.github.io/statuspage</link>
     <description>各厂商官方 Status Page 事件聚合</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 02:00:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:30:51 +0000</lastBuildDate>
     <item>
       <title>Network maintenance in LHR</title>
       <link>https://debug-zhang.github.io/statuspage</link>
@@ -21,14 +21,6 @@
       <pubDate>Thu, 26 Nov 2026 23:59:14 +0000</pubDate>
       <category>Fly.io</category>
       <description>[Fly.io] scheduled · An upstream provider is performing network maintenance on a subset of hosts in DFW on 2026-12-03 from 10:00 to 12:00 UTC (04:00 to 06:00 local time). A loss of connectivity for 5 minutes for apps on affected hosts is expected within the maintenance window.</description>
-    </item>
-    <item>
-      <title>Changes to Cloudflare Workers are not producing Event Subscription events</title>
-      <link>https://www.cloudflarestatus.com/incidents/0ocqieaifg7h</link>
-      <guid isPermaLink="false">cloudflare:0ocqieaifg7h</guid>
-      <pubDate>Tue, 10 Nov 2026 01:53:58 +0000</pubDate>
-      <category>Cloudflare</category>
-      <description>[Cloudflare] identified · The issue has been identified and a fix is being implemented.</description>
     </item>
   </channel>
 </rss>

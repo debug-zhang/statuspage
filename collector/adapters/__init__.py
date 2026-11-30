@@ -1,13 +1,19 @@
 # -*- coding: utf-8 -*-
 """采集适配器注册表。"""
 
-from . import azure_rss, gcloud, slack, statuspage
+from . import apple, aws_cn, azure_rss, flashduty, gcloud, opencode, slack, statuspage, tencent, xai
 
 ADAPTERS = {
     "statuspage": statuspage.collect,
     "slack": slack.collect,
     "azure_rss": azure_rss.collect,
     "gcloud": gcloud.collect,
+    "flashduty": flashduty.collect,
+    "xai": xai.collect,
+    "opencode": opencode.collect,
+    "tencent": tencent.collect,
+    "apple": apple.collect,
+    "aws_cn": aws_cn.collect,
 }
 
 

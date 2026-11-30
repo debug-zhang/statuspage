@@ -10,17 +10,22 @@
 
 ## 当前覆盖
 
-24 家官方状态源，其中 20 家可自动采集：
+32 家官方状态源，其中 29 家可自动采集：
 
 | 分类 | 平台 | 数据源 |
 | --- | --- | --- |
 | 云平台 | Cloudflare / DigitalOcean / Fly.io | Statuspage v2 API |
 | 云平台 | Microsoft Azure | 官方状态 RSS |
 | 云平台 | Google Cloud | 官方 incidents API |
-| 云平台 | 阿里云 / 腾讯云 | 无公开接口，保留官方链接并标注采集受阻 |
-| AI 服务 | OpenAI / Anthropic | Statuspage v2 API |
-| AI 服务 | DeepSeek / MiniMax | 无公开接口，保留官方链接并标注采集受阻 |
+| 云平台 | 腾讯云 | 官方公开 JSON 接口（北京 / 上海地域） |
+| 云平台 | AWS（中国） | health.amazonaws.cn 公开事件 + 服务目录 |
+| 云平台 | 阿里云 | 数据依赖浏览器会话内的私有接口，暂标注采集受阻 |
+| AI 服务 | OpenAI / Anthropic (Claude) / Moonshot AI / Devin / Factory | Statuspage v2 API |
+| AI 服务 | DeepSeek / MiniMax / StreamLake | FlashDuty 托管状态页（解析页面内嵌快照） |
+| AI 服务 | xAI (Grok) | 官方 `/api/status` 与进行中事件接口 |
+| AI 服务 | OpenCode | 官方 `/api/status`（超过 3 分钟未更新视为断档） |
 | 开发工具 | GitHub / npm / Vercel / Netlify / Render / CircleCI / Sentry / Atlassian / Supabase / MongoDB Atlas | Statuspage v2 API |
+| 开发工具 | Apple（中国） | 官网静态状态数据（JSONP） |
 | 通信与协作 | Twilio / Discord | Statuspage v2 API |
 | 通信与协作 | Slack | 官方 status API |
 
@@ -35,7 +40,7 @@
 
 ```
 collector/      Python 采集器（stdlib only）
-  adapters/     statuspage / slack / azure_rss / gcloud
+  adapters/     statuspage / flashduty / xai / opencode / tencent / aws_cn / apple / azure_rss / gcloud / slack
   model.py      状态归一化
   store.py      快照版本化、观测、日统计、事件账本
   feeds.py      JSON / RSS / Atom

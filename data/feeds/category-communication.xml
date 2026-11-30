@@ -5,14 +5,46 @@
     <link>https://debug-zhang.github.io/statuspage</link>
     <description>各厂商官方 Status Page 事件聚合</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 02:00:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:30:51 +0000</lastBuildDate>
+    <item>
+      <title>SMS Delivery Delays from Twilio to Orange Israel</title>
+      <link>https://stspg.io/5y85d17dy57g</link>
+      <guid isPermaLink="false">twilio:dqrbcq7tfy3j</guid>
+      <pubDate>Mon, 30 Nov 2026 07:58:44 +0000</pubDate>
+      <category>Twilio</category>
+      <description>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Orange network subscribers in Israel and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</description>
+    </item>
+    <item>
+      <title>Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</title>
+      <link>https://stspg.io/tbsjgc4grpsw</link>
+      <guid isPermaLink="false">twilio:q0wmp98qd05h</guid>
+      <pubDate>Mon, 02 Nov 2026 05:41:31 +0000</pubDate>
+      <category>Twilio</category>
+      <description>[Twilio] identified · Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.</description>
+    </item>
+    <item>
+      <title>Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt</title>
+      <link>https://stspg.io/mk7xr8wvfwgz</link>
+      <guid isPermaLink="false">twilio:kr49sgynyhk2</guid>
+      <pubDate>Mon, 30 Nov 2026 13:45:49 +0000</pubDate>
+      <category>Twilio</category>
+      <description>[Twilio] identified · Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to Vodafone network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.</description>
+    </item>
     <item>
       <title>SMS Delivery Delays from Twilio to MTN Yemen</title>
       <link>https://stspg.io/8gnhykvbr6sg</link>
       <guid isPermaLink="false">twilio:028bbnwt1p52</guid>
       <pubDate>Sat, 28 Nov 2026 15:30:21 +0000</pubDate>
       <category>Twilio</category>
-      <description>[Twilio] identified · Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.</description>
+      <description>[Twilio] identified · Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available.</description>
+    </item>
+    <item>
+      <title>Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia</title>
+      <link>https://stspg.io/kckjlns5dw48</link>
+      <guid isPermaLink="false">twilio:5zr9yh0c6f8g</guid>
+      <pubDate>Wed, 18 Nov 2026 15:56:21 +0000</pubDate>
+      <category>Twilio</category>
+      <description>[Twilio] monitoring · We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available.</description>
     </item>
     <item>
       <title>United Kingdom Account Security Carrier Partner Maintenance - Vodafone</title>
@@ -31,36 +63,12 @@
       <description>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</description>
     </item>
     <item>
-      <title>Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</title>
-      <link>https://stspg.io/tbsjgc4grpsw</link>
-      <guid isPermaLink="false">twilio:q0wmp98qd05h</guid>
-      <pubDate>Mon, 02 Nov 2026 05:41:31 +0000</pubDate>
-      <category>Twilio</category>
-      <description>[Twilio] identified · Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.</description>
-    </item>
-    <item>
-      <title>Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia</title>
-      <link>https://stspg.io/kckjlns5dw48</link>
-      <guid isPermaLink="false">twilio:5zr9yh0c6f8g</guid>
-      <pubDate>Wed, 18 Nov 2026 15:56:21 +0000</pubDate>
-      <category>Twilio</category>
-      <description>[Twilio] monitoring · We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available.</description>
-    </item>
-    <item>
       <title>Black Friday and Cyber Monday (November 27–30, 2026)</title>
       <link>https://stspg.io/v1kl9d0j12hb</link>
       <guid isPermaLink="false">twilio:yd4mkydzk7dt</guid>
       <pubDate>Fri, 27 Nov 2026 13:00:40 +0000</pubDate>
       <category>Twilio</category>
       <description>[Twilio] investigating · Due to expected high traffic on US mobile networks during Black Friday and Cyber Monday (November 27–30, 2026), you may experience temporary SMS and MMS delivery delays. Please visit our Help Center for additional information at Twilio Help Center: https://help.twilio.com/articles/58869431409947-Advisory-Potential-Message-Delays-During-Black-Friday-Cyber-Monday-2026.</description>
-    </item>
-    <item>
-      <title>Russia SMS Carrier Maintenance - Tele2</title>
-      <link>https://stspg.io/wlfdmphtfk8f</link>
-      <guid isPermaLink="false">twilio:1843shy1mtt7</guid>
-      <pubDate>Mon, 02 Nov 2026 20:00:00 +0000</pubDate>
-      <category>Twilio</category>
-      <description>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</description>
     </item>
   </channel>
 </rss>

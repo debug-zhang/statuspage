@@ -1,14 +1,199 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T02:00:35Z",
+  "generated_at": "2026-11-30T15:30:51Z",
   "incidents": [
+    {
+      "id": "twilio:dqrbcq7tfy3j",
+      "title": "SMS Delivery Delays from Twilio to Orange Israel",
+      "impact": "minor",
+      "status": "monitoring",
+      "started_at": "2026-11-30T07:58:44Z",
+      "updated_at": "2026-11-30T15:15:32Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/5y85d17dy57g",
+      "updates": [
+        {
+          "at": "2026-11-30T07:58:45Z",
+          "status": "investigating",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Orange network subscribers in Israel. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-30T09:04:29Z",
+          "status": "investigating",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Orange network subscribers in Israel. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-30T11:05:12Z",
+          "status": "investigating",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Orange network subscribers in Israel. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-30T14:29:35Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Orange network subscribers in Israel. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-30T15:15:32Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in SMS delivery from Twilio to Orange network subscribers in Israel and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "xai:ps_5cb862f6c27e93ae",
+      "title": "Origin Reads and Writes Impacted",
+      "impact": "major_outage",
+      "status": "investigating",
+      "started_at": "2026-11-30T15:12:35Z",
+      "updated_at": "2026-11-30T15:12:35Z",
+      "resolved_at": null,
+      "url": "https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae",
+      "updates": [
+        {
+          "at": "2026-11-30T15:12:35Z",
+          "status": "investigating",
+          "body": "We are investigating a service degradation affecting outgoing webhooks and PRs not getting updated following new commits being pushed to remote branches."
+        }
+      ],
+      "platform": "xai",
+      "platform_name": "xAI (Grok)"
+    },
+    {
+      "id": "twilio:q0wmp98qd05h",
+      "title": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+      "impact": "minor",
+      "status": "identified",
+      "started_at": "2026-11-02T05:41:31Z",
+      "updated_at": "2026-11-30T14:56:41Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/tbsjgc4grpsw",
+      "updates": [
+        {
+          "at": "2026-11-22T14:32:13Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-23T14:40:11Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-24T14:40:33Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-25T14:40:56Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-26T14:41:38Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-27T14:42:36Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-28T14:55:16Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-29T14:55:46Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-30T14:56:41Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "opencode:free-1796050412502",
+      "title": "响应变慢 · Free inference（beam-free）",
+      "impact": "degraded",
+      "status": "in_progress",
+      "started_at": "2026-11-30T14:53:32Z",
+      "updated_at": "2026-11-30T14:53:32Z",
+      "resolved_at": null,
+      "url": "https://status.opencode.ai#incident-free-1796050412502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1796050352502",
+      "title": "上游服务异常 · Pay-as-you-go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "monitoring",
+      "started_at": "2026-11-30T14:52:32Z",
+      "updated_at": "2026-11-30T14:52:32Z",
+      "resolved_at": null,
+      "url": "https://status.opencode.ai#incident-go-1796050232502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1796050232502",
+      "title": "错误率升高 · Go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "monitoring",
+      "started_at": "2026-11-30T14:50:32Z",
+      "updated_at": "2026-11-30T14:50:32Z",
+      "resolved_at": null,
+      "url": "https://status.opencode.ai#incident-go-1796050232502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "twilio:kr49sgynyhk2",
+      "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt",
+      "impact": "minor",
+      "status": "identified",
+      "started_at": "2026-11-30T13:45:49Z",
+      "updated_at": "2026-11-30T14:49:35Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/mk7xr8wvfwgz",
+      "updates": [
+        {
+          "at": "2026-11-30T13:45:50Z",
+          "status": "investigating",
+          "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to Vodafone subscribers in Egypt. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-30T14:47:01Z",
+          "status": "investigating",
+          "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to Vodafone subscribers in Egypt. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-30T14:49:35Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to Vodafone network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
     {
       "id": "twilio:028bbnwt1p52",
       "title": "SMS Delivery Delays from Twilio to MTN Yemen",
       "impact": "minor",
       "status": "identified",
       "started_at": "2026-11-28T15:30:21Z",
-      "updated_at": "2026-11-29T22:49:26Z",
+      "updated_at": "2026-11-30T14:21:51Z",
       "resolved_at": null,
       "url": "https://stspg.io/8gnhykvbr6sg",
       "updates": [
@@ -46,6 +231,223 @@
           "at": "2026-11-29T22:49:26Z",
           "status": "identified",
           "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-30T11:27:25Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Yemen and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-30T13:21:17Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-30T14:21:51Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+        }
+      ],
+      "platform": "twilio",
+      "platform_name": "Twilio"
+    },
+    {
+      "id": "opencode:free-1796046812502",
+      "title": "响应变慢 · Free inference（beam-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-30T13:53:32Z",
+      "updated_at": "2026-11-30T14:06:32Z",
+      "resolved_at": "2026-11-30T14:06:32Z",
+      "url": "https://status.opencode.ai#incident-free-1796046812502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1796041052502",
+      "title": "上游服务异常 · Pay-as-you-go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-30T12:17:32Z",
+      "updated_at": "2026-11-30T12:24:32Z",
+      "resolved_at": "2026-11-30T12:24:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1796041052502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1796041112502",
+      "title": "错误率升高 · Go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-30T12:18:32Z",
+      "updated_at": "2026-11-30T12:24:32Z",
+      "resolved_at": "2026-11-30T12:24:32Z",
+      "url": "https://status.opencode.ai#incident-go-1796041112502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1796035052502",
+      "title": "错误率升高 · Go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-30T10:37:32Z",
+      "updated_at": "2026-11-30T10:41:32Z",
+      "resolved_at": "2026-11-30T10:41:32Z",
+      "url": "https://status.opencode.ai#incident-go-1796035052502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1796035052502",
+      "title": "上游服务异常 · Pay-as-you-go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-30T10:37:32Z",
+      "updated_at": "2026-11-30T10:41:32Z",
+      "resolved_at": "2026-11-30T10:41:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1796035052502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1796032772502",
+      "title": "响应变慢 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-30T09:59:32Z",
+      "updated_at": "2026-11-30T10:11:32Z",
+      "resolved_at": "2026-11-30T10:11:32Z",
+      "url": "https://status.opencode.ai#incident-free-1796032772502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1796025332502",
+      "title": "上游服务异常 · Go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-30T07:55:32Z",
+      "updated_at": "2026-11-30T10:07:32Z",
+      "resolved_at": "2026-11-30T10:07:32Z",
+      "url": "https://status.opencode.ai#incident-go-1796025332502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1796025272502",
+      "title": "上游服务异常 · Pay-as-you-go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-30T07:54:32Z",
+      "updated_at": "2026-11-30T09:43:32Z",
+      "resolved_at": "2026-11-30T09:43:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1796025272502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1796021192502",
+      "title": "错误率升高 · Go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-30T06:46:32Z",
+      "updated_at": "2026-11-30T07:36:32Z",
+      "resolved_at": "2026-11-30T07:36:32Z",
+      "url": "https://status.opencode.ai#incident-go-1796021192502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1796021252502",
+      "title": "上游服务异常 · Pay-as-you-go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-30T06:47:32Z",
+      "updated_at": "2026-11-30T07:29:32Z",
+      "resolved_at": "2026-11-30T07:29:32Z",
+      "url": "https://status.opencode.ai#incident-go-1796021192502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1796019932502",
+      "title": "上游服务异常 · Pay-as-you-go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-30T06:25:32Z",
+      "updated_at": "2026-11-30T06:28:32Z",
+      "resolved_at": "2026-11-30T06:28:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1796019932502",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "twilio:5zr9yh0c6f8g",
+      "title": "Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "impact": "minor",
+      "status": "monitoring",
+      "started_at": "2026-11-18T15:56:21Z",
+      "updated_at": "2026-11-30T03:59:59Z",
+      "resolved_at": null,
+      "url": "https://stspg.io/kckjlns5dw48",
+      "updates": [
+        {
+          "at": "2026-11-24T21:31:48Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call silent and one-way audio from network subscribers in Colombia to a subset of Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-25T21:32:22Z",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing silent and one-way audio for voice calls from network subscribers in Colombia to a subset of Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-26T21:35:32Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-26T23:36:04Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-27T03:36:30Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-27T11:43:05Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-28T03:43:31Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-29T03:53:38Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
+        },
+        {
+          "at": "2026-11-30T03:59:59Z",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
         }
       ],
       "platform": "twilio",
@@ -110,112 +512,340 @@
       "platform_name": "Twilio"
     },
     {
-      "id": "twilio:q0wmp98qd05h",
-      "title": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
-      "impact": "minor",
-      "status": "identified",
-      "started_at": "2026-11-02T05:41:31Z",
-      "updated_at": "2026-11-29T14:55:46Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/tbsjgc4grpsw",
-      "updates": [
-        {
-          "at": "2026-11-22T14:32:13Z",
-          "status": "identified",
-          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
-        },
-        {
-          "at": "2026-11-23T14:40:11Z",
-          "status": "identified",
-          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
-        },
-        {
-          "at": "2026-11-24T14:40:33Z",
-          "status": "identified",
-          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
-        },
-        {
-          "at": "2026-11-25T14:40:56Z",
-          "status": "identified",
-          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
-        },
-        {
-          "at": "2026-11-26T14:41:38Z",
-          "status": "identified",
-          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
-        },
-        {
-          "at": "2026-11-27T14:42:36Z",
-          "status": "identified",
-          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
-        },
-        {
-          "at": "2026-11-28T14:55:16Z",
-          "status": "identified",
-          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
-        },
-        {
-          "at": "2026-11-29T14:55:46Z",
-          "status": "identified",
-          "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
+      "id": "opencode:payg-1795976492499",
+      "title": "上游服务异常 · Pay-as-you-go（gpt-6-luna）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-29T18:21:32Z",
+      "updated_at": "2026-11-29T18:24:32Z",
+      "resolved_at": "2026-11-29T18:24:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795976492499",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "twilio:5zr9yh0c6f8g",
-      "title": "Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
-      "impact": "minor",
-      "status": "monitoring",
-      "started_at": "2026-11-18T15:56:21Z",
-      "updated_at": "2026-11-29T03:53:38Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/kckjlns5dw48",
+      "id": "opencode:free-1795975472499",
+      "title": "响应变慢 · Free inference（nemotron-3.5-lightning-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-29T18:04:32Z",
+      "updated_at": "2026-11-29T18:05:32Z",
+      "resolved_at": "2026-11-29T18:05:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795975472499",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795973192499",
+      "title": "响应变慢 · Free inference（nemotron-3.5-lightning-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-29T17:26:32Z",
+      "updated_at": "2026-11-29T17:32:32Z",
+      "resolved_at": "2026-11-29T17:32:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795973192499",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795947332498",
+      "title": "响应变慢 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-29T10:15:32Z",
+      "updated_at": "2026-11-29T10:17:32Z",
+      "resolved_at": "2026-11-29T10:17:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795947332498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795922612498",
+      "title": "响应变慢 · Free inference（nemotron-3.5-lightning-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-29T03:23:32Z",
+      "updated_at": "2026-11-29T03:28:32Z",
+      "resolved_at": "2026-11-29T03:28:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795922612498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795917332498",
+      "title": "响应变慢 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-29T01:55:32Z",
+      "updated_at": "2026-11-29T01:56:32Z",
+      "resolved_at": "2026-11-29T01:56:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795917332498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795909232498",
+      "title": "响应变慢 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T23:40:32Z",
+      "updated_at": "2026-11-28T23:43:32Z",
+      "resolved_at": "2026-11-28T23:43:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795909232498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795895672498",
+      "title": "上游服务异常 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T19:54:32Z",
+      "updated_at": "2026-11-28T20:09:32Z",
+      "resolved_at": "2026-11-28T20:09:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795895672498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795895732498",
+      "title": "响应变慢 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T19:55:32Z",
+      "updated_at": "2026-11-28T19:56:32Z",
+      "resolved_at": "2026-11-28T19:56:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795895672498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795885832498",
+      "title": "上游服务异常 · Go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T17:10:32Z",
+      "updated_at": "2026-11-28T17:17:32Z",
+      "resolved_at": "2026-11-28T17:17:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795885832498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795885832498",
+      "title": "上游服务异常 · Pay-as-you-go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T17:10:32Z",
+      "updated_at": "2026-11-28T17:15:32Z",
+      "resolved_at": "2026-11-28T17:15:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795885832498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795876532498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T14:35:32Z",
+      "updated_at": "2026-11-28T15:39:32Z",
+      "resolved_at": "2026-11-28T15:39:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795876532498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795880252498",
+      "title": "响应变慢 · Free inference（nemotron-3.5-lightning-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T15:37:32Z",
+      "updated_at": "2026-11-28T15:39:32Z",
+      "resolved_at": "2026-11-28T15:39:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795880252498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795875392498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T14:16:32Z",
+      "updated_at": "2026-11-28T14:19:32Z",
+      "resolved_at": "2026-11-28T14:19:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795875392498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795872572498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T13:29:32Z",
+      "updated_at": "2026-11-28T13:45:32Z",
+      "resolved_at": "2026-11-28T13:45:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795872572498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795866812498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T11:53:32Z",
+      "updated_at": "2026-11-28T11:56:32Z",
+      "resolved_at": "2026-11-28T11:56:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795866812498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795837532498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T03:45:32Z",
+      "updated_at": "2026-11-28T11:25:32Z",
+      "resolved_at": "2026-11-28T11:25:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795837532498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795846952498",
+      "title": "上游服务异常 · Go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T06:22:32Z",
+      "updated_at": "2026-11-28T06:27:32Z",
+      "resolved_at": "2026-11-28T06:27:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795846952498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795830032498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T01:40:32Z",
+      "updated_at": "2026-11-28T03:07:32Z",
+      "resolved_at": "2026-11-28T03:07:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795830032498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795828952498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T01:22:32Z",
+      "updated_at": "2026-11-28T01:24:32Z",
+      "resolved_at": "2026-11-28T01:24:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795828952498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795824632498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-28T00:10:32Z",
+      "updated_at": "2026-11-28T00:13:32Z",
+      "resolved_at": "2026-11-28T00:13:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795824632498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795819352498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T22:42:32Z",
+      "updated_at": "2026-11-27T23:38:32Z",
+      "resolved_at": "2026-11-27T23:38:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795819352498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795806872498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T19:14:32Z",
+      "updated_at": "2026-11-27T22:20:32Z",
+      "resolved_at": "2026-11-27T22:20:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795806872498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "apple:iCloud 邮件-1000006004",
+      "title": "用户接收邮件时曾遇到延迟。",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T15:00:00Z",
+      "updated_at": "2026-11-27T21:00:00Z",
+      "resolved_at": "2026-11-27T21:00:00Z",
+      "url": "",
       "updates": [
         {
-          "at": "2026-11-24T21:31:48Z",
-          "status": "identified",
-          "body": "Twilio customers may be experiencing voice call silent and one-way audio from network subscribers in Colombia to a subset of Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+          "at": "2026-11-27T15:00:00Z",
+          "status": "resolved",
+          "body": "用户接收邮件时曾遇到延迟。"
         },
         {
-          "at": "2026-11-25T21:32:22Z",
-          "status": "identified",
-          "body": "Twilio customers may be experiencing silent and one-way audio for voice calls from network subscribers in Colombia to a subset of Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
-        },
-        {
-          "at": "2026-11-26T21:35:32Z",
-          "status": "monitoring",
-          "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
-        },
-        {
-          "at": "2026-11-26T23:36:04Z",
-          "status": "monitoring",
-          "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
-        },
-        {
-          "at": "2026-11-27T03:36:30Z",
-          "status": "monitoring",
-          "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
-        },
-        {
-          "at": "2026-11-27T11:43:05Z",
-          "status": "monitoring",
-          "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
-        },
-        {
-          "at": "2026-11-28T03:43:31Z",
-          "status": "monitoring",
-          "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
-        },
-        {
-          "at": "2026-11-29T03:53:38Z",
-          "status": "monitoring",
-          "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
+          "at": "2026-11-27T21:00:00Z",
+          "status": "resolved",
+          "body": "已恢复"
         }
       ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
+      "platform": "apple",
+      "platform_name": "Apple（中国）"
+    },
+    {
+      "id": "opencode:go-1795809212498",
+      "title": "错误率升高 · Go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T19:53:32Z",
+      "updated_at": "2026-11-27T19:57:32Z",
+      "resolved_at": "2026-11-27T19:57:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795809212498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
       "id": "anthropic:3vbyqgnswwxq",
@@ -252,6 +882,32 @@
       "platform_name": "Anthropic (Claude)"
     },
     {
+      "id": "opencode:payg-1795791932498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T15:05:32Z",
+      "updated_at": "2026-11-27T18:58:32Z",
+      "resolved_at": "2026-11-27T18:58:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795791932498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795781192498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T12:06:32Z",
+      "updated_at": "2026-11-27T14:26:32Z",
+      "resolved_at": "2026-11-27T14:26:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795781192498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
       "id": "twilio:yd4mkydzk7dt",
       "title": "Black Friday and Cyber Monday (November 27–30, 2026)",
       "impact": "none",
@@ -269,6 +925,136 @@
       ],
       "platform": "twilio",
       "platform_name": "Twilio"
+    },
+    {
+      "id": "opencode:payg-1795776692498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T10:51:32Z",
+      "updated_at": "2026-11-27T11:44:32Z",
+      "resolved_at": "2026-11-27T11:44:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795776692498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795774772498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T10:19:32Z",
+      "updated_at": "2026-11-27T10:33:32Z",
+      "resolved_at": "2026-11-27T10:33:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795774772498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795756892498",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T05:21:32Z",
+      "updated_at": "2026-11-27T10:00:32Z",
+      "resolved_at": "2026-11-27T10:00:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795756892498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795769432498",
+      "title": "响应变慢 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T08:50:32Z",
+      "updated_at": "2026-11-27T08:52:32Z",
+      "resolved_at": "2026-11-27T08:52:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795769432498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795766072498",
+      "title": "响应变慢 · Free inference（deepseek-v4.1-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T07:54:32Z",
+      "updated_at": "2026-11-27T07:57:32Z",
+      "resolved_at": "2026-11-27T07:57:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795766072498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795763612498",
+      "title": "响应变慢 · Free inference（nemotron-3.5-lightning-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T07:13:32Z",
+      "updated_at": "2026-11-27T07:19:32Z",
+      "resolved_at": "2026-11-27T07:19:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795763612498",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795754072497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T04:34:32Z",
+      "updated_at": "2026-11-27T04:37:32Z",
+      "resolved_at": "2026-11-27T04:37:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795754072497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795743212497",
+      "title": "上游服务异常 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T01:33:32Z",
+      "updated_at": "2026-11-27T03:49:32Z",
+      "resolved_at": "2026-11-27T03:49:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795743212497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795741292497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T01:01:32Z",
+      "updated_at": "2026-11-27T01:02:32Z",
+      "resolved_at": "2026-11-27T01:02:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795741292497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795733912497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T22:58:32Z",
+      "updated_at": "2026-11-27T00:04:32Z",
+      "resolved_at": "2026-11-27T00:04:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795733912497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
       "id": "flyio:01M8D4WPHDX80K71KJC2KKDPX1",
@@ -309,6 +1095,175 @@
       "platform_name": "Fly.io"
     },
     {
+      "id": "opencode:go-1795729772497",
+      "title": "上游服务异常 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T21:49:32Z",
+      "updated_at": "2026-11-26T21:57:32Z",
+      "resolved_at": "2026-11-26T21:57:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795729772497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795726712497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T20:58:32Z",
+      "updated_at": "2026-11-26T21:03:32Z",
+      "resolved_at": "2026-11-26T21:03:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795726712497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795723892497",
+      "title": "上游服务异常 · Free inference（nemotron-3.5-lightning-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T20:11:32Z",
+      "updated_at": "2026-11-26T20:28:32Z",
+      "resolved_at": "2026-11-26T20:28:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795723892497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795724732497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T20:25:32Z",
+      "updated_at": "2026-11-26T20:28:32Z",
+      "resolved_at": "2026-11-26T20:28:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795724732497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795722512497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T19:48:32Z",
+      "updated_at": "2026-11-26T19:58:32Z",
+      "resolved_at": "2026-11-26T19:58:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795722512497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795720592497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T19:16:32Z",
+      "updated_at": "2026-11-26T19:19:32Z",
+      "resolved_at": "2026-11-26T19:19:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795720592497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795716992497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T18:16:32Z",
+      "updated_at": "2026-11-26T18:43:32Z",
+      "resolved_at": "2026-11-26T18:43:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795716992497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795711772497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T16:49:32Z",
+      "updated_at": "2026-11-26T16:51:32Z",
+      "resolved_at": "2026-11-26T16:51:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795711772497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795693232497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T11:40:32Z",
+      "updated_at": "2026-11-26T16:11:32Z",
+      "resolved_at": "2026-11-26T16:11:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795693232497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795697372497",
+      "title": "响应变慢 · Free inference（beam-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T12:49:32Z",
+      "updated_at": "2026-11-26T12:51:32Z",
+      "resolved_at": "2026-11-26T12:51:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795697372497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795681532497",
+      "title": "上游服务异常 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T08:25:32Z",
+      "updated_at": "2026-11-26T11:14:32Z",
+      "resolved_at": "2026-11-26T11:14:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795681532497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795668692497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T04:51:32Z",
+      "updated_at": "2026-11-26T08:08:32Z",
+      "resolved_at": "2026-11-26T08:08:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795668692497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795663592497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T03:26:32Z",
+      "updated_at": "2026-11-26T03:53:32Z",
+      "resolved_at": "2026-11-26T03:53:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795663592497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
       "id": "supabase:01M8AXJNMXQMPJYXTS8TQRTSKN",
       "title": "Scheduled maintenance: Shared Pooler (Supavisor), ap-south-1",
       "impact": "maintenance",
@@ -328,6 +1283,461 @@
       "platform_name": "Supabase"
     },
     {
+      "id": "opencode:payg-1795660052497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T02:27:32Z",
+      "updated_at": "2026-11-26T03:05:32Z",
+      "resolved_at": "2026-11-26T03:05:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795660052497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795655552497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T01:12:32Z",
+      "updated_at": "2026-11-26T02:09:32Z",
+      "resolved_at": "2026-11-26T02:09:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795655552497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795656572497",
+      "title": "上游服务异常 · Free inference（tidepool-alpha-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T01:29:32Z",
+      "updated_at": "2026-11-26T01:33:32Z",
+      "resolved_at": "2026-11-26T01:33:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795656572497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795653332497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-26T00:35:32Z",
+      "updated_at": "2026-11-26T00:37:32Z",
+      "resolved_at": "2026-11-26T00:37:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795653332497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795635872497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T19:44:32Z",
+      "updated_at": "2026-11-25T19:47:32Z",
+      "resolved_at": "2026-11-25T19:47:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795635872497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795632272497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T18:44:32Z",
+      "updated_at": "2026-11-25T19:07:32Z",
+      "resolved_at": "2026-11-25T19:07:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795632272497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795617092497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T14:31:32Z",
+      "updated_at": "2026-11-25T18:24:32Z",
+      "resolved_at": "2026-11-25T18:24:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795617092497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795628792497",
+      "title": "上游服务异常 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T17:46:32Z",
+      "updated_at": "2026-11-25T17:56:32Z",
+      "resolved_at": "2026-11-25T17:56:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795628792497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795610552497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T12:42:32Z",
+      "updated_at": "2026-11-25T14:12:32Z",
+      "resolved_at": "2026-11-25T14:12:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795610312497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795610312497",
+      "title": "响应变慢 · Free inference（beam-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T12:38:32Z",
+      "updated_at": "2026-11-25T12:50:32Z",
+      "resolved_at": "2026-11-25T12:50:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795610312497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795590512497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T07:08:32Z",
+      "updated_at": "2026-11-25T12:22:32Z",
+      "resolved_at": "2026-11-25T12:22:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795590512497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795601012497",
+      "title": "响应变慢 · Go（deepseek-v4.1-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T10:03:32Z",
+      "updated_at": "2026-11-25T10:09:32Z",
+      "resolved_at": "2026-11-25T10:09:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795601012497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795599392497",
+      "title": "响应变慢 · Go（deepseek-v4.1-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T09:36:32Z",
+      "updated_at": "2026-11-25T09:40:32Z",
+      "resolved_at": "2026-11-25T09:40:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795599392497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795591172497",
+      "title": "响应变慢 · Go（deepseek-v4.1-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T07:19:32Z",
+      "updated_at": "2026-11-25T09:19:32Z",
+      "resolved_at": "2026-11-25T09:19:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795591172497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795564952497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T00:02:32Z",
+      "updated_at": "2026-11-25T06:50:32Z",
+      "resolved_at": "2026-11-25T06:50:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795564952497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795588412497",
+      "title": "上游服务异常 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T06:33:32Z",
+      "updated_at": "2026-11-25T06:36:32Z",
+      "resolved_at": "2026-11-25T06:36:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795588412497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795585232497",
+      "title": "响应变慢 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T05:40:32Z",
+      "updated_at": "2026-11-25T05:42:32Z",
+      "resolved_at": "2026-11-25T05:42:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795585112497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795585112497",
+      "title": "响应变慢 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T05:38:32Z",
+      "updated_at": "2026-11-25T05:40:32Z",
+      "resolved_at": "2026-11-25T05:40:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795585112497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795582892497",
+      "title": "响应变慢 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T05:01:32Z",
+      "updated_at": "2026-11-25T05:04:32Z",
+      "resolved_at": "2026-11-25T05:04:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795582892497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795573352497",
+      "title": "响应变慢 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T02:22:32Z",
+      "updated_at": "2026-11-25T02:47:32Z",
+      "resolved_at": "2026-11-25T02:47:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795573352497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795573352497",
+      "title": "响应变慢 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-25T02:22:32Z",
+      "updated_at": "2026-11-25T02:41:32Z",
+      "resolved_at": "2026-11-25T02:41:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795573352497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795562012497",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T23:13:32Z",
+      "updated_at": "2026-11-24T23:24:32Z",
+      "resolved_at": "2026-11-24T23:24:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795562012497",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795560212493",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T22:43:32Z",
+      "updated_at": "2026-11-24T22:47:32Z",
+      "resolved_at": "2026-11-24T22:47:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795560212493",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795487732490",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T02:35:32Z",
+      "updated_at": "2026-11-24T22:26:32Z",
+      "resolved_at": "2026-11-24T22:26:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795487732490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795539632490",
+      "title": "错误率升高 · Go（gpt-6-luna）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T17:00:32Z",
+      "updated_at": "2026-11-24T17:04:32Z",
+      "resolved_at": "2026-11-24T17:04:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795539632490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795537712490",
+      "title": "上游服务异常 · Go（gpt-6-luna）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T16:28:32Z",
+      "updated_at": "2026-11-24T16:36:32Z",
+      "resolved_at": "2026-11-24T16:36:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795537712490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795535492490",
+      "title": "响应变慢 · Free inference（deepseek-v4.1-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T15:51:32Z",
+      "updated_at": "2026-11-24T16:30:32Z",
+      "resolved_at": "2026-11-24T16:30:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795534832490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795534832490",
+      "title": "响应变慢 · Go（deepseek-v4.1-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T15:40:32Z",
+      "updated_at": "2026-11-24T16:11:32Z",
+      "resolved_at": "2026-11-24T16:11:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795534832490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795529432490",
+      "title": "响应变慢 · Go（deepseek-v4.1-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T14:10:32Z",
+      "updated_at": "2026-11-24T15:02:32Z",
+      "resolved_at": "2026-11-24T15:02:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795529432490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795529732490",
+      "title": "响应变慢 · Free inference（deepseek-v4.1-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T14:15:32Z",
+      "updated_at": "2026-11-24T14:27:32Z",
+      "resolved_at": "2026-11-24T14:27:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795529432490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795526012490",
+      "title": "响应变慢 · Go（deepseek-v4.1-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T13:13:32Z",
+      "updated_at": "2026-11-24T13:24:32Z",
+      "resolved_at": "2026-11-24T13:24:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795526012490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795513832490",
+      "title": "上游服务异常 · Go（gpt-6-luna）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T09:50:32Z",
+      "updated_at": "2026-11-24T12:21:32Z",
+      "resolved_at": "2026-11-24T12:21:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795513832490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795518032490",
+      "title": "响应变慢 · Free inference（deepseek-v4.1-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T11:00:32Z",
+      "updated_at": "2026-11-24T11:56:32Z",
+      "resolved_at": "2026-11-24T11:56:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795518032490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795510352490",
+      "title": "响应变慢 · Free inference（deepseek-v4.1-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T08:52:32Z",
+      "updated_at": "2026-11-24T09:55:32Z",
+      "resolved_at": "2026-11-24T09:55:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795510352490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795511072490",
+      "title": "响应变慢 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T09:04:32Z",
+      "updated_at": "2026-11-24T09:22:32Z",
+      "resolved_at": "2026-11-24T09:22:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795510352490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
       "id": "supabase:01M85Y2NGV5PRYDSGPV90QJ3BM",
       "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-north-1",
       "impact": "maintenance",
@@ -345,6 +1755,19 @@
       ],
       "platform": "supabase",
       "platform_name": "Supabase"
+    },
+    {
+      "id": "opencode:payg-1795478612490",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-24T00:03:32Z",
+      "updated_at": "2026-11-24T02:19:32Z",
+      "resolved_at": "2026-11-24T02:19:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795478612490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
       "id": "supabase:01M85MEFQYHD9K46JB4P6V64Q9",
@@ -385,1240 +1808,1096 @@
       "platform_name": "Supabase"
     },
     {
-      "id": "supabase:01M7AHYK73ZAAYG8CSRJBMDTWH",
-      "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-central-2",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-13T13:36:00Z",
-      "updated_at": "2026-11-13T13:36:00Z",
-      "resolved_at": null,
-      "url": "",
-      "updates": [
-        {
-          "at": "2026-11-13T13:36:00Z",
-          "status": "investigating",
-          "body": "We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-central-2 region on Monday, November 30, from 13:00 to 15:00 UTC.\n\nDuring the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.\n\nDirect database connections and the Dedicated Pooler are not affected."
-        }
-      ],
-      "platform": "supabase",
-      "platform_name": "Supabase"
+      "id": "opencode:payg-1795465652489",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T20:27:32Z",
+      "updated_at": "2026-11-23T23:39:32Z",
+      "resolved_at": "2026-11-23T23:39:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795465652489",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "cloudflare:0ocqieaifg7h",
-      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
-      "impact": "minor",
-      "status": "identified",
-      "started_at": "2026-11-10T01:53:58Z",
-      "updated_at": "2026-11-11T05:05:06Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
-      "updates": [
-        {
-          "at": "2026-11-10T01:53:58Z",
-          "status": "investigating",
-          "body": "Changes to Cloudflare Workers are temporarily not producing Event Subscription events. We have intentionally disabled this feature due to an on-going issue. We are actively working to restore it, but this, regrettably, may take a while. Changes to Workers themselves are working normally. Already deployed Workers are entirely unaffected."
-        },
-        {
-          "at": "2026-11-11T05:05:06Z",
-          "status": "identified",
-          "body": "The issue has been identified and a fix is being implemented."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
+      "id": "opencode:free-1795471592490",
+      "title": "上游服务异常 · Free inference（big-pickle, hy4-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T22:06:32Z",
+      "updated_at": "2026-11-23T22:11:32Z",
+      "resolved_at": "2026-11-23T22:11:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795471592490",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "twilio:1843shy1mtt7",
-      "title": "Russia SMS Carrier Maintenance - Tele2",
-      "impact": "maintenance",
+      "id": "opencode:free-1795465892489",
+      "title": "上游服务异常 · Free inference（nemotron-3.5-lightning-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T20:31:32Z",
+      "updated_at": "2026-11-23T20:41:32Z",
+      "resolved_at": "2026-11-23T20:41:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795465892489",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795460552489",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T19:02:32Z",
+      "updated_at": "2026-11-23T20:07:32Z",
+      "resolved_at": "2026-11-23T20:07:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795460552489",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795413752488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T06:02:32Z",
+      "updated_at": "2026-11-23T18:39:32Z",
+      "resolved_at": "2026-11-23T18:39:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795413752488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795452752489",
+      "title": "响应变慢 · Free inference（beam-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T16:52:32Z",
+      "updated_at": "2026-11-23T16:56:32Z",
+      "resolved_at": "2026-11-23T16:56:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795452752489",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795441352488",
+      "title": "响应变慢 · Free inference（beam-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T13:42:32Z",
+      "updated_at": "2026-11-23T13:55:32Z",
+      "resolved_at": "2026-11-23T13:55:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795441352488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795434452488",
+      "title": "响应变慢 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T11:47:32Z",
+      "updated_at": "2026-11-23T11:51:32Z",
+      "resolved_at": "2026-11-23T11:51:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795434392488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795434392488",
+      "title": "响应变慢 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T11:46:32Z",
+      "updated_at": "2026-11-23T11:50:32Z",
+      "resolved_at": "2026-11-23T11:50:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795434392488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795431692488",
+      "title": "上游服务异常 · Go（glm-5.3-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T11:01:32Z",
+      "updated_at": "2026-11-23T11:30:32Z",
+      "resolved_at": "2026-11-23T11:30:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795431692488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795431692488",
+      "title": "响应变慢 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T11:01:32Z",
+      "updated_at": "2026-11-23T11:20:32Z",
+      "resolved_at": "2026-11-23T11:20:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795431692488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795425872488",
+      "title": "响应变慢 · Free inference（deepseek-v4.1-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T09:24:32Z",
+      "updated_at": "2026-11-23T09:27:32Z",
+      "resolved_at": "2026-11-23T09:27:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795425872488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795425872488",
+      "title": "响应变慢 · Go（deepseek-v4.1-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T09:24:32Z",
+      "updated_at": "2026-11-23T09:26:32Z",
+      "resolved_at": "2026-11-23T09:26:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795425872488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795423532488",
+      "title": "上游服务异常 · Free inference（hy4-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T08:45:32Z",
+      "updated_at": "2026-11-23T09:01:32Z",
+      "resolved_at": "2026-11-23T09:01:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795423532488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795412252488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T05:37:32Z",
+      "updated_at": "2026-11-23T05:41:32Z",
+      "resolved_at": "2026-11-23T05:41:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795412252488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795410272488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T05:04:32Z",
+      "updated_at": "2026-11-23T05:14:32Z",
+      "resolved_at": "2026-11-23T05:14:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795410272488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795404572488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T03:29:32Z",
+      "updated_at": "2026-11-23T03:31:32Z",
+      "resolved_at": "2026-11-23T03:31:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795404572488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795402232488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T02:50:32Z",
+      "updated_at": "2026-11-23T03:06:32Z",
+      "resolved_at": "2026-11-23T03:06:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795402232488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795398452488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T01:47:32Z",
+      "updated_at": "2026-11-23T01:49:32Z",
+      "resolved_at": "2026-11-23T01:49:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795398452488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795395392488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T00:56:32Z",
+      "updated_at": "2026-11-23T00:58:32Z",
+      "resolved_at": "2026-11-23T00:58:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795395392488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795393832488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-23T00:30:32Z",
+      "updated_at": "2026-11-23T00:31:32Z",
+      "resolved_at": "2026-11-23T00:31:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795393832488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795391432488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T23:50:32Z",
+      "updated_at": "2026-11-22T23:52:32Z",
+      "resolved_at": "2026-11-22T23:52:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795391432488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795390292488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T23:31:32Z",
+      "updated_at": "2026-11-22T23:32:32Z",
+      "resolved_at": "2026-11-22T23:32:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795390292488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795388312488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T22:58:32Z",
+      "updated_at": "2026-11-22T22:59:32Z",
+      "resolved_at": "2026-11-22T22:59:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795388312488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795385972488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T22:19:32Z",
+      "updated_at": "2026-11-22T22:37:32Z",
+      "resolved_at": "2026-11-22T22:37:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795385972488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795381892488",
+      "title": "上游服务异常 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T21:11:32Z",
+      "updated_at": "2026-11-22T21:21:32Z",
+      "resolved_at": "2026-11-22T21:21:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795381892488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795381952488",
+      "title": "上游服务异常 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T21:12:32Z",
+      "updated_at": "2026-11-22T21:19:32Z",
+      "resolved_at": "2026-11-22T21:19:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795381892488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795379672488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T20:34:32Z",
+      "updated_at": "2026-11-22T20:56:32Z",
+      "resolved_at": "2026-11-22T20:56:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795379672488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795374272488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T19:04:32Z",
+      "updated_at": "2026-11-22T20:02:32Z",
+      "resolved_at": "2026-11-22T20:02:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795374272488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795376432488",
+      "title": "上游服务异常 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T19:40:32Z",
+      "updated_at": "2026-11-22T19:45:32Z",
+      "resolved_at": "2026-11-22T19:45:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795376432488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795376492488",
+      "title": "上游服务异常 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T19:41:32Z",
+      "updated_at": "2026-11-22T19:43:32Z",
+      "resolved_at": "2026-11-22T19:43:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795376432488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795374152488",
+      "title": "上游服务异常 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T19:02:32Z",
+      "updated_at": "2026-11-22T19:07:32Z",
+      "resolved_at": "2026-11-22T19:07:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795374152488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795355012488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T13:43:32Z",
+      "updated_at": "2026-11-22T18:38:32Z",
+      "resolved_at": "2026-11-22T18:38:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795355012488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795371692488",
+      "title": "上游服务异常 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T18:21:32Z",
+      "updated_at": "2026-11-22T18:22:32Z",
+      "resolved_at": "2026-11-22T18:22:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795371692488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795369652488",
+      "title": "上游服务异常 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T17:47:32Z",
+      "updated_at": "2026-11-22T18:01:32Z",
+      "resolved_at": "2026-11-22T18:01:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795369652488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795369712488",
+      "title": "上游服务异常 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T17:48:32Z",
+      "updated_at": "2026-11-22T18:01:32Z",
+      "resolved_at": "2026-11-22T18:01:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795369652488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795361432488",
+      "title": "响应变慢 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T15:30:32Z",
+      "updated_at": "2026-11-22T15:49:32Z",
+      "resolved_at": "2026-11-22T15:49:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795361432488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:free-1795361552488",
+      "title": "响应变慢 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T15:32:32Z",
+      "updated_at": "2026-11-22T15:41:32Z",
+      "resolved_at": "2026-11-22T15:41:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795361432488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795351232488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T12:40:32Z",
+      "updated_at": "2026-11-22T12:42:32Z",
+      "resolved_at": "2026-11-22T12:42:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795351232488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795348052488",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T11:47:32Z",
+      "updated_at": "2026-11-22T11:52:32Z",
+      "resolved_at": "2026-11-22T11:52:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795348052488",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795336112487",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T08:28:32Z",
+      "updated_at": "2026-11-22T08:36:32Z",
+      "resolved_at": "2026-11-22T08:36:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795336112487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795332152487",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T07:22:32Z",
+      "updated_at": "2026-11-22T07:47:32Z",
+      "resolved_at": "2026-11-22T07:47:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795332152487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795330232487",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T06:50:32Z",
+      "updated_at": "2026-11-22T07:03:32Z",
+      "resolved_at": "2026-11-22T07:03:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795330232487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795316492487",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T03:01:32Z",
+      "updated_at": "2026-11-22T03:08:32Z",
+      "resolved_at": "2026-11-22T03:08:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795316492487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795312052487",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-22T01:47:32Z",
+      "updated_at": "2026-11-22T01:49:32Z",
+      "resolved_at": "2026-11-22T01:49:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795312052487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795296992487",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T21:36:32Z",
+      "updated_at": "2026-11-21T21:41:32Z",
+      "resolved_at": "2026-11-21T21:41:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795296992487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795294592487",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T20:56:32Z",
+      "updated_at": "2026-11-21T21:19:32Z",
+      "resolved_at": "2026-11-21T21:19:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795294592487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795293032487",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T20:30:32Z",
+      "updated_at": "2026-11-21T20:39:32Z",
+      "resolved_at": "2026-11-21T20:39:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795293032487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795291772487",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T20:09:32Z",
+      "updated_at": "2026-11-21T20:10:32Z",
+      "resolved_at": "2026-11-21T20:10:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795291772487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795284512487",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T18:08:32Z",
+      "updated_at": "2026-11-21T19:51:32Z",
+      "resolved_at": "2026-11-21T19:51:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795284512487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795270352487",
+      "title": "上游服务异常 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T14:12:32Z",
+      "updated_at": "2026-11-21T17:24:32Z",
+      "resolved_at": "2026-11-21T17:24:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795270352487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795268072487",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T13:34:32Z",
+      "updated_at": "2026-11-21T13:44:32Z",
+      "resolved_at": "2026-11-21T13:44:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795268072487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795259432487",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T11:10:32Z",
+      "updated_at": "2026-11-21T11:29:32Z",
+      "resolved_at": "2026-11-21T11:29:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795259432487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795255952487",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T10:12:32Z",
+      "updated_at": "2026-11-21T10:13:32Z",
+      "resolved_at": "2026-11-21T10:13:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795255952487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795246052487",
+      "title": "上游服务异常 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T07:27:32Z",
+      "updated_at": "2026-11-21T08:47:32Z",
+      "resolved_at": "2026-11-21T08:47:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795246052487",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795238372485",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T05:19:32Z",
+      "updated_at": "2026-11-21T06:06:32Z",
+      "resolved_at": "2026-11-21T06:06:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795237652485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:go-1795237652485",
+      "title": "响应变慢 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T05:07:32Z",
+      "updated_at": "2026-11-21T05:10:32Z",
+      "resolved_at": "2026-11-21T05:10:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795237652485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795232972485",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T03:49:32Z",
+      "updated_at": "2026-11-21T04:41:32Z",
+      "resolved_at": "2026-11-21T04:41:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795232972485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795231112485",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T03:18:32Z",
+      "updated_at": "2026-11-21T03:21:32Z",
+      "resolved_at": "2026-11-21T03:21:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795231112485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795228952485",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T02:42:32Z",
+      "updated_at": "2026-11-21T03:01:32Z",
+      "resolved_at": "2026-11-21T03:01:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795228952485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795221212485",
+      "title": "上游服务异常 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-21T00:33:32Z",
+      "updated_at": "2026-11-21T02:11:32Z",
+      "resolved_at": "2026-11-21T02:11:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795221212485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795218032485",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T23:40:32Z",
+      "updated_at": "2026-11-21T00:11:32Z",
+      "resolved_at": "2026-11-21T00:11:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795218032485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795216412485",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T23:13:32Z",
+      "updated_at": "2026-11-20T23:14:32Z",
+      "resolved_at": "2026-11-20T23:14:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795216412485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795214252485",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T22:37:32Z",
+      "updated_at": "2026-11-20T22:53:32Z",
+      "resolved_at": "2026-11-20T22:53:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795214252485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:payg-1795191812485",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T16:23:32Z",
+      "updated_at": "2026-11-20T21:34:32Z",
+      "resolved_at": "2026-11-20T21:34:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795191812485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
+    },
+    {
+      "id": "opencode:console-1795207592485",
+      "title": "错误率升高 · Console API",
+      "impact": "degraded",
       "status": "in_progress",
-      "started_at": "2026-11-02T20:00:00Z",
-      "updated_at": "2026-11-02T20:01:08Z",
+      "started_at": "2026-11-20T20:46:32Z",
+      "updated_at": "2026-11-20T20:46:32Z",
       "resolved_at": null,
-      "url": "https://stspg.io/wlfdmphtfk8f",
-      "updates": [
-        {
-          "at": "2026-11-02T11:45:23Z",
-          "status": "scheduled",
-          "body": "<p>The Tele2 network in Russia is conducting a series of planned maintenances from 02 November 2026 at 12:00 PST until 30 November 2026 at 16:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Tele2 Belgium handsets.<br><br>Note, the maintenance will be carried out on each of the following dates and times:<br><br>02 November 2026 at 12:00 PST until 02 November 2026 at 16:00 PST<br>09 November 2026 at 12:00 PST until 09 November 2026 at 16:00 PST<br>11 November 2026 at 12:00 PST until 11 November 2026 at 16:00 PST<br>16 November 2026 at 12:00 PST until 16 November 2026 at 16:00 PST<br>18 November 2026 at 12:00 PST until 18 November 2026 at 16:00 PST<br>23 November 2026 at 12:00 PST until 23 November 2026 at 16:00 PST<br>25 November 2026 at 12:00 PST until 25 November 2026 at 16:00 PST<br>30 November 2026 at 12:00 PST until 30 November 2026 at 16:00 PST<br><br>We are aware of the short notice and are working with our Carrier Partners to provide earlier notification where possible.</p>"
-        },
-        {
-          "at": "2026-11-02T19:00:47Z",
-          "status": "scheduled",
-          "body": "Maintenance will begin as scheduled in 60 minutes."
-        },
-        {
-          "at": "2026-11-02T20:01:08Z",
-          "status": "in_progress",
-          "body": "Scheduled maintenance is currently in progress. We will provide updates as necessary."
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
+      "url": "https://status.opencode.ai#incident-console-1795207592485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "twilio:5cwbvdycbmxj",
-      "title": "Philippines SMS Carrier Maintenance - Globe Telecom",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-29T19:00:00Z",
-      "updated_at": "2026-10-29T10:34:13Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/k20hfdr0r52s",
-      "updates": [
-        {
-          "at": "2026-10-29T10:34:13Z",
-          "status": "scheduled",
-          "body": "<p>The Globe Telecom network in the Philippines is conducting a planned maintenance from 29 November 2026 at 11:00 PST until 29 November 2026 at 13:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Globe Telecom Philippines handsets.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
+      "id": "opencode:payg-1795190132485",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T15:55:32Z",
+      "updated_at": "2026-11-20T16:07:32Z",
+      "resolved_at": "2026-11-20T16:07:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795190132485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "mongodb:yhvvsfvwyf1h",
-      "title": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
-      "impact": "major",
-      "status": "monitoring",
-      "started_at": "2026-09-03T16:44:43Z",
-      "updated_at": "2026-09-03T16:47:21Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/jwd31x8yx3q5",
-      "updates": [
-        {
-          "at": "2026-09-03T16:44:43Z",
-          "status": "monitoring",
-          "body": "Please follow <a href=\"https://status.mongodb.com/incidents/7g5qmxgkc2y4\">the original status post</a> for updates on AWS me-central-1 and AWS me-south-1 issues."
-        },
-        {
-          "at": "2026-09-03T16:47:21Z",
-          "status": "monitoring",
-          "body": "We are continuing to monitor for any further issues."
-        }
-      ],
-      "platform": "mongodb",
-      "platform_name": "MongoDB Atlas"
+      "id": "opencode:payg-1795183592485",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T14:06:32Z",
+      "updated_at": "2026-11-20T15:17:32Z",
+      "resolved_at": "2026-11-20T15:17:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795183592485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "cloudflare:6p1uvxe3j4pt",
-      "title": "HNL (Honolulu) on 2026-12-01",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T12:00:00Z",
-      "updated_at": "2026-11-29T21:23:06Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/6p1uvxe3j4pt",
-      "updates": [
-        {
-          "at": "2026-11-29T21:23:06Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in HNL (Honolulu) datacenter on 2026-12-01 between 12:00 and 20:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
+      "id": "opencode:free-1795185152485",
+      "title": "上游服务异常 · Free inference（hy4-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T14:32:32Z",
+      "updated_at": "2026-11-20T14:49:32Z",
+      "resolved_at": "2026-11-20T14:49:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795185152485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "cloudflare:jczadeu7gbjn",
-      "title": "IND (Indianapolis) on 2026-12-01",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T08:00:00Z",
-      "updated_at": "2026-11-29T18:59:05Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/jczadeu7gbjn",
-      "updates": [
-        {
-          "at": "2026-11-29T18:59:05Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in IND (Indianapolis) datacenter on 2026-12-01 between 08:00 and 15:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
+      "id": "opencode:inference-1795184012485",
+      "title": "错误率升高 · Inference API",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T14:13:32Z",
+      "updated_at": "2026-11-20T14:22:32Z",
+      "resolved_at": "2026-11-20T14:22:32Z",
+      "url": "https://status.opencode.ai#incident-inference-1795184012485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "cloudflare:0i65nfqmwck0",
-      "title": "ATH (Athens) on 2026-11-30",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-30T22:00:00Z",
-      "updated_at": "2026-11-29T16:51:16Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/0i65nfqmwck0",
-      "updates": [
-        {
-          "at": "2026-11-29T16:51:16Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in ATH (Athens) datacenter between 2026-11-30 22:00 and 2026-12-01 06:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
+      "id": "opencode:go-1795184012485",
+      "title": "错误率升高 · Go",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T14:13:32Z",
+      "updated_at": "2026-11-20T14:14:32Z",
+      "resolved_at": "2026-11-20T14:14:32Z",
+      "url": "https://status.opencode.ai#incident-inference-1795184012485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "cloudflare:s16dou2sydaw",
-      "title": "BUD (Budapest) on 2026-12-02",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-02T23:00:00Z",
-      "updated_at": "2026-11-29T16:49:06Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/s16dou2sydaw",
-      "updates": [
-        {
-          "at": "2026-11-29T16:49:06Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in BUD (Budapest) datacenter between 2026-12-02 23:00 and 2026-12-03 08:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
+      "id": "opencode:free-1795184012485",
+      "title": "错误率升高 · Free inference",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T14:13:32Z",
+      "updated_at": "2026-11-20T14:14:32Z",
+      "resolved_at": "2026-11-20T14:14:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795183592485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "cloudflare:4v9wtqgp07t8",
-      "title": "DEL (New Delhi) on 2026-12-01",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T18:00:00Z",
-      "updated_at": "2026-11-29T16:37:46Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/4v9wtqgp07t8",
-      "updates": [
-        {
-          "at": "2026-11-29T16:37:46Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in DEL (New Delhi) datacenter between 2026-12-01 18:00 and 2026-12-02 02:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
+      "id": "opencode:payg-1795180592485",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T13:16:32Z",
+      "updated_at": "2026-11-20T13:48:32Z",
+      "resolved_at": "2026-11-20T13:48:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795180592485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "twilio:zcgwh45sx2hh",
-      "title": "Russia SMS Carrier Maintenance - MegaFon",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-03T20:00:00Z",
-      "updated_at": "2026-11-29T10:57:04Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/8yzxq6jdsl71",
-      "updates": [
-        {
-          "at": "2026-11-29T10:57:04Z",
-          "status": "scheduled",
-          "body": "<p>The MegaFon network in Russia is conducting a planned maintenance from 03 December 2026 at 12:00 PST until 03 December 2026 at 16:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to MegaFon Russia handsets.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
+      "id": "opencode:payg-1795176452485",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-argon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T12:07:32Z",
+      "updated_at": "2026-11-20T12:11:32Z",
+      "resolved_at": "2026-11-20T12:11:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795176452485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "twilio:819zg9fz88c8",
-      "title": "Russia SMS Carrier Maintenance - MegaFon",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T20:00:00Z",
-      "updated_at": "2026-11-29T10:56:49Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/psnqtj6cphx3",
-      "updates": [
-        {
-          "at": "2026-11-29T10:56:49Z",
-          "status": "scheduled",
-          "body": "<p>The MegaFon network in Russia is conducting a planned maintenance from 01 December 2026 at 12:00 PST until 01 December 2026 at 16:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to MegaFon Russia handsets.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
+      "id": "opencode:free-1795174952485",
+      "title": "响应变慢 · Free inference（big-pickle）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T11:42:32Z",
+      "updated_at": "2026-11-20T11:48:32Z",
+      "resolved_at": "2026-11-20T11:48:32Z",
+      "url": "https://status.opencode.ai#incident-free-1795174952485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "cloudflare:h23ef3f8088k",
-      "title": "BNA (Nashville) on 2026-12-03",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-03T09:00:00Z",
-      "updated_at": "2026-11-28T21:05:46Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/h23ef3f8088k",
-      "updates": [
-        {
-          "at": "2026-11-28T21:05:46Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in BNA (Nashville) datacenter on 2026-12-03 between 09:00 and 15:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
+      "id": "opencode:inference-1795172612485",
+      "title": "错误率升高 · Inference API",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T11:03:32Z",
+      "updated_at": "2026-11-20T11:04:32Z",
+      "resolved_at": "2026-11-20T11:04:32Z",
+      "url": "https://status.opencode.ai#incident-inference-1795172612485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "cloudflare:fkduf0icbw1h",
-      "title": "DUB (Dublin) on 2026-12-02",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-02T05:00:00Z",
-      "updated_at": "2026-11-27T19:52:06Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/fkduf0icbw1h",
-      "updates": [
-        {
-          "at": "2026-11-27T19:52:06Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in DUB (Dublin) datacenter on 2026-12-02 between 05:00 and 22:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
+      "id": "opencode:go-1795172612485",
+      "title": "错误率升高 · Go",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T11:03:32Z",
+      "updated_at": "2026-11-20T11:04:32Z",
+      "resolved_at": "2026-11-20T11:04:32Z",
+      "url": "https://status.opencode.ai#incident-inference-1795172612485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "cloudflare:3zp9qkrb2btb",
-      "title": "DTW (Detroit) on 2026-12-01",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T07:00:00Z",
-      "updated_at": "2026-11-27T19:40:46Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/3zp9qkrb2btb",
-      "updates": [
-        {
-          "at": "2026-11-27T19:40:46Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in DTW (Detroit) datacenter on 2026-12-01 between 07:00 and 13:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
+      "id": "opencode:payg-1795172612485",
+      "title": "错误率升高 · Pay-as-you-go",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T11:03:32Z",
+      "updated_at": "2026-11-20T11:04:32Z",
+      "resolved_at": "2026-11-20T11:04:32Z",
+      "url": "https://status.opencode.ai#incident-inference-1795172612485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "cloudflare:zfi1rom15m2b",
-      "title": "SMF (Sacramento) on 2026-12-01",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T09:00:00Z",
-      "updated_at": "2026-11-27T19:29:36Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/zfi1rom15m2b",
-      "updates": [
-        {
-          "at": "2026-11-27T19:29:36Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in SMF (Sacramento) datacenter on 2026-12-01 between 09:00 and 15:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
+      "id": "opencode:free-1795172612485",
+      "title": "错误率升高 · Free inference",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T11:03:32Z",
+      "updated_at": "2026-11-20T11:04:32Z",
+      "resolved_at": "2026-11-20T11:04:32Z",
+      "url": "https://status.opencode.ai#incident-inference-1795172612485",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "twilio:x7v1bg2w605v",
-      "title": "Indonesia SMS Carrier Maintenance - XL Axiata",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T17:00:00Z",
-      "updated_at": "2026-11-27T09:00:36Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/d3blgn6vzwr0",
-      "updates": [
-        {
-          "at": "2026-11-27T09:00:36Z",
-          "status": "scheduled",
-          "body": "<p>The XL Axiata network in Indonesia is conducting a planned maintenance from 01 December 2026 at 09:00 PST until 01 December 2026 at 12:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to XL Axiata Indonesia handsets.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
+      "id": "opencode:go-1795166852479",
+      "title": "响应变慢 · Go（mimo-v2.6-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T09:27:32Z",
+      "updated_at": "2026-11-20T09:31:32Z",
+      "resolved_at": "2026-11-20T09:31:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795166852479",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "twilio:l590qy77wgbs",
-      "title": "Japan SMS Carrier Partner Maintenance",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-15T14:00:00Z",
-      "updated_at": "2026-11-27T09:00:24Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/3tgjz04k26qn",
-      "updates": [
-        {
-          "at": "2026-11-27T09:00:24Z",
-          "status": "scheduled",
-          "body": "<p>Our SMS carrier partner in Japan is conducting a planned maintenance from 15 December 2026 at 06:00 PST until 15 December 2026 at 07:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to NTT docomo Japan handsets.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
+      "id": "opencode:free-1795166912479",
+      "title": "响应变慢 · Free inference（mimo-v2.6-flash-free）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T09:28:32Z",
+      "updated_at": "2026-11-20T09:31:32Z",
+      "resolved_at": "2026-11-20T09:31:32Z",
+      "url": "https://status.opencode.ai#incident-go-1795166852479",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "twilio:618dkh1x1920",
-      "title": "Australia Voice Carrier Partner Maintenance",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-03T11:00:00Z",
-      "updated_at": "2026-11-27T05:26:50Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/r59vjgl9xywf",
-      "updates": [
-        {
-          "at": "2026-11-27T05:26:50Z",
-          "status": "scheduled",
-          "body": "<p>Our Voice carrier partner in Australia is conducting a planned maintenance from 03 December 2026 at 03:00 PST until 03 December 2026 at 03:45 PST. During the maintenance window, there could be intermittent call disconnects or call failures from and to Twilio Australia phone numbers.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
+      "id": "opencode:payg-1795158992478",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T07:16:32Z",
+      "updated_at": "2026-11-20T08:11:32Z",
+      "resolved_at": "2026-11-20T08:11:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795158992478",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "cloudflare:4lkl20ufn3l5",
-      "title": "NRT (Tokyo) on 2026-12-02",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-02T16:00:00Z",
-      "updated_at": "2026-11-27T03:08:47Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/4lkl20ufn3l5",
-      "updates": [
-        {
-          "at": "2026-11-20T02:47:25Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in NRT (Tokyo) datacenter on 2026-12-02 between 16:00 and 23:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
+      "id": "opencode:payg-1795157072478",
+      "title": "响应变慢 · Pay-as-you-go（gemini-4-carbon）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T06:44:32Z",
+      "updated_at": "2026-11-20T06:54:32Z",
+      "resolved_at": "2026-11-20T06:54:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795157072478",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     },
     {
-      "id": "twilio:bj6b7c4xlnss",
-      "title": "Multiple Destination Voice Carrier Partner Maintenance",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-02T22:00:00Z",
-      "updated_at": "2026-11-26T23:18:48Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/kwv5syd8t6yr",
-      "updates": [
-        {
-          "at": "2026-11-26T23:18:48Z",
-          "status": "scheduled",
-          "body": "<p>Our Voice carrier partner in New Zealand and Australia is conducting a planned maintenance from 02 December 2026 at 14:00 PST until 02 December 2026 at 15:00 PST. During the maintenance window, there could be intermittent call disconnects or call failures from and to subset of Twilio New Zealand and Australia mobile phone numbers.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:qmx762hb6z3r",
-      "title": "Germany Voice Carrier Partner Maintenance - O2",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-30T21:00:00Z",
-      "updated_at": "2026-11-26T23:09:46Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/yg80jfvj54d2",
-      "updates": [
-        {
-          "at": "2026-11-26T23:09:46Z",
-          "status": "scheduled",
-          "body": "<p>The O2 network in Germany is conducting a planned maintenance from 30 November 2026 at 13:00 PST until 30 November 2026 at 21:00 PST. During the maintenance window, there could be intermittent call disconnects or call failures from and to subset of Twilio Germany mobile and landline phone numbers.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "cloudflare:y2ip0cx7dhi4",
-      "title": "MIA (Miami) on 2026-12-01",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T07:00:00Z",
-      "updated_at": "2026-11-26T14:22:36Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/y2ip0cx7dhi4",
-      "updates": [
-        {
-          "at": "2026-11-26T14:22:36Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in MIA (Miami) datacenter on 2026-12-01 between 07:00 and 12:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "twilio:jpsdtlsb0nqb",
-      "title": "India SMS Carrier Partner Maintenance",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-08T19:00:00Z",
-      "updated_at": "2026-11-26T07:05:32Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/3m5g0kxm2zl9",
-      "updates": [
-        {
-          "at": "2026-11-26T07:05:32Z",
-          "status": "scheduled",
-          "body": "<p>Our SMS carrier partner in India is conducting a planned maintenance from 08 December 2026 at 11:00 PST until 08 December 2026 at 17:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to India handsets.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:3f914stmfb6n",
-      "title": "Flex Insights Historical Reporting",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-09T08:00:00Z",
-      "updated_at": "2026-11-26T05:56:16Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/qdj24s5fh7zx",
-      "updates": [
-        {
-          "at": "2026-11-26T05:56:16Z",
-          "status": "scheduled",
-          "body": "The Flex Insights Historical Reporting team in Twilio will be conducting planned maintenance on Wed, Dec 9, 2026, at 9 AM Central European Time. The maintenance window is expected to last up to 2 hours. During this time, Flex Insights Historical Reporting platform will be unavailable."
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "cloudflare:lic3t84ni6yx",
-      "title": "PDX (Portland) on 2026-12-01",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T17:00:00Z",
-      "updated_at": "2026-11-25T18:17:55Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/lic3t84ni6yx",
-      "updates": [
-        {
-          "at": "2026-11-25T18:17:55Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in PDX (Portland) datacenter on 2026-12-01 between 17:00 and 18:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:qgqjt98fev44",
-      "title": "PDX (Portland) on 2026-12-01",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T18:00:00Z",
-      "updated_at": "2026-11-25T18:17:55Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/qgqjt98fev44",
-      "updates": [
-        {
-          "at": "2026-11-25T18:17:55Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in PDX (Portland) datacenter on 2026-12-01 between 18:00 and 19:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "twilio:6mh5wbsgmw3s",
-      "title": "United Kingdom SMS Carrier Maintenance - Sky UK Limited",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-03T09:00:00Z",
-      "updated_at": "2026-11-25T11:22:45Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/2q1dddb8h5k3",
-      "updates": [
-        {
-          "at": "2026-11-25T11:22:45Z",
-          "status": "scheduled",
-          "body": "<p>The Sky UK Limited network in the United Kingdom is conducting a planned maintenance from 03 December 2026 at 01:00 PST until 03 December 2026 at 09:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Sky UK Limited United Kingdom handsets.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:w0fysx7zmmd8",
-      "title": "United Kingdom Account Security Carrier Partner Maintenance - Three",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-02T05:00:00Z",
-      "updated_at": "2026-11-25T11:02:02Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/y79z1cthkl07",
-      "updates": [
-        {
-          "at": "2026-11-25T11:02:02Z",
-          "status": "scheduled",
-          "body": "<p>Our carrier partner Three United Kingdom is conducting a planned maintenance from 01 December 2026 at 21:00 PST until 01 December 2026 at 23:00 PST. During the maintenance window, there could be intermittent API request failures for Three United Kingdom customers.<br><br>Impacted Products: Verify Silent Network Auth, Lookup Identity Match, Legacy Identity MatchAndAttributes, Lookup SIM Swap</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:2vrqw2f3ppjz",
-      "title": "Malaysia SMS Carrier Maintenance - Red One",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T17:00:00Z",
-      "updated_at": "2026-11-24T14:44:58Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/8ls0fh4w5my6",
-      "updates": [
-        {
-          "at": "2026-11-24T14:44:58Z",
-          "status": "scheduled",
-          "body": "<p>The Red One network in Malaysia is conducting a planned maintenance from 01 December 2026 at 09:00 PST until 01 December 2026 at 13:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Red One Malaysia handsets.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:2jcqpxzqd6c3",
-      "title": "Malaysia SMS Carrier Partner Maintenance",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T17:00:00Z",
-      "updated_at": "2026-11-24T12:39:04Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/wbxbysy00t39",
-      "updates": [
-        {
-          "at": "2026-11-24T12:39:04Z",
-          "status": "scheduled",
-          "body": "<p>Our SMS carrier partner in Malaysia is conducting a planned maintenance from 01 December 2026 at 09:00 PST until 01 December 2026 at 13:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Malaysia handsets.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "cloudflare:lnfh4mu7qryo",
-      "title": "TLH (Tallahassee) on 2026-12-03",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-03T07:00:00Z",
-      "updated_at": "2026-11-24T05:36:25Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/lnfh4mu7qryo",
-      "updates": [
-        {
-          "at": "2026-11-24T05:36:25Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in TLH (Tallahassee) datacenter on 2026-12-03 between 07:00 and 11:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:3fome5aealdi",
-      "title": "GDL (Guadalajara) on 2026-12-03",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-03T08:00:00Z",
-      "updated_at": "2026-11-24T05:34:04Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/3fome5aealdi",
-      "updates": [
-        {
-          "at": "2026-11-24T05:34:04Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in GDL (Guadalajara) datacenter on 2026-12-03 between 08:00 and 12:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:hjaw8njpfmi5",
-      "title": "RIC (Richmond) on 2026-12-03",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-03T07:00:00Z",
-      "updated_at": "2026-11-24T05:31:54Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/hjaw8njpfmi5",
-      "updates": [
-        {
-          "at": "2026-11-24T05:31:54Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in RIC (Richmond) datacenter on 2026-12-03 between 07:00 and 11:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "twilio:qbffc0rrbm3d",
-      "title": "Malaysia SMS Carrier Maintenance - Celcom",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T17:00:00Z",
-      "updated_at": "2026-11-24T01:40:48Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/t4x268vq74g6",
-      "updates": [
-        {
-          "at": "2026-11-24T01:40:48Z",
-          "status": "scheduled",
-          "body": "<p>The Celcom network in Malaysia is conducting a planned maintenance from 01 December 2026 at 09:00 PST until 01 December 2026 at 13:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Celcom Malaysia handsets.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "cloudflare:psu1jxawmljw",
-      "title": "GRU (São Paulo) on 2026-12-02",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-02T09:00:00Z",
-      "updated_at": "2026-11-23T16:18:55Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/psu1jxawmljw",
-      "updates": [
-        {
-          "at": "2026-11-23T16:18:55Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in GRU (São Paulo) datacenter on 2026-12-02 between 09:00 and 15:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "twilio:g9bhlzzyxv3s",
-      "title": "Ecuador SMS Carrier Maintenance - Conecel",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-30T23:00:00Z",
-      "updated_at": "2026-11-23T09:18:07Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/51587508v1wm",
-      "updates": [
-        {
-          "at": "2026-11-23T09:18:07Z",
-          "status": "scheduled",
-          "body": "<p>The Conecel network in Ecuador is conducting a planned maintenance from 30 November 2026 at 15:00 PST until 30 November 2026 at 19:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Conecel Ecuador handsets.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:wk51wdbn1b04",
-      "title": "Singapore SMS Carrier Maintenance - SingTel",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-30T17:00:00Z",
-      "updated_at": "2026-11-20T10:21:00Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/pfm1f9009zjr",
-      "updates": [
-        {
-          "at": "2026-11-20T10:21:00Z",
-          "status": "scheduled",
-          "body": "&#60;p&#62;The SingTel network in Singapore is conducting a planned maintenance from 30 November 2026 at 09:00 PST until 30 November 2026 at 14:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to and from SingTel Singapore handsets.&#60;/p&#62;"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "cloudflare:xhm28sbusivc",
-      "title": "IST (Istanbul) on 2026-12-02",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-02T00:30:00Z",
-      "updated_at": "2026-11-20T06:07:00Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/xhm28sbusivc",
-      "updates": [
-        {
-          "at": "2026-11-19T07:59:31Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in IST (Istanbul) datacenter between 2026-12-02 00:30 and 2026-12-03 18:29 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:5irbg7yaj5hg",
-      "title": "JAI (“Jaipur”) on 2026-11-30",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-30T21:00:00Z",
-      "updated_at": "2026-11-19T20:15:01Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/5irbg7yaj5hg",
-      "updates": [
-        {
-          "at": "2026-11-19T20:15:01Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in JAI (“Jaipur”) datacenter between 2026-11-30 21:00 and 2026-12-01 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:gnhvm6xros0l",
-      "title": "TEZ (Nagaon) on 2026-11-30",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-30T21:00:00Z",
-      "updated_at": "2026-11-19T20:15:01Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/gnhvm6xros0l",
-      "updates": [
-        {
-          "at": "2026-11-19T20:15:01Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in TEZ (Nagaon) datacenter between 2026-11-30 21:00 and 2026-12-01 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:el4mm179uqri",
-      "title": "UDR (Udaipur) on 2026-12-01",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T21:00:00Z",
-      "updated_at": "2026-11-19T20:15:01Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/el4mm179uqri",
-      "updates": [
-        {
-          "at": "2026-11-19T20:15:01Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in UDR (Udaipur) datacenter between 2026-12-01 21:00 and 2026-12-02 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:y9aw5isyv7mk",
-      "title": "AGR (Agra) on 2026-12-01",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T21:00:00Z",
-      "updated_at": "2026-11-19T20:15:01Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/y9aw5isyv7mk",
-      "updates": [
-        {
-          "at": "2026-11-19T20:15:01Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in AGR (Agra) datacenter between 2026-12-01 21:00 and 2026-12-02 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:101afvbco2xk",
-      "title": "JRG (Sambalpur) on 2026-12-01",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T21:00:00Z",
-      "updated_at": "2026-11-19T20:15:01Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/101afvbco2xk",
-      "updates": [
-        {
-          "at": "2026-11-19T20:15:01Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in JRG (Sambalpur) datacenter between 2026-12-01 21:00 and 2026-12-02 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:xc88fcvzoagy",
-      "title": "PNQ (Pune) on 2026-12-01",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T21:00:00Z",
-      "updated_at": "2026-11-19T20:15:01Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/xc88fcvzoagy",
-      "updates": [
-        {
-          "at": "2026-11-19T20:15:01Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in PNQ (Pune) datacenter between 2026-12-01 21:00 and 2026-12-02 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:j0xtu2ifwhja",
-      "title": "CJB (Coimbatore) on 2026-12-02",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-02T21:00:00Z",
-      "updated_at": "2026-11-19T20:15:01Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/j0xtu2ifwhja",
-      "updates": [
-        {
-          "at": "2026-11-19T20:15:01Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in CJB (Coimbatore) datacenter between 2026-12-02 21:00 and 2026-12-03 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:vy1tu9u47ua4",
-      "title": "COK (Kochi) on 2026-12-02",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-02T21:00:00Z",
-      "updated_at": "2026-11-19T20:15:01Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/vy1tu9u47ua4",
-      "updates": [
-        {
-          "at": "2026-11-19T20:15:01Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in COK (Kochi) datacenter between 2026-12-02 21:00 and 2026-12-03 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:6psccf4p9k4j",
-      "title": "IXC (Chandigarh) on 2026-12-02",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-02T21:00:00Z",
-      "updated_at": "2026-11-19T20:15:01Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/6psccf4p9k4j",
-      "updates": [
-        {
-          "at": "2026-11-19T20:15:01Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in IXC (Chandigarh) datacenter between 2026-12-02 21:00 and 2026-12-03 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:tkp0np67req4",
-      "title": "LUH (Ludhiana) on 2026-12-02",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-02T21:00:00Z",
-      "updated_at": "2026-11-19T20:15:01Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/tkp0np67req4",
-      "updates": [
-        {
-          "at": "2026-11-19T20:15:01Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in LUH (Ludhiana) datacenter between 2026-12-02 21:00 and 2026-12-03 01:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:gjgsvg5r6bjf",
-      "title": "ATL (Atlanta) on 2026-12-03",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-03T07:00:00Z",
-      "updated_at": "2026-11-19T16:27:55Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/gjgsvg5r6bjf",
-      "updates": [
-        {
-          "at": "2026-11-19T16:27:55Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in ATL (Atlanta) datacenter on 2026-12-03 between 07:00 and 11:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "cloudflare:2f3zy7smmcl1",
-      "title": "AKL (Auckland) on 2026-12-02",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-02T13:00:00Z",
-      "updated_at": "2026-11-19T15:42:55Z",
-      "resolved_at": null,
-      "url": "https://www.cloudflarestatus.com/incidents/2f3zy7smmcl1",
-      "updates": [
-        {
-          "at": "2026-11-17T23:05:31Z",
-          "status": "scheduled",
-          "body": "We will be performing scheduled maintenance in AKL (Auckland) datacenter on 2026-12-02 between 13:00 and 17:00 UTC.\n\nTraffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network interfaces in this datacentre may become temporarily unavailable."
-        }
-      ],
-      "platform": "cloudflare",
-      "platform_name": "Cloudflare"
-    },
-    {
-      "id": "twilio:9r1f560kzt35",
-      "title": "TNX-DE1 Interconnect Services - Network Infrastructure Upgrade",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2027-02-12T23:00:00Z",
-      "updated_at": "2026-11-19T12:58:15Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/5rbvkhm4r89j",
-      "updates": [
-        {
-          "at": "2026-11-19T12:46:59Z",
-          "status": "scheduled",
-          "body": "We’re conducting a planned maintenance in Germany (TNX-DE1) between 3:00 PM and 7:00 PM Pacific Time on 02/12/2027. During the maintenance window, customers using TNX-DE1 interconnect services—including those with redundant connections—could experience a brief (30–60 second) service disruption while we perform a Junos OS upgrade on the DE1 Edge1 Juniper QFX10K network gear."
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:ltkmf1rg2wn9",
-      "title": "TNX-DE1 Interconnect Services - Network Infrastructure Upgrade",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2027-02-19T23:00:00Z",
-      "updated_at": "2026-11-19T12:55:55Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/18wv9yk0vydd",
-      "updates": [
-        {
-          "at": "2026-11-19T12:55:55Z",
-          "status": "scheduled",
-          "body": "We’re conducting a planned maintenance in Germany (TNX-DE1) between 3:00 PM and 7:00 PM Pacific Time on 02/19/2027. During the maintenance window, customers using TNX-DE1 interconnect services—including those with redundant connections—could experience a brief (30–60 second) service disruption while we perform a Junos OS upgrade on the DE1 Edge2 Juniper QFX10K network gear."
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:fx4fsywrsnrg",
-      "title": "TNX-AU1 Interconnect Services - Network Infrastructure Upgrade",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2027-01-29T13:00:00Z",
-      "updated_at": "2026-11-19T12:05:58Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/zhbp94vdckdt",
-      "updates": [
-        {
-          "at": "2026-11-19T12:05:58Z",
-          "status": "scheduled",
-          "body": "We’re conducting a planned maintenance in Australia (TNX-AU1) between 5:00 AM and 9:00 AM Pacific Time on 01/29/2027. During the maintenance window, customers using TNX-AU1 interconnect services—including those with redundant connections—could experience a brief (30–60 second) service disruption while we perform a Junos OS upgrade on the AU1 Edge2 Juniper QFX10K network gear."
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:ptrdzhdc3yl0",
-      "title": "TNX-AU1 Interconnect Services - Network Infrastructure Upgrade",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2027-01-22T13:00:00Z",
-      "updated_at": "2026-11-19T12:03:07Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/y2xvlc37q8js",
-      "updates": [
-        {
-          "at": "2026-11-19T12:03:07Z",
-          "status": "scheduled",
-          "body": "We’re conducting a planned maintenance in Australia (TNX-AU1) between 5:00 AM and 9:00 AM Pacific Time on 01/22/2027. During the maintenance window, customers using TNX-AU1 interconnect services—including those with redundant connections—could experience a brief (30–60 second) service disruption while we perform a Junos OS upgrade on the AU1 Edge1 Juniper QFX10K network gear."
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:3646rys5qm3c",
-      "title": "Multiple Destination SMS Carrier Partner Maintenance",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-30T23:00:00Z",
-      "updated_at": "2026-11-19T01:52:30Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/32sh73j38vvk",
-      "updates": [
-        {
-          "at": "2026-11-19T01:52:30Z",
-          "status": "scheduled",
-          "body": "&#60;p&#62;Our SMS carrier partner in Gabon, Peru and Ecuador is conducting a planned maintenance from 30 November 2026 at 15:00 PST until 30 November 2026 at 19:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to Libertis Gabon, Claro Peru and Conecel Ecuador handsets.&#60;/p&#62;"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:th4gsrjhmd5m",
-      "title": "Slovenia SMS Carrier Partner Maintenance",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-30T23:00:00Z",
-      "updated_at": "2026-11-19T01:52:08Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/fqqtkt4qtr3m",
-      "updates": [
-        {
-          "at": "2026-11-19T01:52:08Z",
-          "status": "scheduled",
-          "body": "&#60;p&#62;Our SMS carrier partner in Slovenia is conducting a planned maintenance from 30 November 2026 at 15:00 PST until 30 November 2026 at 19:00 PST. During the maintenance window, there could be intermittent delays delivering SMS to and from Novatel Slovenia, Si.mobil Slovenia, Mobitel Slovenia, T-2 Slovenia and Telemach Slovenia handsets via subset of Slovenia long codes.&#60;/p&#62;"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:8p3g1bbzkx97",
-      "title": "United Kingdom Account Security Carrier Partner Maintenance - Three",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-06T17:00:00Z",
-      "updated_at": "2026-11-18T12:02:06Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/ln5j0gb8dsg3",
-      "updates": [
-        {
-          "at": "2026-11-18T12:02:06Z",
-          "status": "scheduled",
-          "body": "&#60;p&#62;Our carrier partner Three United Kingdom is conducting a planned maintenance from 06 December 2026 at 09:00 PST until 07 December 2026 at 00:30 PST. During the maintenance window, there could be intermittent API request failures for Three United Kingdom customers.&#60;br&#62;&#60;br&#62;Impacted Products: Verify Silent Network Auth, Lookup SIM Swap, Lookup Identity Match, Legacy Identity MatchAndAttributes&#60;/p&#62;"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:mw4mvtq9vy7c",
-      "title": "New Zealand Voice Carrier Partner Maintenance",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-01T11:00:00Z",
-      "updated_at": "2026-11-18T00:15:43Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/9yw612mjllnf",
-      "updates": [
-        {
-          "at": "2026-11-18T00:15:43Z",
-          "status": "scheduled",
-          "body": "&#60;p&#62;Our Voice carrier partner in New Zealand is conducting a planned maintenance from 01 December 2026 at 03:00 PST until 01 December 2026 at 04:00 PST. During the maintenance window, there could be intermittent call disconnects or call failures from and to Twilio New Zealand phone numbers.&#60;/p&#62;"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:2msgrnb8zth0",
-      "title": "United States MMS Carrier Partner Maintenance",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-03T09:00:00Z",
-      "updated_at": "2026-11-13T23:12:12Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/jh5ljbyv4krz",
-      "updates": [
-        {
-          "at": "2026-11-13T23:12:12Z",
-          "status": "scheduled",
-          "body": "&#60;p&#62;Our MMS carrier partner in the United States is conducting a planned maintenance from 03 December 2026 at 01:00 PST until 03 December 2026 at 02:00 PST. During the maintenance window, there could be intermittent delays delivering MMS to T-Mobile United States, AT&T United States and Verizon United States handsets via United States short codes.&#60;/p&#62;"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:j311yrw5hlk8",
-      "title": "United States and Canada Twilio SMS and MMS Maintenance",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-23T04:00:00Z",
-      "updated_at": "2026-11-06T18:27:44Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/3b4vb758pl29",
-      "updates": [
-        {
-          "at": "2026-11-06T18:27:44Z",
-          "status": "scheduled",
-          "body": "<p>Twilio is conducting a planned maintenance from 22 December 2026 at 20:00 PST until 23 December 2026 at 00:00 PST. During the maintenance window, there could be intermittent delays or failures delivering SMS and MMS to and from United States and Canada handsets when sending via subset of long codes, short codes and toll free numbers.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:ynq680hgdf8w",
-      "title": "United States and Canada Twilio SMS and MMS Maintenance",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-17T04:00:00Z",
-      "updated_at": "2026-11-06T18:27:06Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/kyf5x2r024jn",
-      "updates": [
-        {
-          "at": "2026-11-06T18:27:06Z",
-          "status": "scheduled",
-          "body": "<p>Twilio is conducting a planned maintenance from 16 December 2026 at 20:00 PST until 17 December 2026 at 00:00 PST. During the maintenance window, there could be intermittent delays or failures delivering SMS and MMS to and from United States and Canada handsets when sending via subset of long codes, short codes and toll free numbers.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:7vn9h4b8j1yx",
-      "title": "United States and Canada Twilio SMS and MMS Maintenance",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-10T04:00:00Z",
-      "updated_at": "2026-11-06T18:26:44Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/g08sfkl26wd3",
-      "updates": [
-        {
-          "at": "2026-11-06T18:26:44Z",
-          "status": "scheduled",
-          "body": "<p>Twilio is conducting a planned maintenance from 09 December 2026 at 20:00 PST until 10 December 2026 at 00:00 PST. During the maintenance window, there could be intermittent delays or failures delivering SMS and MMS to and from United States and Canada handsets when sending via subset of long codes, short codes and toll free numbers.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
-    },
-    {
-      "id": "twilio:5h34hptzryy1",
-      "title": "United States and Canada Twilio SMS and MMS Maintenance",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-12-03T04:00:00Z",
-      "updated_at": "2026-11-06T18:26:30Z",
-      "resolved_at": null,
-      "url": "https://stspg.io/gtkv7cc0jly0",
-      "updates": [
-        {
-          "at": "2026-11-06T18:26:30Z",
-          "status": "scheduled",
-          "body": "<p>Twilio is conducting a planned maintenance from 02 December 2026 at 20:00 PST until 03 December 2026 at 00:00 PST. During the maintenance window, there could be intermittent delays or failures delivering SMS and MMS to and from United States and Canada handsets when sending via subset of long codes, short codes and toll free numbers.</p>"
-        }
-      ],
-      "platform": "twilio",
-      "platform_name": "Twilio"
+      "id": "opencode:payg-1795138052478",
+      "title": "响应变慢 · Pay-as-you-go（deepseek-v4.1-flash）",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-20T01:27:32Z",
+      "updated_at": "2026-11-20T01:31:32Z",
+      "resolved_at": "2026-11-20T01:31:32Z",
+      "url": "https://status.opencode.ai#incident-payg-1795138052478",
+      "updates": [],
+      "platform": "opencode",
+      "platform_name": "OpenCode"
     }
   ]
 }

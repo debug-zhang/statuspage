@@ -2,16 +2,168 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>StatusPage · 全部平台</title>
   <id>https://debug-zhang.github.io/statuspage/全部平台</id>
-  <updated>2026-11-29T22:49:26Z</updated>
+  <updated>2026-11-30T15:15:32Z</updated>
   <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
   <author><name>StatusPage</name></author>
   <entry>
+    <title>SMS Delivery Delays from Twilio to Orange Israel</title>
+    <id>twilio:dqrbcq7tfy3j</id>
+    <updated>2026-11-30T15:15:32Z</updated>
+    <link rel="alternate" href="https://stspg.io/5y85d17dy57g"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Orange network subscribers in Israel and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Origin Reads and Writes Impacted</title>
+    <id>xai:ps_5cb862f6c27e93ae</id>
+    <updated>2026-11-30T15:12:35Z</updated>
+    <link rel="alternate" href="https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae"/>
+    <category term="xAI (Grok)"/>
+    <summary>[xAI (Grok)] investigating · We are investigating a service degradation affecting outgoing webhooks and PRs not getting updated following new commits being pushed to remote branches.</summary>
+  </entry>
+  <entry>
+    <title>Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</title>
+    <id>twilio:q0wmp98qd05h</id>
+    <updated>2026-11-30T14:56:41Z</updated>
+    <link rel="alternate" href="https://stspg.io/tbsjgc4grpsw"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] identified · Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（beam-free）</title>
+    <id>opencode:free-1796050412502</id>
+    <updated>2026-11-30T14:53:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796050412502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] in_progress · 响应变慢 · Free inference（beam-free）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Pay-as-you-go（glm-5.3-flash）</title>
+    <id>opencode:payg-1796050352502</id>
+    <updated>2026-11-30T14:52:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1796050232502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] monitoring · 上游服务异常 · Pay-as-you-go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>错误率升高 · Go（glm-5.3-flash）</title>
+    <id>opencode:go-1796050232502</id>
+    <updated>2026-11-30T14:50:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1796050232502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] monitoring · 错误率升高 · Go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt</title>
+    <id>twilio:kr49sgynyhk2</id>
+    <updated>2026-11-30T14:49:35Z</updated>
+    <link rel="alternate" href="https://stspg.io/mk7xr8wvfwgz"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] identified · Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to Vodafone network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
     <title>SMS Delivery Delays from Twilio to MTN Yemen</title>
     <id>twilio:028bbnwt1p52</id>
-    <updated>2026-11-29T22:49:26Z</updated>
+    <updated>2026-11-30T14:21:51Z</updated>
     <link rel="alternate" href="https://stspg.io/8gnhykvbr6sg"/>
     <category term="Twilio"/>
-    <summary>[Twilio] identified · Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.</summary>
+    <summary>[Twilio] identified · Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（beam-free）</title>
+    <id>opencode:free-1796046812502</id>
+    <updated>2026-11-30T14:06:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796046812502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（beam-free）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Pay-as-you-go（glm-5.3-flash）</title>
+    <id>opencode:payg-1796041052502</id>
+    <updated>2026-11-30T12:24:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1796041052502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Pay-as-you-go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>错误率升高 · Go（glm-5.3-flash）</title>
+    <id>opencode:go-1796041112502</id>
+    <updated>2026-11-30T12:24:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1796041112502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 错误率升高 · Go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>错误率升高 · Go（glm-5.3-flash）</title>
+    <id>opencode:go-1796035052502</id>
+    <updated>2026-11-30T10:41:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1796035052502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 错误率升高 · Go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Pay-as-you-go（glm-5.3-flash）</title>
+    <id>opencode:payg-1796035052502</id>
+    <updated>2026-11-30T10:41:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1796035052502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Pay-as-you-go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（mimo-v2.6-flash-free）</title>
+    <id>opencode:free-1796032772502</id>
+    <updated>2026-11-30T10:11:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796032772502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（mimo-v2.6-flash-free）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Go（glm-5.3-flash）</title>
+    <id>opencode:go-1796025332502</id>
+    <updated>2026-11-30T10:07:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1796025332502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Pay-as-you-go（glm-5.3-flash）</title>
+    <id>opencode:payg-1796025272502</id>
+    <updated>2026-11-30T09:43:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1796025272502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Pay-as-you-go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>错误率升高 · Go（glm-5.3-flash）</title>
+    <id>opencode:go-1796021192502</id>
+    <updated>2026-11-30T07:36:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1796021192502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 错误率升高 · Go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Pay-as-you-go（glm-5.3-flash）</title>
+    <id>opencode:payg-1796021252502</id>
+    <updated>2026-11-30T07:29:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1796021192502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Pay-as-you-go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Pay-as-you-go（glm-5.3-flash）</title>
+    <id>opencode:payg-1796019932502</id>
+    <updated>2026-11-30T06:28:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1796019932502"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Pay-as-you-go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia</title>
+    <id>twilio:5zr9yh0c6f8g</id>
+    <updated>2026-11-30T03:59:59Z</updated>
+    <link rel="alternate" href="https://stspg.io/kckjlns5dw48"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available.</summary>
   </entry>
   <entry>
     <title>United Kingdom Account Security Carrier Partner Maintenance - Vodafone</title>
@@ -30,20 +182,204 @@
     <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
   </entry>
   <entry>
-    <title>Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</title>
-    <id>twilio:q0wmp98qd05h</id>
-    <updated>2026-11-29T14:55:46Z</updated>
-    <link rel="alternate" href="https://stspg.io/tbsjgc4grpsw"/>
-    <category term="Twilio"/>
-    <summary>[Twilio] identified · Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.</summary>
+    <title>上游服务异常 · Pay-as-you-go（gpt-6-luna）</title>
+    <id>opencode:payg-1795976492499</id>
+    <updated>2026-11-29T18:24:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795976492499"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Pay-as-you-go（gpt-6-luna）</summary>
   </entry>
   <entry>
-    <title>Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia</title>
-    <id>twilio:5zr9yh0c6f8g</id>
-    <updated>2026-11-29T03:53:38Z</updated>
-    <link rel="alternate" href="https://stspg.io/kckjlns5dw48"/>
-    <category term="Twilio"/>
-    <summary>[Twilio] monitoring · We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available.</summary>
+    <title>响应变慢 · Free inference（nemotron-3.5-lightning-free）</title>
+    <id>opencode:free-1795975472499</id>
+    <updated>2026-11-29T18:05:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795975472499"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（nemotron-3.5-lightning-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（nemotron-3.5-lightning-free）</title>
+    <id>opencode:free-1795973192499</id>
+    <updated>2026-11-29T17:32:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795973192499"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（nemotron-3.5-lightning-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Go（mimo-v2.6-flash）</title>
+    <id>opencode:go-1795947332498</id>
+    <updated>2026-11-29T10:17:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795947332498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Go（mimo-v2.6-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（nemotron-3.5-lightning-free）</title>
+    <id>opencode:free-1795922612498</id>
+    <updated>2026-11-29T03:28:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795922612498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（nemotron-3.5-lightning-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Go（mimo-v2.6-flash）</title>
+    <id>opencode:go-1795917332498</id>
+    <updated>2026-11-29T01:56:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795917332498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Go（mimo-v2.6-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（mimo-v2.6-flash-free）</title>
+    <id>opencode:free-1795909232498</id>
+    <updated>2026-11-28T23:43:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795909232498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（mimo-v2.6-flash-free）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（mimo-v2.6-flash-free）</title>
+    <id>opencode:free-1795895672498</id>
+    <updated>2026-11-28T20:09:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795895672498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（mimo-v2.6-flash-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Go（mimo-v2.6-flash）</title>
+    <id>opencode:go-1795895732498</id>
+    <updated>2026-11-28T19:56:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795895672498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Go（mimo-v2.6-flash）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Go（glm-5.3-flash）</title>
+    <id>opencode:go-1795885832498</id>
+    <updated>2026-11-28T17:17:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795885832498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Pay-as-you-go（glm-5.3-flash）</title>
+    <id>opencode:payg-1795885832498</id>
+    <updated>2026-11-28T17:15:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795885832498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Pay-as-you-go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795876532498</id>
+    <updated>2026-11-28T15:39:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795876532498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（nemotron-3.5-lightning-free）</title>
+    <id>opencode:free-1795880252498</id>
+    <updated>2026-11-28T15:39:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795880252498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（nemotron-3.5-lightning-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795875392498</id>
+    <updated>2026-11-28T14:19:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795875392498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795872572498</id>
+    <updated>2026-11-28T13:45:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795872572498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795866812498</id>
+    <updated>2026-11-28T11:56:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795866812498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795837532498</id>
+    <updated>2026-11-28T11:25:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795837532498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Go（glm-5.3-flash）</title>
+    <id>opencode:go-1795846952498</id>
+    <updated>2026-11-28T06:27:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795846952498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Go（glm-5.3-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795830032498</id>
+    <updated>2026-11-28T03:07:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795830032498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795828952498</id>
+    <updated>2026-11-28T01:24:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795828952498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795824632498</id>
+    <updated>2026-11-28T00:13:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795824632498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795819352498</id>
+    <updated>2026-11-27T23:38:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795819352498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795806872498</id>
+    <updated>2026-11-27T22:20:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795806872498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>用户接收邮件时曾遇到延迟。</title>
+    <id>apple:iCloud 邮件-1000006004</id>
+    <updated>2026-11-27T21:00:00Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="Apple（中国）"/>
+    <summary>[Apple（中国）] resolved · 已恢复</summary>
+  </entry>
+  <entry>
+    <title>错误率升高 · Go（glm-5.3-flash）</title>
+    <id>opencode:go-1795809212498</id>
+    <updated>2026-11-27T19:57:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795809212498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 错误率升高 · Go（glm-5.3-flash）</summary>
   </entry>
   <entry>
     <title>Claude for Microsoft 365 add-in missing for some users</title>
@@ -54,12 +390,108 @@
     <summary>[Anthropic (Claude)] monitoring · Our upstream provider has applied a mitigation for the issue that caused the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account, and we are monitoring for recovery. If Claude is still missing, try adding it again from Microsoft Marketplace, or use the web versions of Excel, Word, and PowerPoint at office.com, where Claude remains available for many users. We will provide another update as soon as possible.</summary>
   </entry>
   <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795791932498</id>
+    <updated>2026-11-27T18:58:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795791932498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795781192498</id>
+    <updated>2026-11-27T14:26:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795781192498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
     <title>Black Friday and Cyber Monday (November 27–30, 2026)</title>
     <id>twilio:yd4mkydzk7dt</id>
     <updated>2026-11-27T13:00:40Z</updated>
     <link rel="alternate" href="https://stspg.io/v1kl9d0j12hb"/>
     <category term="Twilio"/>
     <summary>[Twilio] investigating · Due to expected high traffic on US mobile networks during Black Friday and Cyber Monday (November 27–30, 2026), you may experience temporary SMS and MMS delivery delays. Please visit our Help Center for additional information at Twilio Help Center: https://help.twilio.com/articles/58869431409947-Advisory-Potential-Message-Delays-During-Black-Friday-Cyber-Monday-2026.</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795776692498</id>
+    <updated>2026-11-27T11:44:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795776692498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795774772498</id>
+    <updated>2026-11-27T10:33:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795774772498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795756892498</id>
+    <updated>2026-11-27T10:00:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795756892498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（mimo-v2.6-flash-free）</title>
+    <id>opencode:free-1795769432498</id>
+    <updated>2026-11-27T08:52:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795769432498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（mimo-v2.6-flash-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（deepseek-v4.1-flash-free）</title>
+    <id>opencode:free-1795766072498</id>
+    <updated>2026-11-27T07:57:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795766072498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（deepseek-v4.1-flash-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（nemotron-3.5-lightning-free）</title>
+    <id>opencode:free-1795763612498</id>
+    <updated>2026-11-27T07:19:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795763612498"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（nemotron-3.5-lightning-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795754072497</id>
+    <updated>2026-11-27T04:37:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795754072497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Pay-as-you-go（gemini-4-argon）</title>
+    <id>opencode:payg-1795743212497</id>
+    <updated>2026-11-27T03:49:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795743212497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Pay-as-you-go（gemini-4-argon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795741292497</id>
+    <updated>2026-11-27T01:02:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795741292497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795733912497</id>
+    <updated>2026-11-27T00:04:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795733912497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
   </entry>
   <entry>
     <title>Network maintenance in LHR</title>
@@ -78,6 +510,110 @@
     <summary>[Fly.io] scheduled · An upstream provider is performing network maintenance on a subset of hosts in DFW on 2026-12-03 from 10:00 to 12:00 UTC (04:00 to 06:00 local time). A loss of connectivity for 5 minutes for apps on affected hosts is expected within the maintenance window.</summary>
   </entry>
   <entry>
+    <title>上游服务异常 · Go（mimo-v2.6-flash）</title>
+    <id>opencode:go-1795729772497</id>
+    <updated>2026-11-26T21:57:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795729772497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Go（mimo-v2.6-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795726712497</id>
+    <updated>2026-11-26T21:03:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795726712497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（nemotron-3.5-lightning-free）</title>
+    <id>opencode:free-1795723892497</id>
+    <updated>2026-11-26T20:28:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795723892497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（nemotron-3.5-lightning-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795724732497</id>
+    <updated>2026-11-26T20:28:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795724732497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795722512497</id>
+    <updated>2026-11-26T19:58:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795722512497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795720592497</id>
+    <updated>2026-11-26T19:19:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795720592497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795716992497</id>
+    <updated>2026-11-26T18:43:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795716992497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795711772497</id>
+    <updated>2026-11-26T16:51:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795711772497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795693232497</id>
+    <updated>2026-11-26T16:11:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795693232497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（beam-free）</title>
+    <id>opencode:free-1795697372497</id>
+    <updated>2026-11-26T12:51:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795697372497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（beam-free）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795681532497</id>
+    <updated>2026-11-26T11:14:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795681532497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-argon）</title>
+    <id>opencode:payg-1795668692497</id>
+    <updated>2026-11-26T08:08:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795668692497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-argon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795663592497</id>
+    <updated>2026-11-26T03:53:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795663592497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
     <title>Scheduled maintenance: Shared Pooler (Supavisor), ap-south-1</title>
     <id>supabase:01M8AXJNMXQMPJYXTS8TQRTSKN</id>
     <updated>2026-11-26T03:14:54Z</updated>
@@ -90,67 +626,187 @@ During the window, existing client connections may be dropped, and you may brief
 Direct database connections and the Dedicated Pooler are not affected</summary>
   </entry>
   <entry>
-    <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-north-1</title>
-    <id>supabase:01M85Y2NGV5PRYDSGPV90QJ3BM</id>
-    <updated>2026-11-24T04:47:26Z</updated>
-    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
-    <category term="Supabase"/>
-    <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-north-1 region on Tuesday, December 8, from 13:00 to 15:00 UTC.
-
-During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
-
-Direct database connections and the Dedicated Pooler are not affected.</summary>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795660052497</id>
+    <updated>2026-11-26T03:05:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795660052497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
   </entry>
   <entry>
-    <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-west-3</title>
-    <id>supabase:01M85MEFQYHD9K46JB4P6V64Q9</id>
-    <updated>2026-11-24T01:59:08Z</updated>
-    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
-    <category term="Supabase"/>
-    <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-west-3 region on Wednesday, December 9, from 15:00 to 17:00 UTC.
-
-During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
-
-Direct database connections and the Dedicated Pooler are not affected</summary>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795655552497</id>
+    <updated>2026-11-26T02:09:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795655552497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
   </entry>
   <entry>
-    <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-west-2</title>
-    <id>supabase:01M85M9GFT3B2EQXS8XZK8229E</id>
-    <updated>2026-11-24T01:56:25Z</updated>
-    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
-    <category term="Supabase"/>
-    <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-west-2 region on Wednesday, December 9, from 13:00 to 15:00 UTC.
-
-During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
-
-Direct database connections and the Dedicated Pooler are not affected.</summary>
+    <title>上游服务异常 · Free inference（tidepool-alpha-free）</title>
+    <id>opencode:free-1795656572497</id>
+    <updated>2026-11-26T01:33:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795656572497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（tidepool-alpha-free）</summary>
   </entry>
   <entry>
-    <title>Scheduled maintenance: Shared Pooler (Supavisor), eu-central-2</title>
-    <id>supabase:01M7AHYK73ZAAYG8CSRJBMDTWH</id>
-    <updated>2026-11-13T13:36:00Z</updated>
-    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
-    <category term="Supabase"/>
-    <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-central-2 region on Monday, November 30, from 13:00 to 15:00 UTC.
-
-During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
-
-Direct database connections and the Dedicated Pooler are not affected.</summary>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795653332497</id>
+    <updated>2026-11-26T00:37:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795653332497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
   </entry>
   <entry>
-    <title>Changes to Cloudflare Workers are not producing Event Subscription events</title>
-    <id>cloudflare:0ocqieaifg7h</id>
-    <updated>2026-11-11T05:05:06Z</updated>
-    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"/>
-    <category term="Cloudflare"/>
-    <summary>[Cloudflare] identified · The issue has been identified and a fix is being implemented.</summary>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795635872497</id>
+    <updated>2026-11-25T19:47:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795635872497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
   </entry>
   <entry>
-    <title>Russia SMS Carrier Maintenance - Tele2</title>
-    <id>twilio:1843shy1mtt7</id>
-    <updated>2026-11-02T20:01:08Z</updated>
-    <link rel="alternate" href="https://stspg.io/wlfdmphtfk8f"/>
-    <category term="Twilio"/>
-    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795632272497</id>
+    <updated>2026-11-25T19:07:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795632272497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795617092497</id>
+    <updated>2026-11-25T18:24:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795617092497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（mimo-v2.6-flash-free）</title>
+    <id>opencode:free-1795628792497</id>
+    <updated>2026-11-25T17:56:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795628792497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（mimo-v2.6-flash-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795610552497</id>
+    <updated>2026-11-25T14:12:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795610312497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（beam-free）</title>
+    <id>opencode:free-1795610312497</id>
+    <updated>2026-11-25T12:50:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795610312497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（beam-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795590512497</id>
+    <updated>2026-11-25T12:22:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795590512497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Go（deepseek-v4.1-flash）</title>
+    <id>opencode:go-1795601012497</id>
+    <updated>2026-11-25T10:09:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795601012497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Go（deepseek-v4.1-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Go（deepseek-v4.1-flash）</title>
+    <id>opencode:go-1795599392497</id>
+    <updated>2026-11-25T09:40:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795599392497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Go（deepseek-v4.1-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Go（deepseek-v4.1-flash）</title>
+    <id>opencode:go-1795591172497</id>
+    <updated>2026-11-25T09:19:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795591172497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Go（deepseek-v4.1-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795564952497</id>
+    <updated>2026-11-25T06:50:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795564952497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（mimo-v2.6-flash-free）</title>
+    <id>opencode:free-1795588412497</id>
+    <updated>2026-11-25T06:36:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1795588412497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（mimo-v2.6-flash-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（mimo-v2.6-flash-free）</title>
+    <id>opencode:free-1795585232497</id>
+    <updated>2026-11-25T05:42:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795585112497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（mimo-v2.6-flash-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Go（mimo-v2.6-flash）</title>
+    <id>opencode:go-1795585112497</id>
+    <updated>2026-11-25T05:40:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795585112497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Go（mimo-v2.6-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Go（mimo-v2.6-flash）</title>
+    <id>opencode:go-1795582892497</id>
+    <updated>2026-11-25T05:04:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795582892497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Go（mimo-v2.6-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Go（mimo-v2.6-flash）</title>
+    <id>opencode:go-1795573352497</id>
+    <updated>2026-11-25T02:47:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795573352497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Go（mimo-v2.6-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（mimo-v2.6-flash-free）</title>
+    <id>opencode:free-1795573352497</id>
+    <updated>2026-11-25T02:41:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1795573352497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（mimo-v2.6-flash-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795562012497</id>
+    <updated>2026-11-24T23:24:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795562012497"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gemini-4-carbon）</title>
+    <id>opencode:payg-1795560212493</id>
+    <updated>2026-11-24T22:47:32Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1795560212493"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gemini-4-carbon）</summary>
   </entry>
 </feed>

@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T02:00:35Z",
-  "revision": "20261130T020035Z-ee398f3d1515f394",
+  "generated_at": "2026-11-30T15:30:51Z",
+  "revision": "20261130T153051Z-b11a58647d6f6b08",
   "site": "StatusPage",
   "scope": "开发工具",
   "items": [
+    {
+      "id": "apple:iCloud 邮件-1000006004",
+      "platform": "apple",
+      "platform_name": "Apple（中国）",
+      "title": "用户接收邮件时曾遇到延迟。",
+      "impact": "degraded",
+      "status": "resolved",
+      "started_at": "2026-11-27T15:00:00Z",
+      "updated_at": "2026-11-27T21:00:00Z",
+      "url": "",
+      "summary": "已恢复"
+    },
     {
       "id": "supabase:01M8AXJNMXQMPJYXTS8TQRTSKN",
       "platform": "supabase",
@@ -16,54 +28,6 @@
       "updated_at": "2026-11-26T03:14:54Z",
       "url": "",
       "summary": "We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the ap-south-1 region on Thursday, December 10, from 11:00 to 13:00 UTC.\n\nDuring the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.\n\nDirect database connections and the Dedicated Pooler are not affected"
-    },
-    {
-      "id": "supabase:01M85Y2NGV5PRYDSGPV90QJ3BM",
-      "platform": "supabase",
-      "platform_name": "Supabase",
-      "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-north-1",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-24T04:47:26Z",
-      "updated_at": "2026-11-24T04:47:26Z",
-      "url": "",
-      "summary": "We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-north-1 region on Tuesday, December 8, from 13:00 to 15:00 UTC.\n\nDuring the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.\n\nDirect database connections and the Dedicated Pooler are not affected."
-    },
-    {
-      "id": "supabase:01M85MEFQYHD9K46JB4P6V64Q9",
-      "platform": "supabase",
-      "platform_name": "Supabase",
-      "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-west-3",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-24T01:59:08Z",
-      "updated_at": "2026-11-24T01:59:08Z",
-      "url": "",
-      "summary": "We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-west-3 region on Wednesday, December 9, from 15:00 to 17:00 UTC.\n\nDuring the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.\n\nDirect database connections and the Dedicated Pooler are not affected"
-    },
-    {
-      "id": "supabase:01M85M9GFT3B2EQXS8XZK8229E",
-      "platform": "supabase",
-      "platform_name": "Supabase",
-      "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-west-2",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-24T01:56:25Z",
-      "updated_at": "2026-11-24T01:56:25Z",
-      "url": "",
-      "summary": "We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-west-2 region on Wednesday, December 9, from 13:00 to 15:00 UTC.\n\nDuring the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.\n\nDirect database connections and the Dedicated Pooler are not affected."
-    },
-    {
-      "id": "supabase:01M7AHYK73ZAAYG8CSRJBMDTWH",
-      "platform": "supabase",
-      "platform_name": "Supabase",
-      "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-central-2",
-      "impact": "maintenance",
-      "status": "scheduled",
-      "started_at": "2026-11-13T13:36:00Z",
-      "updated_at": "2026-11-13T13:36:00Z",
-      "url": "",
-      "summary": "We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the eu-central-2 region on Monday, November 30, from 13:00 to 15:00 UTC.\n\nDuring the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.\n\nDirect database connections and the Dedicated Pooler are not affected."
     }
   ]
 }
