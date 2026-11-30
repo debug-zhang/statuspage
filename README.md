@@ -2,6 +2,8 @@
 
 各家的 Status Page，一个链接就够了。
 
+**线上地址：<https://debug-zhang.github.io/statuspage/>**（每 10 分钟自动刷新）
+
 一个给自己日常使用的服务商状态看板：把云平台、AI 服务、开发工具、通信与协作平台的官方状态页聚到一屏，快速确认「哪家有异常、哪家在维护、哪家只是没采到数据」。
 
 灵感与架构参考自 [StatusGrid](https://grid.thetamind.ai/)，本仓库是独立实现。
@@ -75,7 +77,7 @@ python3 -m collector --root . --only cloudflare,github
 2. 构建 `site/`（前端 + 数据 + feeds），发布到 GitHub Pages；
 3. `pages.yml` 在代码改动时复用 `data` 分支最新数据重新发布。
 
-Pages 的 Source 需设为 **GitHub Actions**。
+Pages 的 Source 已设为 **GitHub Actions**。两个 workflow 共用同一个 concurrency group 串行部署，避免同时发布互相打断。
 
 ## 订阅
 

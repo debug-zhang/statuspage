@@ -33,3 +33,10 @@ python3 scripts/build_site.py
 ```
 
 检查 `data/index.json` 的 `summary`、`stale`/`blocked` 数量和 feeds XML 可解析。改动前端后检查所有资源为相对路径、无外部依赖，并本地起服务截图验收。
+
+## 部署
+
+- 线上站点 <https://debug-zhang.github.io/statuspage/>，Pages Source 用 **GitHub Actions**（`build_type=workflow`）。新仓库第一次要先用 API 启用 Pages 再触发 workflow，否则 `configure-pages` 会因 404 失败。
+- `main` 里的 `data/` 是种子数据；`data` 分支是 Actions 写入的运行时产物（单提交 force push，根目录直接是 `data/` 的内容）。排查线上数据先看 `data` 分支。
+- `collect.yml`（每 10 分钟）与 `pages.yml`（`main` push）都部署 Pages，共用 concurrency group 且都设 `cancel-in-progress: false`，避免一次 push 把正在跑的采集部署取消。
+- 部署完用公网 URL 复验：`data/index.json` 的 `revision` 是否更新、首页 24 张卡片与 720 个日格是否渲染、feeds 是否 200。

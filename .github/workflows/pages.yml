@@ -12,9 +12,12 @@ permissions:
   pages: write
   id-token: write
 
+# 与 collect.yml 共用同一个 group：两个 workflow 都会部署 Pages，必须串行。
+# 这里刻意用 cancel-in-progress: false —— 否则 main 的 push 会取消正在跑的
+# collect（采集 + 归档 data 分支 + 部署），导致这一轮数据白采。
 concurrency:
   group: statuspage-collect
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
