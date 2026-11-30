@@ -91,3 +91,8 @@ Pages 的 Source 已设为 **GitHub Actions**。两个 workflow 共用同一个 
 ## 边界
 
 聚合的是厂商公开信号。官方状态页本身可能有延迟，采样统计也不代表厂商 SLA。排查具体业务问题，仍需结合自己的监控与调用链路。
+需要立刻刷新数据（不必等下一轮定时）：
+
+```bash
+gh workflow run collect.yml --repo debug-zhang/statuspage
+```

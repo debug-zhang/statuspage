@@ -40,3 +40,4 @@ python3 scripts/build_site.py
 - `main` 里的 `data/` 是种子数据；`data` 分支是 Actions 写入的运行时产物（单提交 force push，根目录直接是 `data/` 的内容）。排查线上数据先看 `data` 分支。
 - `collect.yml`（每 10 分钟）与 `pages.yml`（`main` push）都部署 Pages，共用 concurrency group 且都设 `cancel-in-progress: false`，避免一次 push 把正在跑的采集部署取消。
 - 部署完用公网 URL 复验：`data/index.json` 的 `revision` 是否更新、首页 24 张卡片与 720 个日格是否渲染、feeds 是否 200。
+- GitHub 的 schedule 触发可能延迟甚至被丢弃（新仓库首次注册尤其慢）。需要立刻刷新数据时用 `gh workflow run collect.yml`；页面上「最后更新」能看出数据是否过期。
