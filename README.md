@@ -46,6 +46,7 @@ site/           构建产物（git 忽略，部署到 Pages）
 scripts/        build_site.py / serve.py
 docs/           数据契约
 .github/        collect + pages 工作流
+worker/         Cloudflare Worker（Cron Trigger 定时触发 collect）
 ```
 
 ## 本地运行
@@ -71,13 +72,26 @@ python3 -m collector --root . --only cloudflare,github
 
 ## 部署
 
-推送到 `main` 后由 GitHub Actions 完成：
+采集与发布是「外部闹钟 → GitHub Actions → Pages」三段式：
 
-1. `collect.yml` 每 10 分钟采集一轮，产物单提交 force push 到 `data` 分支；
-2. 构建 `site/`（前端 + 数据 + feeds），发布到 GitHub Pages；
-3. `pages.yml` 在代码改动时复用 `data` 分支最新数据重新发布。
+1. `worker/` 里的 Cloudflare Worker 用 Cron Trigger 每 10 分钟调 GitHub API，触发 `collect.yml`；
+2. `collect.yml` 采集一轮，产物单提交 force push 到 `data` 分支，然后构建并发布 Pages；
+3. `pages.yml` 在 `main` 代码改动时复用 `data` 分支最新数据重新发布。
+
+GitHub 自带的 schedule 也保留在 `collect.yml` 里作兜底，但新仓库实测不可靠（注册要数小时、之后也可能被调度器丢弃），所以定时以 Worker 为准。
 
 Pages 的 Source 已设为 **GitHub Actions**。两个 workflow 共用同一个 concurrency group 串行部署，避免同时发布互相打断。
+
+### 部署 / 更新 Worker
+
+```bash
+cd worker
+npx wrangler deploy                                        # 改代码后
+npx wrangler secret put GITHUB_TOKEN                       # 首次或轮换 token 时
+```
+
+- `GITHUB_TOKEN` 是 fine-grained PAT，只勾选 `statuspage` 仓库 + **Actions: Read and write**，只存进 Worker secret，不进仓库。
+- Worker 名称 `statuspage-cron`，健康检查：<https://statuspage-cron.srecloud.workers.dev/health>。
 
 ## 订阅
 
