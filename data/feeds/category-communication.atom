@@ -2,9 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>StatusPage · 通信与协作</title>
   <id>https://debug-zhang.github.io/statuspage/通信与协作</id>
-  <updated>2026-11-29T14:55:46Z</updated>
+  <updated>2026-11-29T22:49:26Z</updated>
   <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
   <author><name>StatusPage</name></author>
+  <entry>
+    <title>SMS Delivery Delays from Twilio to MTN Yemen</title>
+    <id>twilio:028bbnwt1p52</id>
+    <updated>2026-11-29T22:49:26Z</updated>
+    <link rel="alternate" href="https://stspg.io/8gnhykvbr6sg"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] identified · Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>United Kingdom Account Security Carrier Partner Maintenance - Vodafone</title>
+    <id>twilio:g04jmfnsd54s</id>
+    <updated>2026-11-29T22:00:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/fj8cyp4mdsvh"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>United Kingdom Account Security Carrier Partner Maintenance - Vodafone</title>
+    <id>twilio:w3qn6yylpn79</id>
+    <updated>2026-11-29T21:01:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/pzz99hgb1mrk"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
   <entry>
     <title>Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</title>
     <id>twilio:q0wmp98qd05h</id>
@@ -12,14 +36,6 @@
     <link rel="alternate" href="https://stspg.io/tbsjgc4grpsw"/>
     <category term="Twilio"/>
     <summary>[Twilio] identified · Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.</summary>
-  </entry>
-  <entry>
-    <title>SMS Delivery Delays from Twilio to MTN Yemen</title>
-    <id>twilio:028bbnwt1p52</id>
-    <updated>2026-11-29T06:48:51Z</updated>
-    <link rel="alternate" href="https://stspg.io/8gnhykvbr6sg"/>
-    <category term="Twilio"/>
-    <summary>[Twilio] identified · Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available.</summary>
   </entry>
   <entry>
     <title>Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia</title>
