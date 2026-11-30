@@ -1,0 +1,13 @@
+name: schedule-test
+
+# 临时诊断：验证 GitHub 的 schedule 触发是否已对该仓库生效。
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "schedule test at $(date -u +%FT%TZ)"
