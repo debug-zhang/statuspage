@@ -1293,12 +1293,23 @@
     main.innerHTML =
       '<section class="overview-view" aria-labelledby="overview-title">' +
         '<h1 id="overview-title" class="sr-only" tabindex="-1" data-view-title>服务商状态总览</h1>' +
+        renderHero() +
         renderWarnings() +
         renderSummary(counts) +
         toolbar +
         grid +
       '</section>';
     applyFilters();
+  }
+
+
+  function renderHero() {
+    var total = state.index && state.index.platforms ? state.index.platforms.length : 0;
+    return '<div class="overview-hero" aria-hidden="true">' +
+      '<div class="hero-eyebrow"><span class="hero-live"></span>LIVE STATUS MATRIX<span class="eyebrow-sep">/</span>服务状态矩阵</div>' +
+      '<p class="hero-title">' + total + ' 家服务商，一屏看清<span class="hero-accent">.</span></p>' +
+      '<p class="hero-sub">官方公开状态源聚合 · 每 10 分钟自动采集 · 30 天轨迹与事件账本</p>' +
+    '</div>';
   }
 
   function renderWarnings() {
