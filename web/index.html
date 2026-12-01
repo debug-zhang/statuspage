@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#0d1117">
+  <meta name="theme-color" content="#0c1013">
   <title>StatusPage · 服务商状态聚合看板</title>
   <meta name="description" content="把各家云、AI 与开发平台的官方状态页聚合到一张看板：状态总览、全局搜索、30 天轨迹与事件时间线。">
   <script>
@@ -20,7 +20,7 @@
       root.setAttribute('data-theme-mode', mode);
     })();
   </script>
-  <style>html{background:#0d1117}html[data-theme="light"]{background:#f6f8fa}</style>
+  <style>html{background:#0c1013}html[data-theme="light"]{background:#e9ebe6}</style>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/app.js" defer></script>
@@ -29,14 +29,13 @@
   <a class="skip-link" href="#main">跳到主要内容</a>
 
   <div class="shell">
-    <header class="masthead">
+    <header class="masthead" id="masthead">
       <a class="brand" href="#/" aria-label="StatusPage 总览">
-        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="var(--panel-2)" stroke="var(--border)"/>
-          <rect x="7.5" y="7.5" width="7" height="7" rx="1.6" fill="var(--st-operational)"/>
-          <rect x="17.5" y="7.5" width="7" height="7" rx="1.6" fill="var(--st-operational)" opacity=".45"/>
-          <rect x="7.5" y="17.5" width="7" height="7" rx="1.6" fill="var(--st-degraded)"/>
-          <rect x="17.5" y="17.5" width="7" height="7" rx="1.6" fill="var(--st-major-outage)"/>
+        <svg class="brand-mark" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="28" height="28" rx="7" fill="var(--panel-2)" stroke="var(--border)" stroke-width="1"/>
+          <path d="M8.5 21.5v-5M13.5 21.5v-9" stroke="var(--text-3)" stroke-width="2" stroke-linecap="round"/>
+          <path d="M18.5 21.5v-6.5M23.5 21.5v-13" stroke="var(--st-operational)" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="23.5" cy="5.6" r="1.7" fill="var(--st-operational)" opacity=".55"/>
         </svg>
         <span class="brand-text">
           <span class="brand-name" id="brand-name">StatusPage</span>
@@ -46,8 +45,16 @@
 
       <div class="masthead-side">
         <nav class="top-nav" aria-label="视图切换">
-          <a href="#/" data-nav="overview">总览</a>
-          <a href="#/history" data-nav="history">30 天轨迹</a>
+          <a href="#/" data-nav="overview">
+            <span class="nav-index" aria-hidden="true">01</span>
+            <span class="nav-label">总览</span>
+            <span class="nav-en" aria-hidden="true">GRID</span>
+          </a>
+          <a href="#/history" data-nav="history">
+            <span class="nav-index" aria-hidden="true">02</span>
+            <span class="nav-label">30 天轨迹</span>
+            <span class="nav-en" aria-hidden="true">HISTORY</span>
+          </a>
         </nav>
         <div class="theme-switch" role="group" aria-label="主题模式">
           <button type="button" class="theme-btn" data-theme-option="system" aria-pressed="true" title="跟随系统">
@@ -102,20 +109,20 @@
           <p>把各家公开的 Status Page 聚合到一张看板。数据为公开信息镜像，状态以官方页面为准。</p>
         </div>
         <div class="footer-block">
-          <h2>订阅</h2>
+          <h2>订阅 · FEEDS</h2>
           <ul class="feed-list" id="feed-list">
             <li class="footer-pending">等待数据加载…</li>
           </ul>
         </div>
         <div class="footer-block">
-          <h2>视图</h2>
+          <h2>视图 · VIEWS</h2>
           <ul class="footer-links">
             <li><a href="#/">状态总览</a></li>
             <li><a href="#/history">30 天轨迹</a></li>
           </ul>
         </div>
         <div class="footer-block footer-data">
-          <h2>数据</h2>
+          <h2>数据 · DATA</h2>
           <p class="mono" id="footer-revision">rev —</p>
           <p class="mono" id="footer-generated">generated_at —</p>
         </div>

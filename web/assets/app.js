@@ -978,7 +978,7 @@
       button.setAttribute('aria-pressed', button.getAttribute('data-theme-option') === normalized ? 'true' : 'false');
     });
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', dark ? '#0d1117' : '#f6f8fa');
+    if (meta) meta.setAttribute('content', dark ? '#0c1013' : '#e9ebe6');
     if (persist) {
       try { localStorage.setItem(THEME_KEY, normalized); } catch (error) { /* ignore */ }
     }
@@ -1311,31 +1311,28 @@
   }
 
   function renderSummary(counts) {
-    var tone = '';
-    if (counts.abnormal > 0) tone = counts.major_outage > 0 ? ' is-critical' : ' is-warn';
-    else if (counts.blocked === 0 && counts.unknown === 0) tone = ' is-calm';
-
     var noteParts = ['共 ' + counts.total + ' 家'];
     if (counts.abnormal > 0) noteParts.push('服务异常（降级 / 中断）');
     else if (counts.blocked > 0) noteParts.push('无服务异常 · 部分平台采集受阻');
     else if (counts.total === 0) noteParts.push('暂无数据');
     else noteParts.push('已采集平台运行正常');
     if (counts.stale > 0) noteParts.push(counts.stale + ' 家沿用上次可信值');
+    if (counts.unknown > 0) noteParts.push(counts.unknown + ' 家数据未知');
 
-    var abnormalDotStatus = counts.major_outage > 0 ? 'major_outage' : 'degraded';
+    var abnormalTone = counts.major_outage > 0 ? 'major_outage' : 'degraded';
     var stats = [
-      { status: 'operational', label: '正常', count: counts.operational },
-      { status: abnormalDotStatus, label: '异常', count: counts.abnormal },
-      { status: 'maintenance', label: '维护', count: counts.maintenance },
-      { status: 'blocked', label: '采集受阻', count: counts.blocked }
+      { status: 'operational', label: '正常', code: 'OPERATIONAL', count: counts.operational },
+      { status: abnormalTone, label: '异常', code: 'ABNORMAL', count: counts.abnormal },
+      { status: 'maintenance', label: '维护', code: 'MAINTENANCE', count: counts.maintenance },
+      { status: 'blocked', label: '采集受阻', code: 'UNVERIFIED', count: counts.blocked }
     ];
-    if (counts.unknown > 0) stats.push({ status: 'unknown', label: '未知', count: counts.unknown });
 
     var statMarkup = stats.map(function (stat) {
-      var statusClass = stat.status === 'blocked' ? 'blocked' : normalizeStatus(stat.status);
-      return '<li class="stat' + (stat.count === 0 ? ' is-zero' : '') + '" data-status="' + statusClass + '">' +
-        '<span class="stat-dot" aria-hidden="true"></span><span>' + escapeHtml(stat.label) + '</span>' +
-        '<strong>' + stat.count + '</strong></li>';
+      return '<div class="metric-block' + (stat.count === 0 ? ' is-zero' : '') + '" data-status="' + stat.status + '">' +
+        '<div class="metric-head"><span class="metric-name">' + escapeHtml(stat.label) + '</span>' +
+          '<span class="metric-code" aria-hidden="true">' + stat.code + '</span></div>' +
+        '<div class="metric-value"><strong>' + stat.count + '</strong><span class="metric-unit">家</span></div>' +
+      '</div>';
     }).join('');
 
     var segments = [
@@ -1355,22 +1352,31 @@
     var distributionLabel = '状态分布：正常 ' + counts.operational + ' 家，异常 ' + counts.abnormal +
       ' 家，维护 ' + counts.maintenance + ' 家，采集受阻 ' + counts.blocked + ' 家，未知 ' + counts.unknown + ' 家';
 
-    return '<section class="summary-panel" aria-label="状态汇总">' +
-      '<div class="summary-headline' + tone + '">' +
-        '<div class="headline-main"><span class="summary-count">' + counts.abnormal + '</span><span class="headline-word">家异常</span></div>' +
-        '<div class="headline-note">' + escapeHtml(noteParts.join(' · ')) + '</div>' +
+    var generatedAt = state.index.generatedAt;
+    var updatedAtTitle = generatedAt ? 'UTC ' + generatedAt : '数据未提供生成时间';
+
+    return '<section class="metrics-panel" aria-label="状态汇总">' +
+      '<div class="metrics-head">' +
+        '<span class="eyebrow">SYSTEM SNAPSHOT <span class="eyebrow-sep" aria-hidden="true">/</span> 状态快照</span>' +
+        '<span class="metrics-note">' + escapeHtml(noteParts.join(' · ')) + '</span>' +
       '</div>' +
-      '<div class="summary-body">' +
-        '<ul class="summary-stats">' + statMarkup + '</ul>' +
+      '<div class="metrics-row">' + statMarkup +
+        '<div class="metrics-meta">' +
+          '<div class="metric-sync">' +
+            '<span class="metric-code">最后更新 · LAST SYNC</span>' +
+            '<time class="metrics-time mono" datetime="' + escapeHtml(generatedAt || '') + '" title="' + escapeHtml(updatedAtTitle) + '">' +
+              escapeHtml(generatedAt ? formatDateTime(generatedAt) : '—') + '</time>' +
+            '<span class="metrics-fresh">' + escapeHtml(generatedAt ? formatRelative(generatedAt) : '等待首次刷新') + ' · 每 60 秒检查 revision</span>' +
+          '</div>' +
+          '<div class="metrics-meta-row">' + pollBadgeMarkup() +
+            '<span class="meta-line"><span class="meta-label">rev</span><code class="mono" title="' + escapeHtml(state.revision) + '">' +
+              escapeHtml(shortRevision(state.revision)) + '</code></span>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="metrics-foot">' +
+        '<span class="metric-code">STATUS DISTRIBUTION</span>' +
         '<div class="summary-distribution" role="img" aria-label="' + escapeHtml(distributionLabel) + '">' + segments + '</div>' +
-      '</div>' +
-      '<div class="summary-meta">' +
-        '<span class="meta-line"><span class="meta-label">最后更新</span>' +
-          '<time class="mono" datetime="' + escapeHtml(state.index.generatedAt) + '" title="' + escapeHtml(state.index.generatedAt ? 'UTC ' + state.index.generatedAt : '数据未提供生成时间') + '">' +
-          escapeHtml(state.index.generatedAt ? formatDateTime(state.index.generatedAt) : '—') + '</time></span>' +
-        '<span class="meta-line">' + pollBadgeMarkup() + '</span>' +
-        '<span class="meta-line"><span class="meta-label">rev</span><code class="mono" title="' + escapeHtml(state.revision) + '">' +
-          escapeHtml(shortRevision(state.revision)) + '</code></span>' +
       '</div>' +
     '</section>';
   }
@@ -1422,14 +1428,14 @@
             'placeholder="搜索厂商、组件、地域…" value="' + escapeHtml(state.query) + '">' +
           '<button type="button" class="search-clear" id="search-clear" data-action="clear-search" aria-label="清除搜索"' + cssHidden(!state.query) + '>' + ICON.close + '</button>' +
         '</div>' +
-      '</div>' +
-      '<div class="filter-row">' +
-        '<div class="filter-group category-filter" role="group" aria-label="分类筛选">' + categoryButtons + '</div>' +
         '<div class="filter-group status-filter" role="group" aria-label="状态筛选">' + statusButtons + '</div>' +
       '</div>' +
-      '<div class="results-meta">' +
-        '<span id="results-count" role="status" aria-live="polite"></span>' +
-        '<span class="results-hint" id="results-hint">按严重程度排序</span>' +
+      '<div class="toolbar-bottom">' +
+        '<div class="filter-group category-filter" role="group" aria-label="分类筛选">' + categoryButtons + '</div>' +
+        '<div class="results-meta">' +
+          '<span id="results-count" role="status" aria-live="polite"></span>' +
+          '<span class="results-hint" id="results-hint">按严重程度排序</span>' +
+        '</div>' +
       '</div>' +
     '</div>';
   }
@@ -1461,8 +1467,8 @@
       '<p class="card-summary">' + escapeHtml(summary) + '</p>' +
       renderSparkline(platform.id) +
       '<div class="card-foot">' +
-        '<span class="card-updated" title="' + escapeHtml(updatedTitle) + '">' + escapeHtml(footText) + '</span>' +
-        '<span class="card-open" aria-hidden="true">详情 →</span>' +
+        '<span class="card-updated mono" title="' + escapeHtml(updatedTitle) + '">' + escapeHtml(footText) + '</span>' +
+        '<span class="card-open" aria-hidden="true">详情<span class="card-open-arrow">→</span></span>' +
       '</div>' +
     '</article>';
   }
@@ -1487,7 +1493,8 @@
     var worst = coverage === 'none' ? 'unknown' : entry.worst;
     var label = coverage === 'none' ? '无观测（未知）' : statusLabelFor(worst) + ' · ' + COVERAGE[coverage];
     var text = date + ' · ' + label;
-    return '<span class="spark-cell" role="img" data-worst="' + worst + '" data-coverage="' + coverage + '"' +
+    return '<span class="spark-cell" data-tip="day" data-day-platform="' + escapeHtml(platformId) + '" data-day-date="' + escapeHtml(date) + '"' +
+      ' data-worst="' + worst + '" data-coverage="' + coverage + '"' +
       ' aria-label="' + escapeHtml(text) + '" title="' + escapeHtml(text) + '"></span>';
   }
 
@@ -1495,8 +1502,11 @@
     if (!state.history || !state.history.days.length) return '';
     var days = state.history.days;
     var cells = days.map(function (day) { return sparkCellMarkup(platformId, day); }).join('');
-    return '<div class="card-spark" role="group" aria-label="最近 ' + days.length + ' 天状态轨迹" ' +
-      'style="grid-template-columns:repeat(' + days.length + ',minmax(0,1fr))">' + cells + '</div>';
+    return '<div class="card-track">' +
+      '<div class="card-spark" role="group" aria-label="最近 ' + days.length + ' 天状态轨迹" ' +
+      'style="grid-template-columns:repeat(' + days.length + ',minmax(0,1fr))">' + cells + '</div>' +
+      '<div class="card-track-axis" aria-hidden="true"><span>' + escapeHtml(formatMonthDay(days[0])) + '</span><span>30 天</span></div>' +
+    '</div>';
   }
 
   function applyFilters() {
@@ -1598,6 +1608,24 @@
     var abnormalComponents = components.filter(function (component) {
       return ABNORMAL_STATUSES.indexOf(component.status) !== -1;
     }).length;
+    var ongoingIncidents = activeIncidents.filter(function (incident) {
+      return incident.status !== 'scheduled';
+    }).length;
+    var scheduledIncidents = activeIncidents.length - ongoingIncidents;
+
+    var facts = [
+      { label: '组件', value: components.length, tone: '' },
+      { label: '异常组件', value: abnormalComponents, tone: abnormalComponents ? ' is-warn' : '' },
+      { label: '进行中事件', value: ongoingIncidents, tone: ongoingIncidents ? ' is-warn' : '' },
+      { label: '30 天事件', value: incidents.length, tone: '' }
+    ];
+    var factsMarkup = facts.map(function (fact) {
+      return '<div class="detail-fact' + fact.tone + '"><dt>' + escapeHtml(fact.label) + '</dt>' +
+        '<dd class="mono">' + fact.value + '</dd></div>';
+    }).join('');
+    if (scheduledIncidents > 0) {
+      factsMarkup += '<div class="detail-fact is-maint"><dt>计划维护</dt><dd class="mono">' + scheduledIncidents + '</dd></div>';
+    }
 
     main.innerHTML =
       '<section class="detail-view" aria-labelledby="platform-title" data-status="' + status + '">' +
@@ -1605,7 +1633,8 @@
         renderWarnings() +
         '<header class="detail-hero" data-status="' + status + '">' +
           '<div class="detail-id">' +
-            '<div class="detail-eyebrow"><span>平台详情</span><span class="card-cat">' + escapeHtml(categoryName(category)) + '</span></div>' +
+            '<div class="detail-eyebrow"><span class="eyebrow">PLATFORM DOSSIER <span class="eyebrow-sep" aria-hidden="true">/</span> 平台详情</span>' +
+              '<span class="card-cat">' + escapeHtml(categoryName(category)) + '</span></div>' +
             '<h1 id="platform-title" tabindex="-1" data-view-title>' + escapeHtml(name) + '</h1>' +
             '<div class="detail-status-line">' +
               statusBadge(status, { label: statusLabel, size: 'large' }) +
@@ -1621,9 +1650,10 @@
             (officialUrl
               ? '<a class="btn is-primary official-link" href="' + escapeHtml(officialUrl) + '" target="_blank" rel="noopener noreferrer">官方 Status Page' + ICON.external + '</a>'
               : '<span class="btn official-link is-disabled" aria-disabled="true">官方链接未配置</span>') +
-            '<span class="detail-updated">状态更新 ' + escapeHtml(updatedAt ? formatDateTime(updatedAt) : '—') + '</span>' +
-            '<span class="detail-updated">数据生成 ' + escapeHtml(state.index && state.index.generatedAt ? formatDateTime(state.index.generatedAt) : '—') + '</span>' +
+            '<span class="detail-updated">状态更新 <span class="mono">' + escapeHtml(updatedAt ? formatDateTime(updatedAt) : '—') + '</span></span>' +
+            '<span class="detail-updated">数据生成 <span class="mono">' + escapeHtml(state.index && state.index.generatedAt ? formatDateTime(state.index.generatedAt) : '—') + '</span></span>' +
           '</div>' +
+          '<dl class="detail-facts" aria-label="平台关键指标">' + factsMarkup + '</dl>' +
         '</header>' +
         '<div class="detail-grid">' +
           '<div class="detail-main">' +
@@ -1821,18 +1851,20 @@
   function renderMiniHistory(platformId, platformName) {
     if (!state.history || !state.history.days.length) {
       return '<section class="panel history-mini" aria-labelledby="mini-history-title">' +
-        '<div class="history-mini-head"><h2 id="mini-history-title">30 天轨迹</h2><a href="#/history">完整轨迹</a></div>' +
-        '<p class="history-mini-note">历史数据未能加载。</p></section>';
+        '<div class="panel-head"><h2 id="mini-history-title">30 天轨迹</h2><a class="panel-link" href="#/history">完整轨迹</a></div>' +
+        '<div class="panel-body"><p class="mini-empty">历史数据未能加载。</p></div></section>';
     }
     var days = state.history.days;
     var cells = days.map(function (day) {
       return dayCellMarkup(platformId, platformName, day, dayEntry(platformId, day), 'mini');
     }).join('');
     return '<section class="panel history-mini" aria-labelledby="mini-history-title">' +
-      '<div class="history-mini-head"><h2 id="mini-history-title">30 天轨迹</h2><a href="#/history">完整轨迹</a></div>' +
-      '<div class="mini-days" style="grid-template-columns:repeat(' + days.length + ',minmax(0,1fr))" role="group" aria-label="' + escapeHtml(platformName) + ' 最近 30 天状态">' + cells + '</div>' +
-      '<div class="history-mini-axis"><span>' + escapeHtml(formatMonthDay(days[0])) + '</span><span>最新 ' + escapeHtml(formatMonthDay(days[days.length - 1])) + '</span></div>' +
-      '<p class="history-mini-note">点击任一日期查看当日覆盖与事件。灰色斜纹为无观测，不代表正常。</p>' +
+      '<div class="panel-head"><h2 id="mini-history-title">30 天轨迹</h2><a class="panel-link" href="#/history">完整轨迹</a></div>' +
+      '<div class="panel-body">' +
+        '<div class="mini-days" style="grid-template-columns:repeat(' + days.length + ',minmax(0,1fr))" role="group" aria-label="' + escapeHtml(platformName) + ' 最近 30 天状态">' + cells + '</div>' +
+        '<div class="history-mini-axis"><span>' + escapeHtml(formatMonthDay(days[0])) + '</span><span>最新 ' + escapeHtml(formatMonthDay(days[days.length - 1])) + '</span></div>' +
+        '<p class="history-mini-note">点击任一日期查看当日覆盖与事件。灰色斜纹为无观测，不代表正常。</p>' +
+      '</div>' +
     '</section>';
   }
 
@@ -1860,7 +1892,9 @@
       main.innerHTML =
         '<section class="history-view" aria-labelledby="history-title">' +
           '<nav class="crumbs" aria-label="面包屑"><a class="back-link" href="#/">' + ICON.arrowLeft + '返回总览</a></nav>' +
-          '<div class="view-head"><div><h1 id="history-title" tabindex="-1" data-view-title>30 天状态轨迹</h1>' +
+          '<div class="view-head"><div class="view-head-main">' +
+            '<span class="eyebrow">30 DAY MATRIX <span class="eyebrow-sep" aria-hidden="true">/</span> 观测矩阵</span>' +
+            '<h1 id="history-title" tabindex="-1" data-view-title>30 天状态轨迹</h1>' +
             '<p class="view-sub">按天取当日最差状态，日期按 UTC+8 切日。没有观测的日期显示为未知，绝不默认成正常。</p></div></div>' +
           renderWarnings() +
           '<div class="empty-state">' +
@@ -1887,7 +1921,7 @@
       }).join('');
       var status = platformStatusClass(platform);
       var subNote = row ? statusLabelFor(platform.status) : '无历史数据';
-      return '<div class="history-row" data-history-platform="' + escapeHtml(platform.id) + '">' +
+      return '<div class="history-row" data-history-platform="' + escapeHtml(platform.id) + '" data-status="' + status + '">' +
         '<div class="history-id">' +
           '<div class="history-name-line">' +
             '<span class="status-dot" data-status="' + status + '" aria-hidden="true"></span>' +
@@ -1904,11 +1938,16 @@
       '<section class="history-view" aria-labelledby="history-title">' +
         '<nav class="crumbs" aria-label="面包屑"><a class="back-link" href="#/">' + ICON.arrowLeft + '返回总览</a></nav>' +
         '<div class="view-head">' +
-          '<div><h1 id="history-title" tabindex="-1" data-view-title>30 天状态轨迹</h1>' +
+          '<div class="view-head-main">' +
+            '<span class="eyebrow">30 DAY MATRIX <span class="eyebrow-sep" aria-hidden="true">/</span> 观测矩阵</span>' +
+            '<h1 id="history-title" tabindex="-1" data-view-title>30 天状态轨迹</h1>' +
             '<p class="view-sub">每行一家平台、每天一格，按当日最差状态着色；日期按 UTC+8 切日。' +
               '灰色斜纹表示当日没有观测，点击任意日期查看覆盖与事件。</p></div>' +
-          '<div class="view-head-meta">' + platforms.length + ' 家平台 · ' + days.length + ' 天<br>生成于 ' +
-            escapeHtml(state.history.generatedAt ? formatDateTime(state.history.generatedAt) : '—') + '</div>' +
+          '<div class="view-head-meta">' +
+            '<span><b class="mono">' + platforms.length + '</b> 家平台</span>' +
+            '<span><b class="mono">' + days.length + '</b> 天窗口</span>' +
+            '<span>生成于 <b class="mono">' + escapeHtml(state.history.generatedAt ? formatDateTime(state.history.generatedAt) : '—') + '</b></span>' +
+          '</div>' +
         '</div>' +
         renderWarnings() +
         '<section class="panel history-panel" aria-label="30 天状态矩阵">' +
@@ -1946,7 +1985,8 @@
       return '<span class="legend-item"><span class="' + swatchClass + '" data-status="' + status + '" aria-hidden="true"></span>' +
         '<span class="legend-label">' + escapeHtml(STATUS[status].short) + '</span></span>';
     }).join('');
-    return '<div class="history-legend" aria-label="状态与覆盖图例">' + items +
+    return '<div class="history-legend" aria-label="状态与覆盖图例">' +
+      '<span class="legend-kicker" aria-hidden="true">LEGEND</span>' + items +
       '<span class="legend-divider" aria-hidden="true"></span>' +
       '<span class="legend-item"><span class="legend-swatch is-partial" data-status="operational" aria-hidden="true"></span>' +
         '<span class="legend-label">采样不完整（淡色）</span></span>' +
