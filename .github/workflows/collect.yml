@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -73,5 +73,12 @@ jobs:
         with:
           path: site
 
+      # deploy-pages 偶尔会在 artifact 刚上传时读不到元数据（Found 0 artifact(s)），
+      # 属于 GitHub 侧短时竞态，直接失败会造成误报。失败后重试一次，两次都失败才真失败。
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
