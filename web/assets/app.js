@@ -2395,11 +2395,22 @@
     document.body.appendChild(liveRegion);
   }
 
+  function syncMastheadHeight() {
+    var masthead = document.getElementById('masthead');
+    if (!masthead) return;
+    document.documentElement.style.setProperty('--masthead-h', masthead.offsetHeight + 'px');
+  }
+
   function boot() {
     main = document.getElementById('main');
     tooltipEl = document.getElementById('tooltip');
     toastEl = document.getElementById('toast');
     applyTheme(getThemeMode(), false);
+    syncMastheadHeight();
+    window.addEventListener('resize', syncMastheadHeight);
+    if (typeof ResizeObserver === 'function' && document.getElementById('masthead')) {
+      new ResizeObserver(syncMastheadHeight).observe(document.getElementById('masthead'));
+    }
     bindGlobalEvents();
     state.route = parseRoute();
     setActiveNav();

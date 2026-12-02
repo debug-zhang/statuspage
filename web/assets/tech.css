@@ -409,9 +409,21 @@ html[data-theme="light"] .metrics-panel {
 
 /* Toolbar ----------------------------------------------------------------- */
 .overview-toolbar {
+  position: sticky;
+  top: var(--masthead-h, 58px);
+  z-index: 45;
   margin-top: 18px;
   border: 1px solid var(--border);
   background: var(--panel);
+  box-shadow: 0 14px 28px -26px rgba(0, 0, 0, .9);
+}
+html[data-theme="dark"] .overview-toolbar {
+  background: color-mix(in srgb, var(--panel) 92%, transparent);
+  backdrop-filter: blur(10px);
+}
+html[data-theme="light"] .overview-toolbar {
+  background: color-mix(in srgb, var(--panel) 94%, transparent);
+  backdrop-filter: blur(10px);
 }
 .toolbar-top {
   display: flex;
@@ -422,13 +434,38 @@ html[data-theme="light"] .metrics-panel {
 .search-box {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
   flex: 1;
   min-width: 0;
   padding: 0 14px;
   height: 44px;
 }
-.search-icon { color: var(--text-4); display: flex; }
+.search-icon {
+  position: static;
+  left: auto;
+  width: 14px;
+  height: 14px;
+  color: var(--text-4);
+  display: flex;
+  flex: none;
+}
+.search-icon svg { width: 14px; height: 14px; }
+.search-clear {
+  position: static;
+  right: auto;
+  width: 22px;
+  height: 22px;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  color: var(--text-4);
+  padding: 0;
+}
+.search-clear:hover { color: var(--text); }
+.search-clear svg { width: 11px; height: 11px; }
 .search-input {
   flex: 1;
   min-width: 0;
@@ -443,11 +480,6 @@ html[data-theme="light"] .metrics-panel {
 .search-input::placeholder { color: var(--text-4); }
 .search-input:focus { outline: none; }
 .search-input::-webkit-search-cancel-button { display: none; }
-.search-clear {
-  border: 0; background: transparent; color: var(--text-4);
-  display: flex; padding: 4px;
-}
-.search-clear:hover { color: var(--text); }
 
 .filter-group { display: flex; align-items: stretch; flex-wrap: wrap; }
 .status-filter { border-left: 1px solid var(--border-soft); }
@@ -981,6 +1013,7 @@ html[data-theme="light"] .day-cell[data-coverage="none"] { background-image: lin
   .history-axis { margin-left: 166px; }
   .skeleton-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .toolbar-top { flex-direction: column; align-items: stretch; }
+  .search-box { flex: none; height: 44px; }
   .status-filter { border-left: 0; border-top: 1px solid var(--border-soft); }
   .status-filter .chip-btn { flex: 1; justify-content: center; border-left: 0; }
 }
