@@ -1,0 +1,4501 @@
+{
+  "schema": 1,
+  "revision": "20261130T150108Z-f992f66f82b18ad3",
+  "generated_at": "2026-11-30T15:01:08Z",
+  "site": {
+    "name": "StatusPage",
+    "tagline": "各家的 Status Page，一个链接就够了",
+    "url": "https://debug-zhang.github.io/statuspage"
+  },
+  "platforms": [
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "category": "cloud",
+      "adapter": "statuspage",
+      "official_url": "https://www.cloudflarestatus.com/",
+      "status": "degraded",
+      "indicator": "minor",
+      "description": "部分服务降级",
+      "updated_at": "2026-11-30T14:33:44Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 316
+      },
+      "components": [
+        {
+          "name": "Ahmedabad, India - (AMD)",
+          "status": "partial_outage",
+          "group": "Asia"
+        },
+        {
+          "name": "Albuquerque, United States - (ABQ)",
+          "status": "partial_outage",
+          "group": "North America"
+        },
+        {
+          "name": "Arica, Chile - (ARI)",
+          "status": "partial_outage",
+          "group": "Latin America & the Caribbean"
+        },
+        {
+          "name": "Astara, Azerbaijan - (LLK)",
+          "status": "partial_outage",
+          "group": "Middle East"
+        },
+        {
+          "name": "Annaba, Algeria - (AAE)",
+          "status": "partial_outage",
+          "group": "Africa"
+        },
+        {
+          "name": "Baku, Azerbaijan - (GYD)",
+          "status": "maintenance",
+          "group": "Middle East"
+        },
+        {
+          "name": "Bangalore, India - (BLR)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Canberra, Australia - (CBR)",
+          "status": "partial_outage",
+          "group": "Oceania"
+        },
+        {
+          "name": "Bangkok, Thailand - (BKK)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Belo Horizonte, Brazil - (CNF)",
+          "status": "maintenance",
+          "group": "Latin America & the Caribbean"
+        },
+        {
+          "name": "Christchurch, New Zealand - (CHC)",
+          "status": "partial_outage",
+          "group": "Oceania"
+        },
+        {
+          "name": "Bandar Seri Begawan, Brunei - (BWN)",
+          "status": "partial_outage",
+          "group": "Asia"
+        },
+        {
+          "name": "Hagatna, Guam - (GUM)",
+          "status": "partial_outage",
+          "group": "Asia"
+        },
+        {
+          "name": "Bogotá, Colombia - (BOG)",
+          "status": "maintenance",
+          "group": "Latin America & the Caribbean"
+        },
+        {
+          "name": "Dammam, Saudi Arabia - (DMM)",
+          "status": "maintenance",
+          "group": "Middle East"
+        },
+        {
+          "name": "Calgary, Canada - (YYC)",
+          "status": "maintenance",
+          "group": "North America"
+        },
+        {
+          "name": "Erbil, Iraq - (EBL)",
+          "status": "maintenance",
+          "group": "Middle East"
+        },
+        {
+          "name": "Sydney, Australia - (SYD)",
+          "status": "maintenance",
+          "group": "Oceania"
+        },
+        {
+          "name": "Gaborone, Botswana - (GBE)",
+          "status": "maintenance",
+          "group": "Africa"
+        },
+        {
+          "name": "Chennai, India - (MAA)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Tahiti, French Polynesia - (PPT)",
+          "status": "partial_outage",
+          "group": "Oceania"
+        },
+        {
+          "name": "Córdoba, Argentina - (COR)",
+          "status": "partial_outage",
+          "group": "Latin America & the Caribbean"
+        },
+        {
+          "name": "Lagos, Nigeria - (LOS)",
+          "status": "maintenance",
+          "group": "Africa"
+        },
+        {
+          "name": "Dhaka, Bangladesh - (DAC)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Fuzhou, China - (FOC)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Guatemala City, Guatemala - (GUA)",
+          "status": "maintenance",
+          "group": "North America"
+        },
+        {
+          "name": "Kyiv, Ukraine - (KBP)",
+          "status": "maintenance",
+          "group": "Europe"
+        },
+        {
+          "name": "Port Louis, Mauritius - (MRU)",
+          "status": "maintenance",
+          "group": "Africa"
+        },
+        {
+          "name": "Joinville, Brazil - (JOI)",
+          "status": "partial_outage",
+          "group": "Latin America & the Caribbean"
+        },
+        {
+          "name": "Hong Kong - (HKG)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Kinshasa, Congo - Kinshasa - (FIH)",
+          "status": "partial_outage",
+          "group": "Africa"
+        },
+        {
+          "name": "Hyderabad, India - (HYD)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Windhoek, Namibia - (WDH)",
+          "status": "partial_outage",
+          "group": "Africa"
+        },
+        {
+          "name": "Jinan, China - (TNA)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Kampala, Uganda - (EBB)",
+          "status": "partial_outage",
+          "group": "Africa"
+        },
+        {
+          "name": "Minsk, Belarus - (MSQ)",
+          "status": "partial_outage",
+          "group": "Europe"
+        },
+        {
+          "name": "Johor Bahru, Malaysia - (JHB)",
+          "status": "partial_outage",
+          "group": "Asia"
+        },
+        {
+          "name": "Quito, Ecuador - (UIO)",
+          "status": "maintenance",
+          "group": "Latin America & the Caribbean"
+        },
+        {
+          "name": "Kanpur, India - (KNU)",
+          "status": "partial_outage",
+          "group": "Asia"
+        },
+        {
+          "name": "Recife, Brazil - (REC)",
+          "status": "maintenance",
+          "group": "Latin America & the Caribbean"
+        },
+        {
+          "name": "Norfolk, United States - (ORF)",
+          "status": "partial_outage",
+          "group": "North America"
+        },
+        {
+          "name": "Karachi, Pakistan - (KHI)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Kolkata, India - (CCU)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Santiago, Chile - (SCL)",
+          "status": "maintenance",
+          "group": "Latin America & the Caribbean"
+        },
+        {
+          "name": "Lusaka, Zambia - (LUN)",
+          "status": "partial_outage",
+          "group": "Africa"
+        },
+        {
+          "name": "Kuala Lumpur, Malaysia - (KUL)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Addis Ababa, Ethiopia - (ADD)",
+          "status": "partial_outage",
+          "group": "Africa"
+        },
+        {
+          "name": "Saint Petersburg, Russia - (LED)",
+          "status": "partial_outage",
+          "group": "Europe"
+        },
+        {
+          "name": "São Paulo, Brazil - (GRU)",
+          "status": "maintenance",
+          "group": "Latin America & the Caribbean"
+        },
+        {
+          "name": "Lilongwe, Malawi - (LLW)",
+          "status": "partial_outage",
+          "group": "Africa"
+        },
+        {
+          "name": "Manila, Philippines - (MNL)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Mumbai, India - (BOM)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Tbilisi, Georgia - (TBS)",
+          "status": "maintenance",
+          "group": "Europe"
+        },
+        {
+          "name": "Nagpur, India - (NAG)",
+          "status": "partial_outage",
+          "group": "Asia"
+        },
+        {
+          "name": "Tirana, Albania - (TIA)",
+          "status": "maintenance",
+          "group": "Europe"
+        },
+        {
+          "name": "New Delhi, India - (DEL)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Patna, India - (PAT)",
+          "status": "partial_outage",
+          "group": "Asia"
+        },
+        {
+          "name": "St. George's, Grenada - (GND)",
+          "status": "partial_outage",
+          "group": "Latin America & the Caribbean"
+        },
+        {
+          "name": "Phnom Penh, Cambodia - (PNH)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Qingdao, China - (TAO)",
+          "status": "partial_outage",
+          "group": "Asia"
+        },
+        {
+          "name": "Palmas, Brazil - (PMW)",
+          "status": "partial_outage",
+          "group": "Latin America & the Caribbean"
+        },
+        {
+          "name": "Salvador, Brazil - (SSA)",
+          "status": "maintenance",
+          "group": "Latin America & the Caribbean"
+        },
+        {
+          "name": "Workers",
+          "status": "degraded",
+          "group": "Cloudflare Sites and Services"
+        },
+        {
+          "name": "Queues",
+          "status": "degraded",
+          "group": "Cloudflare Sites and Services"
+        },
+        {
+          "name": "Shenzhen, China - (SZX)",
+          "status": "partial_outage",
+          "group": "Asia"
+        },
+        {
+          "name": "Baoji, China - (XIY)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Bishkek, Kyrgyzstan - (FRU)",
+          "status": "partial_outage",
+          "group": "Asia"
+        },
+        {
+          "name": "Xingyi, China - (ACX)",
+          "status": "partial_outage",
+          "group": "Asia"
+        },
+        {
+          "name": "Bhubaneswar, India - (BBI)",
+          "status": "partial_outage",
+          "group": "Asia"
+        },
+        {
+          "name": "Astana, Kazakhstan - (NQZ)",
+          "status": "maintenance",
+          "group": "Asia"
+        },
+        {
+          "name": "Nagaon, India - (TEZ)",
+          "status": "partial_outage",
+          "group": "Asia"
+        },
+        {
+          "name": "Amsterdam, Netherlands - (AMS)",
+          "status": "operational",
+          "group": "Europe"
+        },
+        {
+          "name": "Amman, Jordan - (AMM)",
+          "status": "operational",
+          "group": "Middle East"
+        },
+        {
+          "name": "Adelaide, Australia - (ADL)",
+          "status": "operational",
+          "group": "Oceania"
+        },
+        {
+          "name": "CDN/Cache",
+          "status": "operational",
+          "group": "Cloudflare Sites and Services"
+        },
+        {
+          "name": "Americana, Brazil - (QWJ)",
+          "status": "operational",
+          "group": "Latin America & the Caribbean"
+        },
+        {
+          "name": "Accra, Ghana - (ACC)",
+          "status": "operational",
+          "group": "Africa"
+        },
+        {
+          "name": "Auckland, New Zealand - (AKL)",
+          "status": "operational",
+          "group": "Oceania"
+        },
+        {
+          "name": "Always Online",
+          "status": "operational",
+          "group": "Cloudflare Sites and Services"
+        },
+        {
+          "name": "Athens, Greece - (ATH)",
+          "status": "operational",
+          "group": "Europe"
+        }
+      ],
+      "regions_note": "组件覆盖全球各数据中心，状态取自官方 Statuspage API",
+      "active_incidents": []
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "category": "cloud",
+      "adapter": "statuspage",
+      "official_url": "https://status.digitalocean.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-19T18:04:36Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 106
+      },
+      "components": [
+        {
+          "name": "API",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "Monitoring"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "Networking"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "App Platform"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "Event Processing"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "VPC"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "Droplets"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "Managed Databases"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "Load Balancers"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "Functions"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "Kubernetes"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "Volumes"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "GPU Droplets"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "Spaces"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "Container Registry"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "Spaces CDN"
+        },
+        {
+          "name": "Agent Runtime",
+          "status": "operational",
+          "group": "Agentic Inference Cloud"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "Network File Storage"
+        },
+        {
+          "name": "Global",
+          "status": "operational",
+          "group": "Insights"
+        },
+        {
+          "name": "Amsterdam",
+          "status": "operational",
+          "group": "App Platform"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "Container Registry"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "Kubernetes"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "Spaces"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "Managed Databases"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "Spaces CDN"
+        },
+        {
+          "name": "Billing",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "AMS2",
+          "status": "operational",
+          "group": "Monitoring"
+        },
+        {
+          "name": "AMS2",
+          "status": "operational",
+          "group": "Load Balancers"
+        },
+        {
+          "name": "AMS2",
+          "status": "operational",
+          "group": "Networking"
+        },
+        {
+          "name": "AMS2",
+          "status": "operational",
+          "group": "Volumes"
+        },
+        {
+          "name": "AMS2",
+          "status": "operational",
+          "group": "Droplets"
+        },
+        {
+          "name": "AMS2",
+          "status": "operational",
+          "group": "Event Processing"
+        },
+        {
+          "name": "AMS2",
+          "status": "operational",
+          "group": "VPC"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "Functions"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "GPU Droplets"
+        },
+        {
+          "name": "Inference",
+          "status": "operational",
+          "group": "Agentic Inference Cloud"
+        },
+        {
+          "name": "MKC1",
+          "status": "operational",
+          "group": "Network File Storage"
+        },
+        {
+          "name": "AMS2",
+          "status": "operational",
+          "group": "Insights"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "Droplets"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "Event Processing"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "Load Balancers"
+        },
+        {
+          "name": "BLR1",
+          "status": "operational",
+          "group": "Functions"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "Networking"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "Monitoring"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "VPC"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "Volumes"
+        },
+        {
+          "name": "BLR1",
+          "status": "operational",
+          "group": "Container Registry"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "Spaces"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "Kubernetes"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "Managed Databases"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "Spaces CDN"
+        },
+        {
+          "name": "Atlanta",
+          "status": "operational",
+          "group": "App Platform"
+        },
+        {
+          "name": "BYOIP",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "ADK",
+          "status": "operational",
+          "group": "Agentic Inference Cloud"
+        },
+        {
+          "name": "MKC1",
+          "status": "operational",
+          "group": "GPU Droplets"
+        },
+        {
+          "name": "RIC1",
+          "status": "operational",
+          "group": "Network File Storage"
+        },
+        {
+          "name": "AMS3",
+          "status": "operational",
+          "group": "Insights"
+        },
+        {
+          "name": "Bangalore",
+          "status": "operational",
+          "group": "App Platform"
+        },
+        {
+          "name": "FRA1",
+          "status": "operational",
+          "group": "Container Registry"
+        },
+        {
+          "name": "BLR1",
+          "status": "operational",
+          "group": "Kubernetes"
+        },
+        {
+          "name": "FRA1",
+          "status": "operational",
+          "group": "Spaces CDN"
+        },
+        {
+          "name": "FRA1",
+          "status": "operational",
+          "group": "Functions"
+        },
+        {
+          "name": "BLR1",
+          "status": "operational",
+          "group": "Managed Databases"
+        },
+        {
+          "name": "Cloud Control Panel",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "BLR1",
+          "status": "operational",
+          "group": "Spaces"
+        },
+        {
+          "name": "NYC2",
+          "status": "operational",
+          "group": "GPU Droplets"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "Droplets"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "Load Balancers"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "Event Processing"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "Networking"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "Monitoring"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "Volumes"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "VPC"
+        },
+        {
+          "name": "Knowledge Bases",
+          "status": "operational",
+          "group": "Agentic Inference Cloud"
+        },
+        {
+          "name": "ATL1",
+          "status": "operational",
+          "group": "Insights"
+        },
+        {
+          "name": "Frankfurt",
+          "status": "operational",
+          "group": "App Platform"
+        },
+        {
+          "name": "BLR1",
+          "status": "operational",
+          "group": "Volumes"
+        },
+        {
+          "name": "BLR1",
+          "status": "operational",
+          "group": "Droplets"
+        },
+        {
+          "name": "NYC3",
+          "status": "operational",
+          "group": "Container Registry"
+        },
+        {
+          "name": "BLR1",
+          "status": "operational",
+          "group": "Event Processing"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "flyio",
+      "name": "Fly.io",
+      "category": "cloud",
+      "adapter": "statuspage",
+      "official_url": "https://status.flyio.net/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-27T00:01:12Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 334
+      },
+      "components": [
+        {
+          "name": "Customer Applications",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Dashboard",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Machines API",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "AMS - Amsterdam, Netherlands",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "ARN - Stockholm, Sweden",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "BOM - Mumbai, India",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "CDG - Paris, France",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "DFW - Dallas, Texas (US)",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "EWR - Secaucus, NJ (US)",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "FRA - Frankfurt, Germany",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "GRU - Sao Paulo, Brazil",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "IAD - Ashburn, Virginia (US)",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "JNB - Johannesburg, South Africa",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "LAX - Los Angeles, California (US)",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "LHR - London, United Kingdom",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "NRT - Tokyo, Japan",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "ORD - Chicago, Illinois (US)",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "SIN - Singapore",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "SJC - San Jose, California (US)",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "SYD - Sydney, Australia",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "YYZ - Toronto, Canada",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Persistent Storage (Volumes)",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Deployments",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Remote Builds",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Logs",
+          "status": "operational",
+          "group": "核心服务"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "gcloud",
+      "name": "Google Cloud",
+      "category": "cloud",
+      "adapter": "gcloud",
+      "official_url": "https://status.cloud.google.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "无进行中事件",
+      "updated_at": "2026-11-05T06:17:42Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 261
+      },
+      "components": [],
+      "regions_note": "来自官方 incidents 接口，未结束的事件计为进行中",
+      "active_incidents": []
+    },
+    {
+      "id": "azure",
+      "name": "Microsoft Azure",
+      "category": "cloud",
+      "adapter": "azure_rss",
+      "official_url": "https://azure.status.microsoft/en-us/status/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "官方 RSS 无进行中事件",
+      "updated_at": "2026-11-30T15:01:00Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 98
+      },
+      "components": [],
+      "regions_note": "官方 RSS 只发布进行中的全球事件，区域级细节请查看官方状态页",
+      "active_incidents": []
+    },
+    {
+      "id": "tencent",
+      "name": "腾讯云",
+      "category": "cloud",
+      "adapter": "unavailable",
+      "official_url": "https://status.cloud.tencent.com/",
+      "status": "blocked",
+      "indicator": "blocked",
+      "description": "官方状态页无公开数据接口，请点官方链接查看",
+      "updated_at": null,
+      "collect": {
+        "state": "blocked",
+        "last_success_at": null,
+        "error": "官方状态页无公开数据接口，请点官方链接查看",
+        "latency_ms": null
+      },
+      "components": [],
+      "regions_note": "官方状态页为前端动态渲染，暂无公开数据接口",
+      "active_incidents": []
+    },
+    {
+      "id": "aliyun",
+      "name": "阿里云",
+      "category": "cloud",
+      "adapter": "unavailable",
+      "official_url": "https://status.aliyun.com/",
+      "status": "blocked",
+      "indicator": "blocked",
+      "description": "官方状态页无公开数据接口，请点官方链接查看",
+      "updated_at": null,
+      "collect": {
+        "state": "blocked",
+        "last_success_at": null,
+        "error": "官方状态页无公开数据接口，请点官方链接查看",
+        "latency_ms": null
+      },
+      "components": [],
+      "regions_note": "官方状态页为前端动态渲染，暂无公开数据接口",
+      "active_incidents": []
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic (Claude)",
+      "category": "ai",
+      "adapter": "statuspage",
+      "official_url": "https://status.anthropic.com/",
+      "status": "degraded",
+      "indicator": "minor",
+      "description": "部分服务降级",
+      "updated_at": "2026-11-30T14:44:24Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 133
+      },
+      "components": [
+        {
+          "name": "claude.ai",
+          "status": "degraded",
+          "group": "核心服务"
+        },
+        {
+          "name": "Claude Platform on AWS",
+          "status": "operational",
+          "group": "Claude on Cloud Platforms"
+        },
+        {
+          "name": "Claude Console (platform.claude.com)",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Claude in Microsoft Foundry",
+          "status": "operational",
+          "group": "Claude on Cloud Platforms"
+        },
+        {
+          "name": "Claude API (api.anthropic.com)",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Claude Models on Google Cloud (Anthropic managed)",
+          "status": "operational",
+          "group": "Claude on Cloud Platforms"
+        },
+        {
+          "name": "Claude Code",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Claude Cowork",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Claude for Government",
+          "status": "operational",
+          "group": "核心服务"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": [
+        {
+          "id": "anthropic:3vbyqgnswwxq",
+          "title": "Claude for Microsoft 365 add-in missing for some users",
+          "impact": "major",
+          "status": "monitoring",
+          "started_at": "2026-11-24T00:10:40Z",
+          "updated_at": "2026-11-27T19:48:22Z",
+          "url": "https://stspg.io/ffdq2qfv8frk"
+        }
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "category": "ai",
+      "adapter": "unavailable",
+      "official_url": "https://www.deepseek.com/",
+      "status": "blocked",
+      "indicator": "blocked",
+      "description": "官方未提供公开 Status Page，只能从官方渠道确认",
+      "updated_at": null,
+      "collect": {
+        "state": "blocked",
+        "last_success_at": null,
+        "error": "官方未提供公开 Status Page，只能从官方渠道确认",
+        "latency_ms": null
+      },
+      "components": [],
+      "regions_note": "官方未提供公开 Status Page",
+      "active_incidents": []
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "category": "ai",
+      "adapter": "unavailable",
+      "official_url": "https://status.minimax.io/",
+      "status": "blocked",
+      "indicator": "blocked",
+      "description": "官方状态页数据接口未公开，请点官方链接查看",
+      "updated_at": null,
+      "collect": {
+        "state": "blocked",
+        "last_success_at": null,
+        "error": "官方状态页数据接口未公开，请点官方链接查看",
+        "latency_ms": null
+      },
+      "components": [],
+      "regions_note": "官方状态页由第三方托管，数据接口未公开",
+      "active_incidents": []
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "category": "ai",
+      "adapter": "statuspage",
+      "official_url": "https://status.openai.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-10-16T20:01:40Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 314
+      },
+      "components": [
+        {
+          "name": "Chat Completions",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Responses",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Agents",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Decisions",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Fine-tuning",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Embeddings",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Images",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Batch",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Audio",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Moderations",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Realtime",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Files",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Login",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Live",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Conversations",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Login",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "ChatGPT Work",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Codex in ChatGPT Desktop",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Compliance API",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Search",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "File uploads",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Voice mode",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "GPTs",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Image Generation",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Deep Research",
+          "status": "operational",
+          "group": "核心服务"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.atlassian.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-30T11:59:15Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 127
+      },
+      "components": [],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "circleci",
+      "name": "CircleCI",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.circleci.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-30T11:59:05Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 186
+      },
+      "components": [
+        {
+          "name": "AWS",
+          "status": "operational",
+          "group": "CircleCI Dependencies"
+        },
+        {
+          "name": "Atlassian Bitbucket API",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "Docker Jobs",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Atlassian Bitbucket Source downloads",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "Google Cloud Platform Google Cloud DNS",
+          "status": "operational",
+          "group": "CircleCI Dependencies"
+        },
+        {
+          "name": "Machine Jobs",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Atlassian Bitbucket SSH",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "macOS Jobs",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Google Cloud Platform Google Cloud Networking",
+          "status": "operational",
+          "group": "CircleCI Dependencies"
+        },
+        {
+          "name": "Atlassian Bitbucket Webhooks",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "Google Cloud Platform Google Cloud Storage",
+          "status": "operational",
+          "group": "CircleCI Dependencies"
+        },
+        {
+          "name": "Windows Jobs",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Google Cloud Platform Google Compute Engine",
+          "status": "operational",
+          "group": "CircleCI Dependencies"
+        },
+        {
+          "name": "Pipelines & Workflows",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Docker Hub",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "mailgun API",
+          "status": "operational",
+          "group": "CircleCI Dependencies"
+        },
+        {
+          "name": "GitHub Git Operations",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "CircleCI API",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "CircleCI UI",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "mailgun Outbound Delivery",
+          "status": "operational",
+          "group": "CircleCI Dependencies"
+        },
+        {
+          "name": "GitHub Pull Requests",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "Artifacts",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "GitHub API Requests",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "mailgun SMTP",
+          "status": "operational",
+          "group": "CircleCI Dependencies"
+        },
+        {
+          "name": "GitHub Packages",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "Runner",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "OpenAI",
+          "status": "operational",
+          "group": "CircleCI Dependencies"
+        },
+        {
+          "name": "GitHub Webhooks",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "CircleCI Webhooks",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Auth0 User Authentication",
+          "status": "operational",
+          "group": "CircleCI Dependencies"
+        },
+        {
+          "name": "CircleCI Insights",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "GitLab",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "Docker Registry",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "CircleCI Releases",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Notifications & Status Updates",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Docker Authentication",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "Anthropic api.anthropic.com",
+          "status": "operational",
+          "group": "Upstream Services"
+        },
+        {
+          "name": "Smarter Testing",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Billing & Account",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "packagecloud.io",
+          "status": "operational",
+          "group": "Upstream Services"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://www.githubstatus.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-30T11:59:14Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 105
+      },
+      "components": [
+        {
+          "name": "Git Operations",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Webhooks",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Visit www.githubstatus.com for more information",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "API Requests",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Issues",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Pull Requests",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Actions",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Packages",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Pages",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Copilot",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Codespaces",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Copilot AI Model Providers",
+          "status": "operational",
+          "group": "核心服务"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB Atlas",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.cloud.mongodb.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-30T14:59:51Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 283
+      },
+      "components": [
+        {
+          "name": "MongoDB Cloud",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "MongoDB Support Portal",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "MongoDB Atlas App Services and Device Sync",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "MongoDB Atlas Data Federation and Online Archive",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "MongoDB Atlas Search",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "MongoDB Charts",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "MongoDB Atlas Stream Processing",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "MongoDB Atlas for Government",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "VoyageAI Embedding and Reranking Models",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "MongoDB Atlas Agent Engine",
+          "status": "operational",
+          "group": "核心服务"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://www.netlifystatus.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-30T11:59:16Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 115
+      },
+      "components": [
+        {
+          "name": "High-Performance Edge Network",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Atlassian Bitbucket API",
+          "status": "operational",
+          "group": "Third-Party Services"
+        },
+        {
+          "name": "Standard Edge Network",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Atlassian Bitbucket Webhooks",
+          "status": "operational",
+          "group": "Third-Party Services"
+        },
+        {
+          "name": "Atlassian Bitbucket SSH",
+          "status": "operational",
+          "group": "Third-Party Services"
+        },
+        {
+          "name": "Origin Servers",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Build Pipeline",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "npm, Inc. Registry Reads",
+          "status": "operational",
+          "group": "Third-Party Services"
+        },
+        {
+          "name": "GitHub API Requests",
+          "status": "operational",
+          "group": "Third-Party Services"
+        },
+        {
+          "name": "Netlify Application UI",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "API",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "GitHub Webhooks",
+          "status": "operational",
+          "group": "Third-Party Services"
+        },
+        {
+          "name": "Hosted DNS",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "GitHub Git Operations",
+          "status": "operational",
+          "group": "Third-Party Services"
+        },
+        {
+          "name": "Prerendering",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "NS1 API",
+          "status": "operational",
+          "group": "Third-Party Services"
+        },
+        {
+          "name": "Identity",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "NS1 Management Portal",
+          "status": "operational",
+          "group": "Third-Party Services"
+        },
+        {
+          "name": "Netlify Functions",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Name.com",
+          "status": "operational",
+          "group": "Third-Party Services"
+        },
+        {
+          "name": "Analytics",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Log Drains",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Collaborative Deploy Previews",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Git Gateway",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Edge Functions",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Netlify Image CDN",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Netlify Blobs",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Netlify Observability",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Netlify Connect",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Netlify Create API",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Visual Editor",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Netlify Forms",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Netlify Support Forums",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Netlify Helpdesk",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Domain Purchasing",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Billing",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Agent Runners",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "AI Gateway",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Live Tunnel",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Netlify Database",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Edge Function Logs",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Function Logs",
+          "status": "operational",
+          "group": "核心服务"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "render",
+      "name": "Render",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.render.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-30T14:44:10Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 241
+      },
+      "components": [
+        {
+          "name": "Render Dashboard",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Web Services",
+          "status": "operational",
+          "group": "Oregon"
+        },
+        {
+          "name": "Web Services",
+          "status": "operational",
+          "group": "Frankfurt"
+        },
+        {
+          "name": "Web Services",
+          "status": "operational",
+          "group": "Ohio"
+        },
+        {
+          "name": "Web Services",
+          "status": "operational",
+          "group": "Singapore"
+        },
+        {
+          "name": "Web Services",
+          "status": "operational",
+          "group": "Virginia"
+        },
+        {
+          "name": "Render Website",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Cron Jobs",
+          "status": "operational",
+          "group": "Oregon"
+        },
+        {
+          "name": "Cron Jobs",
+          "status": "operational",
+          "group": "Frankfurt"
+        },
+        {
+          "name": "Cron Jobs",
+          "status": "operational",
+          "group": "Ohio"
+        },
+        {
+          "name": "Cron Jobs",
+          "status": "operational",
+          "group": "Singapore"
+        },
+        {
+          "name": "Cron Jobs",
+          "status": "operational",
+          "group": "Virginia"
+        },
+        {
+          "name": "Render Platform API",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Background Workers",
+          "status": "operational",
+          "group": "Oregon"
+        },
+        {
+          "name": "Background Workers",
+          "status": "operational",
+          "group": "Frankfurt"
+        },
+        {
+          "name": "Background Workers",
+          "status": "operational",
+          "group": "Ohio"
+        },
+        {
+          "name": "Background Workers",
+          "status": "operational",
+          "group": "Singapore"
+        },
+        {
+          "name": "Background Workers",
+          "status": "operational",
+          "group": "Virginia"
+        },
+        {
+          "name": "Builds and Deploys",
+          "status": "operational",
+          "group": "Oregon"
+        },
+        {
+          "name": "Builds and Deploys",
+          "status": "operational",
+          "group": "Frankfurt"
+        },
+        {
+          "name": "Builds and Deploys",
+          "status": "operational",
+          "group": "Singapore"
+        },
+        {
+          "name": "Builds and Deploys",
+          "status": "operational",
+          "group": "Ohio"
+        },
+        {
+          "name": "Builds and Deploys",
+          "status": "operational",
+          "group": "Virginia"
+        },
+        {
+          "name": "Render REST API",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Static Sites",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "PostgreSQL",
+          "status": "operational",
+          "group": "Oregon"
+        },
+        {
+          "name": "PostgreSQL",
+          "status": "operational",
+          "group": "Frankfurt"
+        },
+        {
+          "name": "PostgreSQL",
+          "status": "operational",
+          "group": "Ohio"
+        },
+        {
+          "name": "PostgreSQL",
+          "status": "operational",
+          "group": "Singapore"
+        },
+        {
+          "name": "PostgreSQL",
+          "status": "operational",
+          "group": "Virginia"
+        },
+        {
+          "name": "Redis",
+          "status": "operational",
+          "group": "Oregon"
+        },
+        {
+          "name": "Redis",
+          "status": "operational",
+          "group": "Frankfurt"
+        },
+        {
+          "name": "Redis",
+          "status": "operational",
+          "group": "Ohio"
+        },
+        {
+          "name": "Redis",
+          "status": "operational",
+          "group": "Singapore"
+        },
+        {
+          "name": "Custom Domains",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Redis",
+          "status": "operational",
+          "group": "Virginia"
+        },
+        {
+          "name": "Web Services - Free Tier",
+          "status": "operational",
+          "group": "Oregon"
+        },
+        {
+          "name": "Web Services - Free Tier",
+          "status": "operational",
+          "group": "Frankfurt"
+        },
+        {
+          "name": "Web Services - Free Tier",
+          "status": "operational",
+          "group": "Ohio"
+        },
+        {
+          "name": "Web Services - Free Tier",
+          "status": "operational",
+          "group": "Singapore"
+        },
+        {
+          "name": "Web Services - Free Tier",
+          "status": "operational",
+          "group": "Virginia"
+        },
+        {
+          "name": "One-Off Jobs",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Autoscaling",
+          "status": "operational",
+          "group": "Oregon"
+        },
+        {
+          "name": "Autoscaling",
+          "status": "operational",
+          "group": "Frankfurt"
+        },
+        {
+          "name": "Autoscaling",
+          "status": "operational",
+          "group": "Ohio"
+        },
+        {
+          "name": "Autoscaling",
+          "status": "operational",
+          "group": "Singapore"
+        },
+        {
+          "name": "Autoscaling",
+          "status": "operational",
+          "group": "Virginia"
+        },
+        {
+          "name": "Metrics/Logs",
+          "status": "operational",
+          "group": "Frankfurt"
+        },
+        {
+          "name": "Metrics/Logs",
+          "status": "operational",
+          "group": "Ohio"
+        },
+        {
+          "name": "Metrics/Logs",
+          "status": "operational",
+          "group": "Singapore"
+        },
+        {
+          "name": "Metrics/Logs",
+          "status": "operational",
+          "group": "Oregon"
+        },
+        {
+          "name": "Metrics/Logs",
+          "status": "operational",
+          "group": "Virginia"
+        },
+        {
+          "name": "Workflows",
+          "status": "operational",
+          "group": "Frankfurt"
+        },
+        {
+          "name": "Workflows",
+          "status": "operational",
+          "group": "Oregon"
+        },
+        {
+          "name": "Workflows",
+          "status": "operational",
+          "group": "Ohio"
+        },
+        {
+          "name": "Workflows",
+          "status": "operational",
+          "group": "Singapore"
+        },
+        {
+          "name": "Workflows",
+          "status": "operational",
+          "group": "Virginia"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.sentry.io/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-30T11:59:05Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 192
+      },
+      "components": [
+        {
+          "name": "Dashboard",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Slack",
+          "status": "operational",
+          "group": "Notification Delivery"
+        },
+        {
+          "name": "Password-Based",
+          "status": "operational",
+          "group": "Authentication Services"
+        },
+        {
+          "name": "US Error Ingestion",
+          "status": "operational",
+          "group": "US Ingestion"
+        },
+        {
+          "name": "EU Error Ingestion",
+          "status": "operational",
+          "group": "EU Ingestion"
+        },
+        {
+          "name": "US Errors Alerting",
+          "status": "operational",
+          "group": "Alerting"
+        },
+        {
+          "name": "API",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Google",
+          "status": "operational",
+          "group": "Authentication Services"
+        },
+        {
+          "name": "Email",
+          "status": "operational",
+          "group": "Notification Delivery"
+        },
+        {
+          "name": "US Transaction Ingestion",
+          "status": "operational",
+          "group": "US Ingestion"
+        },
+        {
+          "name": "EU Transaction Ingestion",
+          "status": "operational",
+          "group": "EU Ingestion"
+        },
+        {
+          "name": "EU Errors Alerting",
+          "status": "operational",
+          "group": "Alerting"
+        },
+        {
+          "name": "Stripe",
+          "status": "operational",
+          "group": "Third-Party Integrations"
+        },
+        {
+          "name": "GitHub",
+          "status": "operational",
+          "group": "Authentication Services"
+        },
+        {
+          "name": "PagerDuty",
+          "status": "operational",
+          "group": "Notification Delivery"
+        },
+        {
+          "name": "US Attachment Ingestion",
+          "status": "operational",
+          "group": "US Ingestion"
+        },
+        {
+          "name": "EU Attachment Ingestion",
+          "status": "operational",
+          "group": "EU Ingestion"
+        },
+        {
+          "name": "US Transactions Alerting",
+          "status": "operational",
+          "group": "Alerting"
+        },
+        {
+          "name": "Azure DevOps",
+          "status": "operational",
+          "group": "Authentication Services"
+        },
+        {
+          "name": "Microsoft Teams",
+          "status": "operational",
+          "group": "Notification Delivery"
+        },
+        {
+          "name": "US Profile Ingestion",
+          "status": "operational",
+          "group": "US Ingestion"
+        },
+        {
+          "name": "EU Profile Ingestion",
+          "status": "operational",
+          "group": "EU Ingestion"
+        },
+        {
+          "name": "US Spans Alerting",
+          "status": "operational",
+          "group": "Alerting"
+        },
+        {
+          "name": "SAML-Based Single Sign-On",
+          "status": "operational",
+          "group": "Authentication Services"
+        },
+        {
+          "name": "US Replay Ingestion",
+          "status": "operational",
+          "group": "US Ingestion"
+        },
+        {
+          "name": "EU Replay Ingestion",
+          "status": "operational",
+          "group": "EU Ingestion"
+        },
+        {
+          "name": "EU Transactions Alerting",
+          "status": "operational",
+          "group": "Alerting"
+        },
+        {
+          "name": "US Span Ingestion",
+          "status": "operational",
+          "group": "US Ingestion"
+        },
+        {
+          "name": "EU Span Ingestion",
+          "status": "operational",
+          "group": "EU Ingestion"
+        },
+        {
+          "name": "EU Spans Alerting",
+          "status": "operational",
+          "group": "Alerting"
+        },
+        {
+          "name": "US Cron Monitoring",
+          "status": "operational",
+          "group": "US Ingestion"
+        },
+        {
+          "name": "EU Cron Monitoring",
+          "status": "operational",
+          "group": "EU Ingestion"
+        },
+        {
+          "name": "US Uptime Monitoring",
+          "status": "operational",
+          "group": "Alerting"
+        },
+        {
+          "name": "Integration Pipeline",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Custom Metrics (beta)",
+          "status": "operational",
+          "group": "US Ingestion"
+        },
+        {
+          "name": "EU Uptime Monitoring",
+          "status": "operational",
+          "group": "Alerting"
+        },
+        {
+          "name": "EU Size Analysis Ingestion",
+          "status": "operational",
+          "group": "EU Ingestion"
+        },
+        {
+          "name": "US Size Analysis Ingestion",
+          "status": "operational",
+          "group": "US Ingestion"
+        },
+        {
+          "name": "EU Snapshot Ingestion",
+          "status": "operational",
+          "group": "EU Ingestion"
+        },
+        {
+          "name": "Seer",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "US Snapshot Ingestion",
+          "status": "operational",
+          "group": "US Ingestion"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.supabase.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-26T03:14:54Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 350
+      },
+      "components": [
+        {
+          "name": "Auth",
+          "status": "operational",
+          "group": "核心服务"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://www.vercel-status.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-30T14:44:11Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 182
+      },
+      "components": [
+        {
+          "name": "Dashboard",
+          "status": "operational",
+          "group": "Dashboard"
+        },
+        {
+          "name": "Builds",
+          "status": "operational",
+          "group": "Build & Deploy"
+        },
+        {
+          "name": "ARN1 - Stockholm, Sweden",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "Drains",
+          "status": "operational",
+          "group": "Observability"
+        },
+        {
+          "name": "Builds",
+          "status": "operational",
+          "group": "Secure Compute"
+        },
+        {
+          "name": "Blob",
+          "status": "operational",
+          "group": "Storage"
+        },
+        {
+          "name": "Output Generation",
+          "status": "operational",
+          "group": "v0"
+        },
+        {
+          "name": "AI Gateway",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "API",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "BOM1 - Mumbai, India",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "Logs",
+          "status": "operational",
+          "group": "Observability"
+        },
+        {
+          "name": "Global Config",
+          "status": "operational",
+          "group": "Storage"
+        },
+        {
+          "name": "npm Registry",
+          "status": "operational",
+          "group": "Build & Deploy"
+        },
+        {
+          "name": "Support Center",
+          "status": "operational",
+          "group": "Dashboard"
+        },
+        {
+          "name": "Dashboard",
+          "status": "operational",
+          "group": "v0"
+        },
+        {
+          "name": "CDG1 - Paris, France, Europe",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "Deploy Hooks",
+          "status": "operational",
+          "group": "CI/CD"
+        },
+        {
+          "name": "Support Chat",
+          "status": "operational",
+          "group": "Dashboard"
+        },
+        {
+          "name": "Observability",
+          "status": "operational",
+          "group": "Observability"
+        },
+        {
+          "name": "CLE1 - Cleveland, East US",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "Git Integrations",
+          "status": "operational",
+          "group": "CI/CD"
+        },
+        {
+          "name": "Speed Insights",
+          "status": "operational",
+          "group": "Observability"
+        },
+        {
+          "name": "CPT1 - Cape Town, South Africa",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "Web Analytics",
+          "status": "operational",
+          "group": "Observability"
+        },
+        {
+          "name": "DUB1 - Dublin, Ireland",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "Community",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Integration Webhooks",
+          "status": "operational",
+          "group": "CI/CD"
+        },
+        {
+          "name": "Cron Jobs",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "DXB1 - Dubai, UAE",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "FRA1 - Frankfurt, Germany, Europe",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "GRU1 - São Paulo, Brazil",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "Data Cache",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "DNS",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "HKG1 - Hong Kong",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "Domain Registration",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "HND1 - Tokyo, Japan",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "IAD1 - Washington DC, USA",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "Firewall",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "ICN1 - Seoul, South Korea",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "Functions",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Image Optimization",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "KIX1 - Osaka, Japan",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "LHR1 - London, UK",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "PDX1 - Portland, West US",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "SFO1 - San Francisco, CA, USA",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "Marketplace",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "SIN1 - Singapore",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "Queues",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "SYD1 - Sydney, Australia",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "Remote Caching",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Routing Middleware",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "YUL1 - Montréal, Canada",
+          "status": "operational",
+          "group": "CDN"
+        },
+        {
+          "name": "SAML Single Sign-On",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Sandbox",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "TLS Certificates",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Workflow",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Container Registry",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Key Management Service",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Connect",
+          "status": "operational",
+          "group": "核心服务"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "npm",
+      "name": "npm",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.npmjs.org/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-30T11:59:07Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 167
+      },
+      "components": [
+        {
+          "name": "www.npmjs.com website",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Package installation",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Package publishing",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Package search",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Security Audit",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Replication Feed",
+          "status": "operational",
+          "group": "核心服务"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "category": "communication",
+      "adapter": "statuspage",
+      "official_url": "https://discordstatus.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-30T14:44:13Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 147
+      },
+      "components": [
+        {
+          "name": "API",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "CloudFlare",
+          "status": "operational",
+          "group": "Third-party"
+        },
+        {
+          "name": "Desktop",
+          "status": "operational",
+          "group": "Client"
+        },
+        {
+          "name": "Atlanta",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "Brazil",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "Media Proxy",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Tax Calculation Service",
+          "status": "operational",
+          "group": "Third-party"
+        },
+        {
+          "name": "iOS",
+          "status": "operational",
+          "group": "Client"
+        },
+        {
+          "name": "Rotterdam",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "Creator Payouts",
+          "status": "operational",
+          "group": "Third-party"
+        },
+        {
+          "name": "Gateway",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Android",
+          "status": "operational",
+          "group": "Client"
+        },
+        {
+          "name": "Hong Kong",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "Push Notifications",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Web",
+          "status": "operational",
+          "group": "Client"
+        },
+        {
+          "name": "India",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "Search",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Japan",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "Russia",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "Singapore",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "South Africa",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "Server Web Pages",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "South Korea",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "Payments",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "Sydney",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "Marketing Site",
+          "status": "operational",
+          "group": "核心服务"
+        },
+        {
+          "name": "US Central",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "US East",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "US South",
+          "status": "operational",
+          "group": "Voice"
+        },
+        {
+          "name": "US West",
+          "status": "operational",
+          "group": "Voice"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "category": "communication",
+      "adapter": "slack",
+      "official_url": "https://status.slack.com/",
+      "status": "operational",
+      "indicator": "none",
+      "description": "全部系统运行正常",
+      "updated_at": "2026-11-11T18:58:05Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 351
+      },
+      "components": [
+        {
+          "name": "Messaging / API",
+          "status": "operational",
+          "group": "核心服务"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": []
+    },
+    {
+      "id": "twilio",
+      "name": "Twilio",
+      "category": "communication",
+      "adapter": "statuspage",
+      "official_url": "https://status.twilio.com/",
+      "status": "degraded",
+      "indicator": "minor",
+      "description": "部分服务降级",
+      "updated_at": "2026-11-30T14:56:41Z",
+      "collect": {
+        "state": "ok",
+        "last_success_at": "2026-11-30T15:01:08Z",
+        "error": null,
+        "latency_ms": 76
+      },
+      "components": [
+        {
+          "name": "PSTN US1",
+          "status": "degraded",
+          "group": "PROGRAMMABLE VOICE US1"
+        },
+        {
+          "name": "Voice, APAC",
+          "status": "degraded",
+          "group": "CARRIER NETWORK"
+        },
+        {
+          "name": "Voice, Middle East & Africa",
+          "status": "degraded",
+          "group": "CARRIER NETWORK"
+        },
+        {
+          "name": "SMS, Middle East & Africa",
+          "status": "degraded",
+          "group": "CARRIER NETWORK"
+        },
+        {
+          "name": "Origination US1",
+          "status": "operational",
+          "group": "ELASTIC SIP TRUNKING US1"
+        },
+        {
+          "name": "Console",
+          "status": "operational",
+          "group": "DEVELOPER TOOLS"
+        },
+        {
+          "name": "Authy 2FA",
+          "status": "operational",
+          "group": "ACCOUNT SECURITY"
+        },
+        {
+          "name": "Studio",
+          "status": "operational",
+          "group": "SERVERLESS"
+        },
+        {
+          "name": "SMS Long Code, North America",
+          "status": "operational",
+          "group": "CARRIER NETWORK"
+        },
+        {
+          "name": "Group Rooms",
+          "status": "operational",
+          "group": "PROGRAMMABLE VIDEO"
+        },
+        {
+          "name": "SMS Long Code, North America",
+          "status": "operational",
+          "group": "ZIPWHIP MESSAGING"
+        },
+        {
+          "name": "Zipwhip Provisioner Dashboard and API",
+          "status": "operational",
+          "group": "ZIPWHIP TOOLS"
+        },
+        {
+          "name": "Origination AU1",
+          "status": "operational",
+          "group": "ELASTIC SIP TRUNKING AU1"
+        },
+        {
+          "name": "Origination IE1",
+          "status": "operational",
+          "group": "ELASTIC SIP TRUNKING IE1"
+        },
+        {
+          "name": "PSTN AU1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE AU1"
+        },
+        {
+          "name": "PSTN IE1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE IE1"
+        },
+        {
+          "name": "Conversation Orchestrator",
+          "status": "operational",
+          "group": "CONVERSATIONS"
+        },
+        {
+          "name": "Mailsend: Comms API",
+          "status": "operational",
+          "group": "TWILIO EMAIL"
+        },
+        {
+          "name": "API v3",
+          "status": "operational",
+          "group": "SendGrid Mail Sending"
+        },
+        {
+          "name": "Flex Agent Copilot",
+          "status": "operational",
+          "group": "FLEX"
+        },
+        {
+          "name": "SIP Interface US1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE US1"
+        },
+        {
+          "name": "Peer-to-Peer Rooms",
+          "status": "operational",
+          "group": "PROGRAMMABLE VIDEO"
+        },
+        {
+          "name": "Functions",
+          "status": "operational",
+          "group": "SERVERLESS"
+        },
+        {
+          "name": "Verify",
+          "status": "operational",
+          "group": "ACCOUNT SECURITY"
+        },
+        {
+          "name": "MMS Long Code, North America",
+          "status": "operational",
+          "group": "CARRIER NETWORK"
+        },
+        {
+          "name": "Event Streams",
+          "status": "operational",
+          "group": "DEVELOPER TOOLS"
+        },
+        {
+          "name": "Termination US1",
+          "status": "operational",
+          "group": "ELASTIC SIP TRUNKING US1"
+        },
+        {
+          "name": "Flex Agent Desktop",
+          "status": "operational",
+          "group": "FLEX"
+        },
+        {
+          "name": "MMS Long Code, North America",
+          "status": "operational",
+          "group": "ZIPWHIP MESSAGING"
+        },
+        {
+          "name": "Zipwhip Support Ticketing",
+          "status": "operational",
+          "group": "ZIPWHIP TOOLS"
+        },
+        {
+          "name": "Termination AU1",
+          "status": "operational",
+          "group": "ELASTIC SIP TRUNKING AU1"
+        },
+        {
+          "name": "Termination IE1",
+          "status": "operational",
+          "group": "ELASTIC SIP TRUNKING IE1"
+        },
+        {
+          "name": "SIP Interface AU1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE AU1"
+        },
+        {
+          "name": "SIP Interface IE1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE IE1"
+        },
+        {
+          "name": "Conversation Intelligence",
+          "status": "operational",
+          "group": "CONVERSATIONS"
+        },
+        {
+          "name": "Logs",
+          "status": "operational",
+          "group": "TWILIO EMAIL"
+        },
+        {
+          "name": "SMTP",
+          "status": "operational",
+          "group": "SendGrid Mail Sending"
+        },
+        {
+          "name": "Event Webhooks",
+          "status": "operational",
+          "group": "SendGrid Webhooks"
+        },
+        {
+          "name": "SMS Short Code, North America",
+          "status": "operational",
+          "group": "CARRIER NETWORK"
+        },
+        {
+          "name": "Debugger & Alarms",
+          "status": "operational",
+          "group": "DEVELOPER TOOLS"
+        },
+        {
+          "name": "Client Web US1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE US1"
+        },
+        {
+          "name": "Flex Application Platform",
+          "status": "operational",
+          "group": "FLEX"
+        },
+        {
+          "name": "Authy App",
+          "status": "operational",
+          "group": "ACCOUNT SECURITY"
+        },
+        {
+          "name": "Assets",
+          "status": "operational",
+          "group": "SERVERLESS"
+        },
+        {
+          "name": "Recordings",
+          "status": "operational",
+          "group": "PROGRAMMABLE VIDEO"
+        },
+        {
+          "name": "Conversation Intelligence (classic)",
+          "status": "operational",
+          "group": "CONVERSATIONS"
+        },
+        {
+          "name": "SMS Toll-Free, North America",
+          "status": "operational",
+          "group": "ZIPWHIP MESSAGING"
+        },
+        {
+          "name": "Toll-Free Verification Portal",
+          "status": "operational",
+          "group": "ZIPWHIP TOOLS"
+        },
+        {
+          "name": "Client Web AU1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE AU1"
+        },
+        {
+          "name": "Client Web IE1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE IE1"
+        },
+        {
+          "name": "API v2",
+          "status": "operational",
+          "group": "SendGrid Mail Sending"
+        },
+        {
+          "name": "Parse API",
+          "status": "operational",
+          "group": "SendGrid Webhooks"
+        },
+        {
+          "name": "Dedicated IP Address",
+          "status": "operational",
+          "group": "TWILIO EMAIL"
+        },
+        {
+          "name": "Lookup",
+          "status": "operational",
+          "group": "ACCOUNT SECURITY"
+        },
+        {
+          "name": "Billing",
+          "status": "operational",
+          "group": "TWILIO PLATFORM"
+        },
+        {
+          "name": "Client Mobile US1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE US1"
+        },
+        {
+          "name": "Documentation",
+          "status": "operational",
+          "group": "DEVELOPER TOOLS"
+        },
+        {
+          "name": "TwiML Bins",
+          "status": "operational",
+          "group": "SERVERLESS"
+        },
+        {
+          "name": "MMS Short Code, North America",
+          "status": "operational",
+          "group": "CARRIER NETWORK"
+        },
+        {
+          "name": "Flex Insights",
+          "status": "operational",
+          "group": "FLEX"
+        },
+        {
+          "name": "Compositions",
+          "status": "operational",
+          "group": "PROGRAMMABLE VIDEO"
+        },
+        {
+          "name": "MMS Toll-Free, North America",
+          "status": "operational",
+          "group": "ZIPWHIP MESSAGING"
+        },
+        {
+          "name": "Client Mobile AU1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE AU1"
+        },
+        {
+          "name": "Client Mobile IE1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE IE1"
+        },
+        {
+          "name": "Conversation Memory",
+          "status": "operational",
+          "group": "CONVERSATIONS"
+        },
+        {
+          "name": "REST API",
+          "status": "operational",
+          "group": "DEVELOPER TOOLS"
+        },
+        {
+          "name": "Conference US1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE US1"
+        },
+        {
+          "name": "Network Traversal Service",
+          "status": "operational",
+          "group": "PROGRAMMABLE VIDEO"
+        },
+        {
+          "name": "Sync",
+          "status": "operational",
+          "group": "SERVERLESS"
+        },
+        {
+          "name": "SMS Toll-Free, North America",
+          "status": "operational",
+          "group": "CARRIER NETWORK"
+        },
+        {
+          "name": "Flex Queue Stats",
+          "status": "operational",
+          "group": "FLEX"
+        },
+        {
+          "name": "Conference AU1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE AU1"
+        },
+        {
+          "name": "Conference IE1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE IE1"
+        },
+        {
+          "name": "Enterprise Knowledge",
+          "status": "operational",
+          "group": "CONVERSATIONS"
+        },
+        {
+          "name": "Verify Events",
+          "status": "operational",
+          "group": "ACCOUNT SECURITY"
+        },
+        {
+          "name": "Recording US1",
+          "status": "operational",
+          "group": "PROGRAMMABLE VOICE US1"
+        },
+        {
+          "name": "Go Rooms",
+          "status": "operational",
+          "group": "PROGRAMMABLE VIDEO"
+        },
+        {
+          "name": "MMS Toll-Free, North America",
+          "status": "operational",
+          "group": "CARRIER NETWORK"
+        },
+        {
+          "name": "Bulk Export",
+          "status": "operational",
+          "group": "DEVELOPER TOOLS"
+        },
+        {
+          "name": "Flex Teams View",
+          "status": "operational",
+          "group": "FLEX"
+        }
+      ],
+      "regions_note": null,
+      "active_incidents": [
+        {
+          "id": "twilio:q0wmp98qd05h",
+          "title": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+          "impact": "minor",
+          "status": "identified",
+          "started_at": "2026-11-02T05:41:31Z",
+          "updated_at": "2026-11-30T14:56:41Z",
+          "url": "https://stspg.io/tbsjgc4grpsw"
+        },
+        {
+          "id": "twilio:kr49sgynyhk2",
+          "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt",
+          "impact": "minor",
+          "status": "identified",
+          "started_at": "2026-11-30T13:45:49Z",
+          "updated_at": "2026-11-30T14:49:35Z",
+          "url": "https://stspg.io/mk7xr8wvfwgz"
+        },
+        {
+          "id": "twilio:dqrbcq7tfy3j",
+          "title": "SMS Delivery Delays from Twilio to Orange Israel",
+          "impact": "minor",
+          "status": "identified",
+          "started_at": "2026-11-30T07:58:44Z",
+          "updated_at": "2026-11-30T14:29:35Z",
+          "url": "https://stspg.io/5y85d17dy57g"
+        },
+        {
+          "id": "twilio:028bbnwt1p52",
+          "title": "SMS Delivery Delays from Twilio to MTN Yemen",
+          "impact": "minor",
+          "status": "identified",
+          "started_at": "2026-11-28T15:30:21Z",
+          "updated_at": "2026-11-30T14:21:51Z",
+          "url": "https://stspg.io/8gnhykvbr6sg"
+        },
+        {
+          "id": "twilio:5zr9yh0c6f8g",
+          "title": "Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+          "impact": "minor",
+          "status": "monitoring",
+          "started_at": "2026-11-18T15:56:21Z",
+          "updated_at": "2026-11-30T03:59:59Z",
+          "url": "https://stspg.io/kckjlns5dw48"
+        },
+        {
+          "id": "twilio:yd4mkydzk7dt",
+          "title": "Black Friday and Cyber Monday (November 27–30, 2026)",
+          "impact": "none",
+          "status": "investigating",
+          "started_at": "2026-11-27T13:00:40Z",
+          "updated_at": "2026-11-27T13:00:40Z",
+          "url": "https://stspg.io/v1kl9d0j12hb"
+        }
+      ]
+    }
+  ],
+  "feed_items": [
+    {
+      "id": "twilio:q0wmp98qd05h",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+      "impact": "minor",
+      "status": "identified",
+      "started_at": "2026-11-02T05:41:31Z",
+      "updated_at": "2026-11-30T14:56:41Z",
+      "url": "https://stspg.io/tbsjgc4grpsw"
+    },
+    {
+      "id": "twilio:kr49sgynyhk2",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt",
+      "impact": "minor",
+      "status": "identified",
+      "started_at": "2026-11-30T13:45:49Z",
+      "updated_at": "2026-11-30T14:49:35Z",
+      "url": "https://stspg.io/mk7xr8wvfwgz"
+    },
+    {
+      "id": "twilio:dqrbcq7tfy3j",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to Orange Israel",
+      "impact": "minor",
+      "status": "identified",
+      "started_at": "2026-11-30T07:58:44Z",
+      "updated_at": "2026-11-30T14:29:35Z",
+      "url": "https://stspg.io/5y85d17dy57g"
+    },
+    {
+      "id": "twilio:028bbnwt1p52",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "SMS Delivery Delays from Twilio to MTN Yemen",
+      "impact": "minor",
+      "status": "identified",
+      "started_at": "2026-11-28T15:30:21Z",
+      "updated_at": "2026-11-30T14:21:51Z",
+      "url": "https://stspg.io/8gnhykvbr6sg"
+    },
+    {
+      "id": "supabase:01M7AHYK73ZAAYG8CSRJBMDTWH",
+      "platform": "supabase",
+      "platform_name": "Supabase",
+      "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-central-2",
+      "impact": "maintenance",
+      "status": "in_progress",
+      "started_at": "2026-11-13T13:36:00Z",
+      "updated_at": "2026-11-30T13:00:00Z",
+      "url": ""
+    },
+    {
+      "id": "twilio:hpft508gmmq7",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Intermittent Delays Loading Messaging Insights in US1",
+      "impact": "minor",
+      "status": "investigating",
+      "started_at": "2026-11-30T08:24:20Z",
+      "updated_at": "2026-11-30T10:24:36Z",
+      "url": "https://stspg.io/9cjn5s26dn78"
+    },
+    {
+      "id": "twilio:5zr9yh0c6f8g",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "impact": "minor",
+      "status": "monitoring",
+      "started_at": "2026-11-18T15:56:21Z",
+      "updated_at": "2026-11-30T03:59:59Z",
+      "url": "https://stspg.io/kckjlns5dw48"
+    },
+    {
+      "id": "twilio:g04jmfnsd54s",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "United Kingdom Account Security Carrier Partner Maintenance - Vodafone",
+      "impact": "maintenance",
+      "status": "in_progress",
+      "started_at": "2026-11-29T22:00:00Z",
+      "updated_at": "2026-11-29T22:00:07Z",
+      "url": "https://stspg.io/fj8cyp4mdsvh"
+    },
+    {
+      "id": "twilio:w3qn6yylpn79",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "United Kingdom Account Security Carrier Partner Maintenance - Vodafone",
+      "impact": "maintenance",
+      "status": "in_progress",
+      "started_at": "2026-11-29T21:00:00Z",
+      "updated_at": "2026-11-29T21:01:07Z",
+      "url": "https://stspg.io/pzz99hgb1mrk"
+    },
+    {
+      "id": "anthropic:3vbyqgnswwxq",
+      "platform": "anthropic",
+      "platform_name": "Anthropic (Claude)",
+      "title": "Claude for Microsoft 365 add-in missing for some users",
+      "impact": "major",
+      "status": "monitoring",
+      "started_at": "2026-11-24T00:10:40Z",
+      "updated_at": "2026-11-27T19:48:22Z",
+      "url": "https://stspg.io/ffdq2qfv8frk"
+    },
+    {
+      "id": "twilio:yd4mkydzk7dt",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Black Friday and Cyber Monday (November 27–30, 2026)",
+      "impact": "none",
+      "status": "investigating",
+      "started_at": "2026-11-27T13:00:40Z",
+      "updated_at": "2026-11-27T13:00:40Z",
+      "url": "https://stspg.io/v1kl9d0j12hb"
+    },
+    {
+      "id": "flyio:01M8D4WPHDX80K71KJC2KKDPX1",
+      "platform": "flyio",
+      "platform_name": "Fly.io",
+      "title": "Network maintenance in LHR",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-27T00:01:12Z",
+      "updated_at": "2026-11-27T00:01:12Z",
+      "url": ""
+    },
+    {
+      "id": "flyio:01M8D4S3R0KN46HMR4FFHESHRY",
+      "platform": "flyio",
+      "platform_name": "Fly.io",
+      "title": "Network maintenance in DFW",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-26T23:59:14Z",
+      "updated_at": "2026-11-26T23:59:14Z",
+      "url": ""
+    },
+    {
+      "id": "supabase:01M8AXJNMXQMPJYXTS8TQRTSKN",
+      "platform": "supabase",
+      "platform_name": "Supabase",
+      "title": "Scheduled maintenance: Shared Pooler (Supavisor), ap-south-1",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-26T03:14:54Z",
+      "updated_at": "2026-11-26T03:14:54Z",
+      "url": ""
+    },
+    {
+      "id": "supabase:01M85Y2NGV5PRYDSGPV90QJ3BM",
+      "platform": "supabase",
+      "platform_name": "Supabase",
+      "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-north-1",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-24T04:47:26Z",
+      "updated_at": "2026-11-24T04:47:26Z",
+      "url": ""
+    },
+    {
+      "id": "supabase:01M85MEFQYHD9K46JB4P6V64Q9",
+      "platform": "supabase",
+      "platform_name": "Supabase",
+      "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-west-3",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-24T01:59:08Z",
+      "updated_at": "2026-11-24T01:59:08Z",
+      "url": ""
+    },
+    {
+      "id": "supabase:01M85M9GFT3B2EQXS8XZK8229E",
+      "platform": "supabase",
+      "platform_name": "Supabase",
+      "title": "Scheduled maintenance: Shared Pooler (Supavisor), eu-west-2",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-24T01:56:25Z",
+      "updated_at": "2026-11-24T01:56:25Z",
+      "url": ""
+    },
+    {
+      "id": "cloudflare:0ocqieaifg7h",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "impact": "minor",
+      "status": "identified",
+      "started_at": "2026-11-10T01:53:58Z",
+      "updated_at": "2026-11-11T05:05:06Z",
+      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
+    },
+    {
+      "id": "twilio:1843shy1mtt7",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Russia SMS Carrier Maintenance - Tele2",
+      "impact": "maintenance",
+      "status": "in_progress",
+      "started_at": "2026-11-02T20:00:00Z",
+      "updated_at": "2026-11-02T20:01:08Z",
+      "url": "https://stspg.io/wlfdmphtfk8f"
+    },
+    {
+      "id": "twilio:5cwbvdycbmxj",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Philippines SMS Carrier Maintenance - Globe Telecom",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-29T19:00:00Z",
+      "updated_at": "2026-10-29T10:34:13Z",
+      "url": "https://stspg.io/k20hfdr0r52s"
+    },
+    {
+      "id": "mongodb:yhvvsfvwyf1h",
+      "platform": "mongodb",
+      "platform_name": "MongoDB Atlas",
+      "title": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
+      "impact": "major",
+      "status": "monitoring",
+      "started_at": "2026-09-03T16:44:43Z",
+      "updated_at": "2026-09-03T16:47:21Z",
+      "url": "https://stspg.io/jwd31x8yx3q5"
+    },
+    {
+      "id": "cloudflare:d8p5cz21w6yr",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "HNL (Honolulu) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T12:00:00Z",
+      "updated_at": "2026-11-30T14:15:36Z",
+      "url": "https://www.cloudflarestatus.com/incidents/d8p5cz21w6yr"
+    },
+    {
+      "id": "cloudflare:3zp9qkrb2btb",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "DTW (Detroit) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T09:00:00Z",
+      "updated_at": "2026-11-30T13:03:36Z",
+      "url": "https://www.cloudflarestatus.com/incidents/3zp9qkrb2btb"
+    },
+    {
+      "id": "cloudflare:jczadeu7gbjn",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "IND (Indianapolis) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T09:00:00Z",
+      "updated_at": "2026-11-30T08:41:06Z",
+      "url": "https://www.cloudflarestatus.com/incidents/jczadeu7gbjn"
+    },
+    {
+      "id": "twilio:v7n9xjw04wdv",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Australia SMS and MMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-08T12:00:00Z",
+      "updated_at": "2026-11-30T04:25:37Z",
+      "url": "https://stspg.io/1f8z45j63z4p"
+    },
+    {
+      "id": "twilio:kyz57pd0vj0c",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Australia SMS and MMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T12:00:00Z",
+      "updated_at": "2026-11-30T04:24:03Z",
+      "url": "https://stspg.io/4xkkd4dg02d4"
+    },
+    {
+      "id": "twilio:zcqfdqjn3zy0",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Australia Voice Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-08T12:00:00Z",
+      "updated_at": "2026-11-30T03:28:41Z",
+      "url": "https://stspg.io/xykgp8sq76px"
+    },
+    {
+      "id": "twilio:bthmbxk5pnqf",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Australia Voice Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T12:00:00Z",
+      "updated_at": "2026-11-30T03:28:20Z",
+      "url": "https://stspg.io/bk40wqc94hwt"
+    },
+    {
+      "id": "cloudflare:6p1uvxe3j4pt",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "HNL (Honolulu) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T12:00:00Z",
+      "updated_at": "2026-11-29T21:23:06Z",
+      "url": "https://www.cloudflarestatus.com/incidents/6p1uvxe3j4pt"
+    },
+    {
+      "id": "cloudflare:0i65nfqmwck0",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "ATH (Athens) on 2026-11-30",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T22:00:00Z",
+      "updated_at": "2026-11-29T16:51:16Z",
+      "url": "https://www.cloudflarestatus.com/incidents/0i65nfqmwck0"
+    },
+    {
+      "id": "cloudflare:s16dou2sydaw",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "BUD (Budapest) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T23:00:00Z",
+      "updated_at": "2026-11-29T16:49:06Z",
+      "url": "https://www.cloudflarestatus.com/incidents/s16dou2sydaw"
+    },
+    {
+      "id": "cloudflare:4v9wtqgp07t8",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "DEL (New Delhi) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T18:00:00Z",
+      "updated_at": "2026-11-29T16:37:46Z",
+      "url": "https://www.cloudflarestatus.com/incidents/4v9wtqgp07t8"
+    },
+    {
+      "id": "twilio:zcgwh45sx2hh",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Russia SMS Carrier Maintenance - MegaFon",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T20:00:00Z",
+      "updated_at": "2026-11-29T10:57:04Z",
+      "url": "https://stspg.io/8yzxq6jdsl71"
+    },
+    {
+      "id": "twilio:819zg9fz88c8",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Russia SMS Carrier Maintenance - MegaFon",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T20:00:00Z",
+      "updated_at": "2026-11-29T10:56:49Z",
+      "url": "https://stspg.io/psnqtj6cphx3"
+    },
+    {
+      "id": "cloudflare:h23ef3f8088k",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "BNA (Nashville) on 2026-12-03",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T09:00:00Z",
+      "updated_at": "2026-11-28T21:05:46Z",
+      "url": "https://www.cloudflarestatus.com/incidents/h23ef3f8088k"
+    },
+    {
+      "id": "cloudflare:fkduf0icbw1h",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "DUB (Dublin) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T05:00:00Z",
+      "updated_at": "2026-11-27T19:52:06Z",
+      "url": "https://www.cloudflarestatus.com/incidents/fkduf0icbw1h"
+    },
+    {
+      "id": "cloudflare:zfi1rom15m2b",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "SMF (Sacramento) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T09:00:00Z",
+      "updated_at": "2026-11-27T19:29:36Z",
+      "url": "https://www.cloudflarestatus.com/incidents/zfi1rom15m2b"
+    },
+    {
+      "id": "twilio:x7v1bg2w605v",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Indonesia SMS Carrier Maintenance - XL Axiata",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T17:00:00Z",
+      "updated_at": "2026-11-27T09:00:36Z",
+      "url": "https://stspg.io/d3blgn6vzwr0"
+    },
+    {
+      "id": "twilio:l590qy77wgbs",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Japan SMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-15T14:00:00Z",
+      "updated_at": "2026-11-27T09:00:24Z",
+      "url": "https://stspg.io/3tgjz04k26qn"
+    },
+    {
+      "id": "twilio:618dkh1x1920",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Australia Voice Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T11:00:00Z",
+      "updated_at": "2026-11-27T05:26:50Z",
+      "url": "https://stspg.io/r59vjgl9xywf"
+    },
+    {
+      "id": "cloudflare:4lkl20ufn3l5",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "NRT (Tokyo) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T16:00:00Z",
+      "updated_at": "2026-11-27T03:08:47Z",
+      "url": "https://www.cloudflarestatus.com/incidents/4lkl20ufn3l5"
+    },
+    {
+      "id": "twilio:bj6b7c4xlnss",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Multiple Destination Voice Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T22:00:00Z",
+      "updated_at": "2026-11-26T23:18:48Z",
+      "url": "https://stspg.io/kwv5syd8t6yr"
+    },
+    {
+      "id": "twilio:qmx762hb6z3r",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Germany Voice Carrier Partner Maintenance - O2",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T21:00:00Z",
+      "updated_at": "2026-11-26T23:09:46Z",
+      "url": "https://stspg.io/yg80jfvj54d2"
+    },
+    {
+      "id": "cloudflare:y2ip0cx7dhi4",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "MIA (Miami) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T07:00:00Z",
+      "updated_at": "2026-11-26T14:22:36Z",
+      "url": "https://www.cloudflarestatus.com/incidents/y2ip0cx7dhi4"
+    },
+    {
+      "id": "twilio:jpsdtlsb0nqb",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "India SMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-08T19:00:00Z",
+      "updated_at": "2026-11-26T07:05:32Z",
+      "url": "https://stspg.io/3m5g0kxm2zl9"
+    },
+    {
+      "id": "twilio:3f914stmfb6n",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Flex Insights Historical Reporting",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-09T08:00:00Z",
+      "updated_at": "2026-11-26T05:56:16Z",
+      "url": "https://stspg.io/qdj24s5fh7zx"
+    },
+    {
+      "id": "cloudflare:lic3t84ni6yx",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "PDX (Portland) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T17:00:00Z",
+      "updated_at": "2026-11-25T18:17:55Z",
+      "url": "https://www.cloudflarestatus.com/incidents/lic3t84ni6yx"
+    },
+    {
+      "id": "cloudflare:qgqjt98fev44",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "PDX (Portland) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T18:00:00Z",
+      "updated_at": "2026-11-25T18:17:55Z",
+      "url": "https://www.cloudflarestatus.com/incidents/qgqjt98fev44"
+    },
+    {
+      "id": "twilio:6mh5wbsgmw3s",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "United Kingdom SMS Carrier Maintenance - Sky UK Limited",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T09:00:00Z",
+      "updated_at": "2026-11-25T11:22:45Z",
+      "url": "https://stspg.io/2q1dddb8h5k3"
+    },
+    {
+      "id": "twilio:w0fysx7zmmd8",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "United Kingdom Account Security Carrier Partner Maintenance - Three",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T05:00:00Z",
+      "updated_at": "2026-11-25T11:02:02Z",
+      "url": "https://stspg.io/y79z1cthkl07"
+    },
+    {
+      "id": "twilio:2vrqw2f3ppjz",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Malaysia SMS Carrier Maintenance - Red One",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T17:00:00Z",
+      "updated_at": "2026-11-24T14:44:58Z",
+      "url": "https://stspg.io/8ls0fh4w5my6"
+    },
+    {
+      "id": "twilio:2jcqpxzqd6c3",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Malaysia SMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T17:00:00Z",
+      "updated_at": "2026-11-24T12:39:04Z",
+      "url": "https://stspg.io/wbxbysy00t39"
+    },
+    {
+      "id": "cloudflare:lnfh4mu7qryo",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "TLH (Tallahassee) on 2026-12-03",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T07:00:00Z",
+      "updated_at": "2026-11-24T05:36:25Z",
+      "url": "https://www.cloudflarestatus.com/incidents/lnfh4mu7qryo"
+    },
+    {
+      "id": "cloudflare:3fome5aealdi",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "GDL (Guadalajara) on 2026-12-03",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T08:00:00Z",
+      "updated_at": "2026-11-24T05:34:04Z",
+      "url": "https://www.cloudflarestatus.com/incidents/3fome5aealdi"
+    },
+    {
+      "id": "cloudflare:hjaw8njpfmi5",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "RIC (Richmond) on 2026-12-03",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T07:00:00Z",
+      "updated_at": "2026-11-24T05:31:54Z",
+      "url": "https://www.cloudflarestatus.com/incidents/hjaw8njpfmi5"
+    },
+    {
+      "id": "twilio:qbffc0rrbm3d",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Malaysia SMS Carrier Maintenance - Celcom",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T17:00:00Z",
+      "updated_at": "2026-11-24T01:40:48Z",
+      "url": "https://stspg.io/t4x268vq74g6"
+    },
+    {
+      "id": "cloudflare:psu1jxawmljw",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "GRU (São Paulo) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T09:00:00Z",
+      "updated_at": "2026-11-23T16:18:55Z",
+      "url": "https://www.cloudflarestatus.com/incidents/psu1jxawmljw"
+    },
+    {
+      "id": "twilio:g9bhlzzyxv3s",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Ecuador SMS Carrier Maintenance - Conecel",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T23:00:00Z",
+      "updated_at": "2026-11-23T09:18:07Z",
+      "url": "https://stspg.io/51587508v1wm"
+    },
+    {
+      "id": "twilio:wk51wdbn1b04",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Singapore SMS Carrier Maintenance - SingTel",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T17:00:00Z",
+      "updated_at": "2026-11-20T10:21:00Z",
+      "url": "https://stspg.io/pfm1f9009zjr"
+    },
+    {
+      "id": "cloudflare:xhm28sbusivc",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "IST (Istanbul) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T00:30:00Z",
+      "updated_at": "2026-11-20T06:07:00Z",
+      "url": "https://www.cloudflarestatus.com/incidents/xhm28sbusivc"
+    },
+    {
+      "id": "cloudflare:5irbg7yaj5hg",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "JAI (“Jaipur”) on 2026-11-30",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "url": "https://www.cloudflarestatus.com/incidents/5irbg7yaj5hg"
+    },
+    {
+      "id": "cloudflare:gnhvm6xros0l",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "TEZ (Nagaon) on 2026-11-30",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "url": "https://www.cloudflarestatus.com/incidents/gnhvm6xros0l"
+    },
+    {
+      "id": "cloudflare:el4mm179uqri",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "UDR (Udaipur) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "url": "https://www.cloudflarestatus.com/incidents/el4mm179uqri"
+    },
+    {
+      "id": "cloudflare:y9aw5isyv7mk",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "AGR (Agra) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "url": "https://www.cloudflarestatus.com/incidents/y9aw5isyv7mk"
+    },
+    {
+      "id": "cloudflare:xc88fcvzoagy",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "PNQ (Pune) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "url": "https://www.cloudflarestatus.com/incidents/xc88fcvzoagy"
+    },
+    {
+      "id": "cloudflare:101afvbco2xk",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "JRG (Sambalpur) on 2026-12-01",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "url": "https://www.cloudflarestatus.com/incidents/101afvbco2xk"
+    },
+    {
+      "id": "cloudflare:6psccf4p9k4j",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "IXC (Chandigarh) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "url": "https://www.cloudflarestatus.com/incidents/6psccf4p9k4j"
+    },
+    {
+      "id": "cloudflare:vy1tu9u47ua4",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "COK (Kochi) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "url": "https://www.cloudflarestatus.com/incidents/vy1tu9u47ua4"
+    },
+    {
+      "id": "cloudflare:j0xtu2ifwhja",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "CJB (Coimbatore) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "url": "https://www.cloudflarestatus.com/incidents/j0xtu2ifwhja"
+    },
+    {
+      "id": "cloudflare:tkp0np67req4",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "LUH (Ludhiana) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T21:00:00Z",
+      "updated_at": "2026-11-19T20:15:01Z",
+      "url": "https://www.cloudflarestatus.com/incidents/tkp0np67req4"
+    },
+    {
+      "id": "cloudflare:gjgsvg5r6bjf",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "ATL (Atlanta) on 2026-12-03",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T07:00:00Z",
+      "updated_at": "2026-11-19T16:27:55Z",
+      "url": "https://www.cloudflarestatus.com/incidents/gjgsvg5r6bjf"
+    },
+    {
+      "id": "cloudflare:2f3zy7smmcl1",
+      "platform": "cloudflare",
+      "platform_name": "Cloudflare",
+      "title": "AKL (Auckland) on 2026-12-02",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-02T13:00:00Z",
+      "updated_at": "2026-11-19T15:42:55Z",
+      "url": "https://www.cloudflarestatus.com/incidents/2f3zy7smmcl1"
+    },
+    {
+      "id": "twilio:9r1f560kzt35",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "TNX-DE1 Interconnect Services - Network Infrastructure Upgrade",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2027-02-12T23:00:00Z",
+      "updated_at": "2026-11-19T12:58:15Z",
+      "url": "https://stspg.io/5rbvkhm4r89j"
+    },
+    {
+      "id": "twilio:ltkmf1rg2wn9",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "TNX-DE1 Interconnect Services - Network Infrastructure Upgrade",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2027-02-19T23:00:00Z",
+      "updated_at": "2026-11-19T12:55:55Z",
+      "url": "https://stspg.io/18wv9yk0vydd"
+    },
+    {
+      "id": "twilio:fx4fsywrsnrg",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "TNX-AU1 Interconnect Services - Network Infrastructure Upgrade",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2027-01-29T13:00:00Z",
+      "updated_at": "2026-11-19T12:05:58Z",
+      "url": "https://stspg.io/zhbp94vdckdt"
+    },
+    {
+      "id": "twilio:ptrdzhdc3yl0",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "TNX-AU1 Interconnect Services - Network Infrastructure Upgrade",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2027-01-22T13:00:00Z",
+      "updated_at": "2026-11-19T12:03:07Z",
+      "url": "https://stspg.io/y2xvlc37q8js"
+    },
+    {
+      "id": "twilio:3646rys5qm3c",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Multiple Destination SMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T23:00:00Z",
+      "updated_at": "2026-11-19T01:52:30Z",
+      "url": "https://stspg.io/32sh73j38vvk"
+    },
+    {
+      "id": "twilio:th4gsrjhmd5m",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "Slovenia SMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-11-30T23:00:00Z",
+      "updated_at": "2026-11-19T01:52:08Z",
+      "url": "https://stspg.io/fqqtkt4qtr3m"
+    },
+    {
+      "id": "twilio:8p3g1bbzkx97",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "United Kingdom Account Security Carrier Partner Maintenance - Three",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-06T17:00:00Z",
+      "updated_at": "2026-11-18T12:02:06Z",
+      "url": "https://stspg.io/ln5j0gb8dsg3"
+    },
+    {
+      "id": "twilio:mw4mvtq9vy7c",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "New Zealand Voice Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-01T11:00:00Z",
+      "updated_at": "2026-11-18T00:15:43Z",
+      "url": "https://stspg.io/9yw612mjllnf"
+    },
+    {
+      "id": "twilio:2msgrnb8zth0",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "United States MMS Carrier Partner Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T09:00:00Z",
+      "updated_at": "2026-11-13T23:12:12Z",
+      "url": "https://stspg.io/jh5ljbyv4krz"
+    },
+    {
+      "id": "twilio:j311yrw5hlk8",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "United States and Canada Twilio SMS and MMS Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-23T04:00:00Z",
+      "updated_at": "2026-11-06T18:27:44Z",
+      "url": "https://stspg.io/3b4vb758pl29"
+    },
+    {
+      "id": "twilio:ynq680hgdf8w",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "United States and Canada Twilio SMS and MMS Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-17T04:00:00Z",
+      "updated_at": "2026-11-06T18:27:06Z",
+      "url": "https://stspg.io/kyf5x2r024jn"
+    },
+    {
+      "id": "twilio:7vn9h4b8j1yx",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "United States and Canada Twilio SMS and MMS Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-10T04:00:00Z",
+      "updated_at": "2026-11-06T18:26:44Z",
+      "url": "https://stspg.io/g08sfkl26wd3"
+    },
+    {
+      "id": "twilio:5h34hptzryy1",
+      "platform": "twilio",
+      "platform_name": "Twilio",
+      "title": "United States and Canada Twilio SMS and MMS Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-03T04:00:00Z",
+      "updated_at": "2026-11-06T18:26:30Z",
+      "url": "https://stspg.io/gtkv7cc0jly0"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-05T12:51:17Z",
+  "revision": "20261205T125117Z-2099db910fb927cc",
+  "site": "StatusPage",
+  "scope": "开发工具",
+  "items": [
+    {
+      "id": "supabase:01M91W478BV218GSZ605K3S1KW",
+      "platform": "supabase",
+      "platform_name": "Supabase",
+      "title": "Scheduled Maintenance for Shared Pooler in ca-central-1",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-05T01:12:04Z",
+      "updated_at": "2026-12-05T01:12:04Z",
+      "url": "",
+      "summary": "We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the ca-central-1 region on Wednesday, December 16, from 14:00 to 16:00 UTC (09:00 to 11:00 EST).\n\nDuring the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action."
+    },
+    {
+      "id": "supabase:01M91W0YN2M2B5SZX0X291FMY4",
+      "platform": "supabase",
+      "platform_name": "Supabase",
+      "title": "Scheduled Maintenance for Shared Pooler in ap-southeast-2",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-05T01:10:17Z",
+      "updated_at": "2026-12-05T01:10:17Z",
+      "url": "",
+      "summary": "```\nWe will perform scheduled maintenance on the Shared Pooler (Supavisor) in the ap-southeast-2 region on Tuesday, December 15, from 22:00 to 24:00 UTC (Wednesday, December 16, 09:00 to 11:00 AEDT).\n\nDuring the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.\n\nDirect database connections and the Dedicated Pooler are not affected"
+    },
+    {
+      "id": "circleci:jd568lzt1ryg",
+      "platform": "circleci",
+      "platform_name": "CircleCI",
+      "title": "Issues with loading pipeline data",
+      "impact": "minor",
+      "status": "monitoring",
+      "started_at": "2026-12-04T15:01:41Z",
+      "updated_at": "2026-12-05T00:04:41Z",
+      "url": "https://stspg.io/24z0y8jyls4w",
+      "summary": "Outbound webhooks have recovered and all systems and interfaces are behaving as expected.\n\nWe will monitor for any further issues and update again in 30 minutes to confirm resolution."
+    },
+    {
+      "id": "sentry:9h4pyysfk8k4",
+      "platform": "sentry",
+      "platform_name": "Sentry",
+      "title": "JS Event ingestion delayed",
+      "impact": "minor",
+      "status": "monitoring",
+      "started_at": "2026-12-04T09:42:07Z",
+      "updated_at": "2026-12-04T09:42:07Z",
+      "url": "https://stspg.io/45qn8g27zx8y",
+      "summary": "We have identified an issue with Javascript Symbolication and rolled out a fix."
+    },
+    {
+      "id": "sentry:9m4jzxgsvpvq",
+      "platform": "sentry",
+      "platform_name": "Sentry",
+      "title": "Database maintenance in the US region",
+      "impact": "maintenance",
+      "status": "in_progress",
+      "started_at": "2026-12-04T04:00:00Z",
+      "updated_at": "2026-12-04T04:00:08Z",
+      "url": "https://stspg.io/78hmwt5ftly1",
+      "summary": "Scheduled maintenance is currently in progress. We will provide updates as necessary."
+    },
+    {
+      "id": "github:v78mpshn6902",
+      "platform": "github",
+      "platform_name": "GitHub",
+      "title": "Incident with Actions",
+      "impact": "minor",
+      "status": "monitoring",
+      "started_at": "2026-12-04T01:00:28Z",
+      "updated_at": "2026-12-04T01:37:57Z",
+      "url": "https://stspg.io/ty2lj8g7ps5q",
+      "summary": "All service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog."
+    },
+    {
+      "id": "sentry:339xyq0z0bjc",
+      "platform": "sentry",
+      "platform_name": "Sentry",
+      "title": "EU: Ingestion and alerting temporarily delayed for database maintenance",
+      "impact": "maintenance",
+      "status": "in_progress",
+      "started_at": "2026-12-03T23:00:00Z",
+      "updated_at": "2026-12-03T23:00:10Z",
+      "url": "https://stspg.io/pwlr6jv7m4rq",
+      "summary": "Scheduled maintenance is currently in progress. We will provide updates as necessary."
+    },
+    {
+      "id": "mongodb:35s563pmhwvc",
+      "platform": "mongodb",
+      "platform_name": "MongoDB Atlas",
+      "title": "Delays in Atlas Cluster Management Operations",
+      "impact": "minor",
+      "status": "monitoring",
+      "started_at": "2026-12-03T15:56:07Z",
+      "updated_at": "2026-12-03T19:34:52Z",
+      "url": "https://stspg.io/7ph31wqblrh7",
+      "summary": "We have deployed a fix and are monitoring for any residual errors."
+    },
+    {
+      "id": "github:1hp0szvgfvx1",
+      "platform": "github",
+      "platform_name": "GitHub",
+      "title": "Disruption with some GitHub services",
+      "impact": "critical",
+      "status": "investigating",
+      "started_at": "2026-12-03T11:29:40Z",
+      "updated_at": "2026-12-03T11:49:50Z",
+      "url": "https://stspg.io/44r0zc0cdyxh",
+      "summary": "Copilot AI Model Providers is experiencing degraded performance. We are continuing to investigate."
+    }
+  ]
+}

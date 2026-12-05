@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>StatusPage · AI 服务</title>
+    <link>https://debug-zhang.github.io/statuspage</link>
+    <description>各厂商官方 Status Page 事件聚合</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sat, 05 Dec 2026 12:51:17 +0000</lastBuildDate>
+    <item>
+      <title>响应变慢 · Free inference（iceman-free）</title>
+      <link>https://status.opencode.ai#incident-free-1796473173660</link>
+      <guid isPermaLink="false">opencode:free-1796473173660</guid>
+      <pubDate>Sat, 05 Dec 2026 12:19:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] monitoring · 响应变慢 · Free inference（iceman-free）</description>
+    </item>
+    <item>
+      <title>上游服务异常 · Free inference（deepseek-v4.1-flash-free）</title>
+      <link>https://status.opencode.ai#incident-free-1796429313660</link>
+      <guid isPermaLink="false">opencode:free-1796429313660</guid>
+      <pubDate>Sat, 05 Dec 2026 00:08:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 上游服务异常 · Free inference（deepseek-v4.1-flash-free）</description>
+    </item>
+    <item>
+      <title>Elevated error rates in the Agents API</title>
+      <link>https://debug-zhang.github.io/statuspage</link>
+      <guid isPermaLink="false">openai:01M91KSA0G2CSC3N9HSRBXSWJC</guid>
+      <pubDate>Fri, 04 Dec 2026 22:46:18 +0000</pubDate>
+      <category>OpenAI</category>
+      <description>[OpenAI] monitoring · We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.</description>
+    </item>
+    <item>
+      <title>搜索服务异常（Search Service Error）</title>
+      <link>https://debug-zhang.github.io/statuspage</link>
+      <guid isPermaLink="false">deepseek:7341763777072</guid>
+      <pubDate>Fri, 04 Dec 2026 23:09:03 +0000</pubDate>
+      <category>DeepSeek</category>
+      <description>[DeepSeek] investigating · 正在排查问题，以定位原因。
+
+The issue is being investigated to identify the cause.</description>
+    </item>
+    <item>
+      <title>API model outage</title>
+      <link>https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c</link>
+      <guid isPermaLink="false">xai:ps_28040341f6ffcd7c</guid>
+      <pubDate>Fri, 04 Dec 2026 21:52:22 +0000</pubDate>
+      <category>xAI (Grok)</category>
+      <description>[xAI (Grok)] monitoring · A fix has been implemented and we are monitoring for service restoration.</description>
+    </item>
+    <item>
+      <title>Intermittent errors starting and resuming Codex Cloud tasks</title>
+      <link>https://debug-zhang.github.io/statuspage</link>
+      <guid isPermaLink="false">openai:01M917EE0Y1DMFPWYC5PNV4KP1</guid>
+      <pubDate>Fri, 04 Dec 2026 19:10:39 +0000</pubDate>
+      <category>OpenAI</category>
+      <description>[OpenAI] monitoring · Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence.</description>
+    </item>
+    <item>
+      <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+      <link>https://status.opencode.ai#incident-free-1796404653656</link>
+      <guid isPermaLink="false">opencode:free-1796404653656</guid>
+      <pubDate>Fri, 04 Dec 2026 17:17:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</description>
+    </item>
+    <item>
+      <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+      <link>https://status.opencode.ai#incident-free-1796397633656</link>
+      <guid isPermaLink="false">opencode:free-1796397633656</guid>
+      <pubDate>Fri, 04 Dec 2026 15:20:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</description>
+    </item>
+    <item>
+      <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+      <link>https://status.opencode.ai#incident-free-1796395173656</link>
+      <guid isPermaLink="false">opencode:free-1796395173656</guid>
+      <pubDate>Fri, 04 Dec 2026 14:39:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</description>
+    </item>
+    <item>
+      <title>上游服务异常 · Free inference（iceman-free）</title>
+      <link>https://status.opencode.ai#incident-free-1796379453656</link>
+      <guid isPermaLink="false">opencode:free-1796379453656</guid>
+      <pubDate>Fri, 04 Dec 2026 10:17:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 上游服务异常 · Free inference（iceman-free）</description>
+    </item>
+    <item>
+      <title>Google connectors failing in Grok Bot</title>
+      <link>https://status.x.ai/history?incident=grok-bot%2Fps_2e4f00f2688d228a</link>
+      <guid isPermaLink="false">xai:ps_2e4f00f2688d228a</guid>
+      <pubDate>Fri, 04 Dec 2026 07:15:33 +0000</pubDate>
+      <category>xAI (Grok)</category>
+      <description>[xAI (Grok)] investigating · We are investigating an issue causing Google connectors (such as Gmail, Google Calendar and Google Drive) in Grok Bot to fail. Affected users may see connector errors or be asked to reconnect. Other Grok Bot features remain available. Our team is actively working on a fix.</description>
+    </item>
+    <item>
+      <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+      <link>https://status.opencode.ai#incident-free-1796329233656</link>
+      <guid isPermaLink="false">opencode:free-1796329233656</guid>
+      <pubDate>Thu, 03 Dec 2026 20:20:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</description>
+    </item>
+    <item>
+      <title>响应变慢 · Pay-as-you-go（gpt-6-luna）</title>
+      <link>https://status.opencode.ai#incident-payg-1796346093656</link>
+      <guid isPermaLink="false">opencode:payg-1796346093656</guid>
+      <pubDate>Fri, 04 Dec 2026 01:01:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gpt-6-luna）</description>
+    </item>
+    <item>
+      <title>DeepSeek 网页/Chat 性能下降（DeepSeek Web/Chat Degraded Performance）</title>
+      <link>https://debug-zhang.github.io/statuspage</link>
+      <guid isPermaLink="false">deepseek:7337214859312</guid>
+      <pubDate>Thu, 03 Dec 2026 22:28:17 +0000</pubDate>
+      <category>DeepSeek</category>
+      <description>[DeepSeek] investigating · 正在排查问题，以定位原因。
+
+The issue is being investigated to identify the cause.</description>
+    </item>
+    <item>
+      <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+      <link>https://status.opencode.ai#incident-free-1796308773656</link>
+      <guid isPermaLink="false">opencode:free-1796308773656</guid>
+      <pubDate>Thu, 03 Dec 2026 14:39:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</description>
+    </item>
+    <item>
+      <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+      <link>https://status.opencode.ai#incident-free-1796307333656</link>
+      <guid isPermaLink="false">opencode:free-1796307333656</guid>
+      <pubDate>Thu, 03 Dec 2026 14:15:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</description>
+    </item>
+    <item>
+      <title>响应变慢 · Go（glm-5.3）</title>
+      <link>https://status.opencode.ai#incident-go-1796301573656</link>
+      <guid isPermaLink="false">opencode:go-1796301573656</guid>
+      <pubDate>Thu, 03 Dec 2026 12:39:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 响应变慢 · Go（glm-5.3）</description>
+    </item>
+    <item>
+      <title>上游服务异常 · Free inference（iceman-free）</title>
+      <link>https://status.opencode.ai#incident-free-1796285613656</link>
+      <guid isPermaLink="false">opencode:free-1796285613656</guid>
+      <pubDate>Thu, 03 Dec 2026 08:13:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 上游服务异常 · Free inference（iceman-free）</description>
+    </item>
+    <item>
+      <title>响应变慢 · Pay-as-you-go（glm-5.3-flash）</title>
+      <link>https://status.opencode.ai#incident-payg-1796289393656</link>
+      <guid isPermaLink="false">opencode:payg-1796289393656</guid>
+      <pubDate>Thu, 03 Dec 2026 09:16:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（glm-5.3-flash）</description>
+    </item>
+    <item>
+      <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+      <link>https://status.opencode.ai#incident-free-1796281653656</link>
+      <guid isPermaLink="false">opencode:free-1796281653656</guid>
+      <pubDate>Thu, 03 Dec 2026 07:07:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</description>
+    </item>
+    <item>
+      <title>响应变慢 · Pay-as-you-go（glm-5.3-flash）</title>
+      <link>https://status.opencode.ai#incident-payg-1796282913656</link>
+      <guid isPermaLink="false">opencode:payg-1796282913656</guid>
+      <pubDate>Thu, 03 Dec 2026 07:28:33 +0000</pubDate>
+      <category>OpenCode</category>
+      <description>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（glm-5.3-flash）</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>StatusPage · 云平台</title>
+    <link>https://debug-zhang.github.io/statuspage</link>
+    <description>各厂商官方 Status Page 事件聚合</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sat, 05 Dec 2026 12:51:17 +0000</lastBuildDate>
+    <item>
+      <title>Workers for Platforms deploy errors in Wrangler</title>
+      <link>https://www.cloudflarestatus.com/incidents/8xps7rlanp4j</link>
+      <guid isPermaLink="false">cloudflare:8xps7rlanp4j</guid>
+      <pubDate>Fri, 04 Dec 2026 22:39:46 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] identified · Cloudflare has identified an issue impacting new Workers for Platforms scripts being deployed through Wrangler. We are working to mitigate the issue.</description>
+    </item>
+    <item>
+      <title>BOM (Mumbai) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/2cqqujtdujck</link>
+      <guid isPermaLink="false">cloudflare:2cqqujtdujck</guid>
+      <pubDate>Fri, 04 Dec 2026 21:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>Elevated R2 latency for North America region</title>
+      <link>https://www.cloudflarestatus.com/incidents/9g6zesv79jq6</link>
+      <guid isPermaLink="false">cloudflare:9g6zesv79jq6</guid>
+      <pubDate>Fri, 04 Dec 2026 15:36:29 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] monitoring · A fix has been implemented and we are monitoring the results.</description>
+    </item>
+    <item>
+      <title>FUK (Fukuoka) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/kmi63nmldhyw</link>
+      <guid isPermaLink="false">cloudflare:kmi63nmldhyw</guid>
+      <pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>OKA (Naha) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/1jsyxh1ukm6v</link>
+      <guid isPermaLink="false">cloudflare:1jsyxh1ukm6v</guid>
+      <pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>SYD (Sydney) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/0si03wxz1u3b</link>
+      <guid isPermaLink="false">cloudflare:0si03wxz1u3b</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>Cloudflare Observability Dashboard / API</title>
+      <link>https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx</link>
+      <guid isPermaLink="false">cloudflare:d8gph0w0uzdx</guid>
+      <pubDate>Fri, 04 Dec 2026 12:52:37 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] investigating · Cloudflare is investigating issues with Cloudflare Observability product and related APIs. 
+These issues do not affect the serving of cached files via the Cloudflare CDN, other security features at the Cloudflare Edge, or Workers functionality. 
+Customers using the Observability pages on the Dashboard / Cloudflare APIs are impacted as requests might fail and/or errors may be displayed.</description>
+    </item>
+    <item>
+      <title>SEA (Seattle) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/ebg6dfvonezn</link>
+      <guid isPermaLink="false">cloudflare:ebg6dfvonezn</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>LAX (Los Angeles) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/hcwng0my5q9k</link>
+      <guid isPermaLink="false">cloudflare:hcwng0my5q9k</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>SJC (San Jose) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/t5sthcrgh3lq</link>
+      <guid isPermaLink="false">cloudflare:t5sthcrgh3lq</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>LAS (Las Vegas) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/ocb534hwog1y</link>
+      <guid isPermaLink="false">cloudflare:ocb534hwog1y</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>SJO (San José) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/bekxt3ytaksu</link>
+      <guid isPermaLink="false">cloudflare:bekxt3ytaksu</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>DFW (Dallas) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/939ek8eh3mlp</link>
+      <guid isPermaLink="false">cloudflare:939ek8eh3mlp</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>PDX (Portland) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/898uta2ktjcc</link>
+      <guid isPermaLink="false">cloudflare:898uta2ktjcc</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>LAX (Los Angeles) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/nkevhvt3oggl</link>
+      <guid isPermaLink="false">cloudflare:nkevhvt3oggl</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>CLE (Cleveland) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/wqbh7hpc4m6v</link>
+      <guid isPermaLink="false">cloudflare:wqbh7hpc4m6v</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>ATL (Atlanta) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/5235akl40trk</link>
+      <guid isPermaLink="false">cloudflare:5235akl40trk</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>BOG (Bogotá) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/idopukvhae12</link>
+      <guid isPermaLink="false">cloudflare:idopukvhae12</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>PDX (Portland) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/vdlj1yvttsn9</link>
+      <guid isPermaLink="false">cloudflare:vdlj1yvttsn9</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>Scheduled maintenance — DigitalOcean Functions (Sydney / SYD1)</title>
+      <link>https://stspg.io/fmtxvy9nrrwh</link>
+      <guid isPermaLink="false">digitalocean:wm81mrgqxdh6</guid>
+      <pubDate>Fri, 04 Dec 2026 04:30:00 +0000</pubDate>
+      <category>DigitalOcean</category>
+      <description>[DigitalOcean] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</description>
+    </item>
+    <item>
+      <title>VIX (Vitoria) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/n7cnxj18q1s2</link>
+      <guid isPermaLink="false">cloudflare:n7cnxj18q1s2</guid>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>EWR (Newark) on 2026-12-04</title>
+      <link>https://www.cloudflarestatus.com/incidents/5bh56ou4oada</link>
+      <guid isPermaLink="false">cloudflare:5bh56ou4oada</guid>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>Network maintenance in LHR</title>
+      <link>https://debug-zhang.github.io/statuspage</link>
+      <guid isPermaLink="false">flyio:01M8D4WPHDX80K71KJC2KKDPX1</guid>
+      <pubDate>Fri, 27 Nov 2026 00:01:12 +0000</pubDate>
+      <category>Fly.io</category>
+      <description>[Fly.io] in_progress · Maintenance has started</description>
+    </item>
+    <item>
+      <title>ATH (Athens) on 2026-12-03</title>
+      <link>https://www.cloudflarestatus.com/incidents/0i65nfqmwck0</link>
+      <guid isPermaLink="false">cloudflare:0i65nfqmwck0</guid>
+      <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>Network Performance Issues in Dallas and Amsterdam</title>
+      <link>https://www.cloudflarestatus.com/incidents/ocom6bohjq7l</link>
+      <guid isPermaLink="false">cloudflare:ocom6bohjq7l</guid>
+      <pubDate>Thu, 03 Dec 2026 18:25:29 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] monitoring · A fix has been implemented and we are monitoring the results.</description>
+    </item>
+    <item>
+      <title>BOM (Mumbai) on 2026-12-03</title>
+      <link>https://www.cloudflarestatus.com/incidents/nmax4kxmckom</link>
+      <guid isPermaLink="false">cloudflare:nmax4kxmckom</guid>
+      <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>MAA (Chennai) on 2026-12-03</title>
+      <link>https://www.cloudflarestatus.com/incidents/9gg56fuztq8f</link>
+      <guid isPermaLink="false">cloudflare:9gg56fuztq8f</guid>
+      <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>Managed Kubernetes Worker Node Connectivity</title>
+      <link>https://stspg.io/v5c1nmrzf8v3</link>
+      <guid isPermaLink="false">digitalocean:xwt4pl9m092s</guid>
+      <pubDate>Thu, 03 Dec 2026 13:03:34 +0000</pubDate>
+      <category>DigitalOcean</category>
+      <description>[DigitalOcean] monitoring · Our Engineering team has implemented a fix to restore connectivity for newly provisioned Managed Kubernetes worker nodes. Further investigation confirmed that the disruption also affected Droplets added to tag-based Cloud Firewalls and team creation operations.
+
+Customers should no longer experience connectivity failures with newly provisioned Managed Kubernetes worker nodes or errors when adding Droplets to tag-based Cloud Firewalls or creating teams.
+
+Operations are returning to normal, and ou</description>
+    </item>
+    <item>
+      <title>TPE (Taipei) on 2026-12-03</title>
+      <link>https://www.cloudflarestatus.com/incidents/c3pzvwsqcg92</link>
+      <guid isPermaLink="false">cloudflare:c3pzvwsqcg92</guid>
+      <pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>HKG (Hong Kong) on 2026-12-03</title>
+      <link>https://www.cloudflarestatus.com/incidents/xk61w3otp9p7</link>
+      <guid isPermaLink="false">cloudflare:xk61w3otp9p7</guid>
+      <pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>SYD (Sydney) on 2026-12-03</title>
+      <link>https://www.cloudflarestatus.com/incidents/8e4qan4csuop</link>
+      <guid isPermaLink="false">cloudflare:8e4qan4csuop</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues</title>
+      <link>https://www.cloudflarestatus.com/incidents/wmdkamb5j18j</link>
+      <guid isPermaLink="false">cloudflare:wmdkamb5j18j</guid>
+      <pubDate>Thu, 03 Dec 2026 11:12:01 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] monitoring · A fix has been implemented and we are monitoring the results.</description>
+    </item>
+    <item>
+      <title>Network maintenance in DFW</title>
+      <link>https://debug-zhang.github.io/statuspage</link>
+      <guid isPermaLink="false">flyio:01M8D4S3R0KN46HMR4FFHESHRY</guid>
+      <pubDate>Thu, 26 Nov 2026 23:59:14 +0000</pubDate>
+      <category>Fly.io</category>
+      <description>[Fly.io] in_progress · Maintenance has started</description>
+    </item>
+    <item>
+      <title>LAX (Los Angeles) on 2026-12-03</title>
+      <link>https://www.cloudflarestatus.com/incidents/7sqr4h4ukjbb</link>
+      <guid isPermaLink="false">cloudflare:7sqr4h4ukjbb</guid>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>SJC (San Jose) on 2026-12-03</title>
+      <link>https://www.cloudflarestatus.com/incidents/l1vji00mto6e</link>
+      <guid isPermaLink="false">cloudflare:l1vji00mto6e</guid>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>SEA (Seattle) on 2026-12-03</title>
+      <link>https://www.cloudflarestatus.com/incidents/bwbapl7n0583</link>
+      <guid isPermaLink="false">cloudflare:bwbapl7n0583</guid>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>BNA (Nashville) on 2026-12-03</title>
+      <link>https://www.cloudflarestatus.com/incidents/h23ef3f8088k</link>
+      <guid isPermaLink="false">cloudflare:h23ef3f8088k</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+    <item>
+      <title>DFW (Dallas) on 2026-12-03</title>
+      <link>https://www.cloudflarestatus.com/incidents/968cvsok7lbk</link>
+      <guid isPermaLink="false">cloudflare:968cvsok7lbk</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare</category>
+      <description>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</description>
+    </item>
+  </channel>
+</rss>

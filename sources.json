@@ -1,0 +1,312 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-05T12:51:17Z",
+  "categories": [
+    {
+      "id": "cloud",
+      "name": "云平台"
+    },
+    {
+      "id": "ai",
+      "name": "AI 服务"
+    },
+    {
+      "id": "devtool",
+      "name": "开发工具"
+    },
+    {
+      "id": "communication",
+      "name": "通信与协作"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "category": "cloud",
+      "adapter": "statuspage",
+      "official_url": "https://www.cloudflarestatus.com/",
+      "regions_note": "组件覆盖全球各数据中心，状态取自官方 Statuspage API",
+      "has_public_feed": true
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "category": "cloud",
+      "adapter": "statuspage",
+      "official_url": "https://status.digitalocean.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "flyio",
+      "name": "Fly.io",
+      "category": "cloud",
+      "adapter": "statuspage",
+      "official_url": "https://status.flyio.net/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "azure",
+      "name": "Microsoft Azure",
+      "category": "cloud",
+      "adapter": "azure_rss",
+      "official_url": "https://azure.status.microsoft/en-us/status/",
+      "regions_note": "官方 RSS 只发布进行中的全球事件，区域级细节请查看官方状态页",
+      "has_public_feed": true
+    },
+    {
+      "id": "gcloud",
+      "name": "Google Cloud",
+      "category": "cloud",
+      "adapter": "gcloud",
+      "official_url": "https://status.cloud.google.com/",
+      "regions_note": "来自官方 incidents 接口，未结束的事件计为进行中",
+      "has_public_feed": true
+    },
+    {
+      "id": "aliyun",
+      "name": "阿里云",
+      "category": "cloud",
+      "adapter": "unavailable",
+      "official_url": "https://status.aliyun.com/",
+      "regions_note": "官方状态页的数据依赖浏览器会话内的私有接口，纯 HTTP 采集拿不到",
+      "has_public_feed": false
+    },
+    {
+      "id": "tencent",
+      "name": "腾讯云",
+      "category": "cloud",
+      "adapter": "tencent",
+      "official_url": "https://status.cloud.tencent.com/",
+      "regions_note": "采集北京、上海两个地域的产品状态，其他地域请查看官方页面",
+      "has_public_feed": true
+    },
+    {
+      "id": "aws",
+      "name": "AWS（中国）",
+      "category": "cloud",
+      "adapter": "aws_cn",
+      "official_url": "https://health.amazonaws.cn/health/status",
+      "regions_note": "采集 cn-north-1 / cn-northwest-1 两个区域的公开事件与本地服务目录",
+      "has_public_feed": true
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "category": "ai",
+      "adapter": "statuspage",
+      "official_url": "https://status.openai.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic (Claude)",
+      "category": "ai",
+      "adapter": "statuspage",
+      "official_url": "https://status.claude.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "category": "ai",
+      "adapter": "flashduty",
+      "official_url": "https://status.deepseek.com/",
+      "regions_note": "FlashDuty 托管状态页，读取页面内嵌的组件与事件快照",
+      "has_public_feed": true
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "category": "ai",
+      "adapter": "flashduty",
+      "official_url": "https://status.minimax.cn/",
+      "regions_note": "FlashDuty 托管状态页，读取页面内嵌的组件与事件快照",
+      "has_public_feed": true
+    },
+    {
+      "id": "moonshot",
+      "name": "Moonshot AI (Kimi)",
+      "category": "ai",
+      "adapter": "statuspage",
+      "official_url": "https://status.moonshot.cn/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "xai",
+      "name": "xAI (Grok)",
+      "category": "ai",
+      "adapter": "xai",
+      "official_url": "https://status.x.ai/",
+      "regions_note": "来自官方 /api/status 与进行中事件接口",
+      "has_public_feed": true
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "category": "ai",
+      "adapter": "opencode",
+      "official_url": "https://status.opencode.ai/",
+      "regions_note": "来自官方状态接口；快照超过 3 分钟未更新视为监测断档",
+      "has_public_feed": true
+    },
+    {
+      "id": "devin",
+      "name": "Devin",
+      "category": "ai",
+      "adapter": "statuspage",
+      "official_url": "https://www.devinstatus.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "factory",
+      "name": "Factory (Droid)",
+      "category": "ai",
+      "adapter": "statuspage",
+      "official_url": "https://status.factory.ai/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "streamlake",
+      "name": "StreamLake (快手)",
+      "category": "ai",
+      "adapter": "flashduty",
+      "official_url": "https://status.streamlake.com/",
+      "regions_note": "FlashDuty 托管状态页，读取页面内嵌的组件与事件快照",
+      "has_public_feed": true
+    },
+    {
+      "id": "apple",
+      "name": "Apple（中国）",
+      "category": "devtool",
+      "adapter": "apple",
+      "official_url": "https://www.apple.com/cn/support/systemstatus/",
+      "regions_note": "Apple 中国官网的服务状态数据（App Store、iCloud、Apple Music 等）",
+      "has_public_feed": true
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://www.githubstatus.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "npm",
+      "name": "npm",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.npmjs.org/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://www.vercel-status.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://www.netlifystatus.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "render",
+      "name": "Render",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.render.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "circleci",
+      "name": "CircleCI",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.circleci.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.sentry.io/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.atlassian.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.supabase.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB Atlas",
+      "category": "devtool",
+      "adapter": "statuspage",
+      "official_url": "https://status.cloud.mongodb.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "twilio",
+      "name": "Twilio",
+      "category": "communication",
+      "adapter": "statuspage",
+      "official_url": "https://status.twilio.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "category": "communication",
+      "adapter": "slack",
+      "official_url": "https://status.slack.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "category": "communication",
+      "adapter": "statuspage",
+      "official_url": "https://discordstatus.com/",
+      "regions_note": null,
+      "has_public_feed": true
+    }
+  ]
+}
