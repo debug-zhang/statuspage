@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>StatusPage · AI 服务</title>
+  <id>https://debug-zhang.github.io/statuspage/AI 服务</id>
+  <updated>2026-12-06T01:34:55Z</updated>
+  <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+  <author><name>StatusPage</name></author>
+  <entry>
+    <title>Delayed sign-in verification in ChatGPT</title>
+    <id>openai:01M94FTRJS73YW2AP7XEB4WSES</id>
+    <updated>2026-12-06T01:34:55Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="OpenAI"/>
+    <summary>[OpenAI] identified · We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive.
+
+We are working on implementing a mitigation.</summary>
+  </entry>
+  <entry>
+    <title>Elevated errors in ChatGPT conversations</title>
+    <id>openai:01M944191D1M1Z7RX5S060K8Y5</id>
+    <updated>2026-12-05T22:25:43Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="OpenAI"/>
+    <summary>[OpenAI] monitoring · Error rates for ChatGPT conversations have decreased after mitigation. We’re monitoring to make sure the improvement holds.</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（iceman-free）</title>
+    <id>opencode:free-1796487753660</id>
+    <updated>2026-12-05T16:42:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796487753660"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（iceman-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（iceman-free）</title>
+    <id>opencode:free-1796473173660</id>
+    <updated>2026-12-05T12:36:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796473173660"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（iceman-free）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（deepseek-v4.1-flash-free）</title>
+    <id>opencode:free-1796429313660</id>
+    <updated>2026-12-05T00:29:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796429313660"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（deepseek-v4.1-flash-free）</summary>
+  </entry>
+  <entry>
+    <title>Elevated error rates in the Agents API</title>
+    <id>openai:01M91KSA0G2CSC3N9HSRBXSWJC</id>
+    <updated>2026-12-05T00:29:23Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="OpenAI"/>
+    <summary>[OpenAI] monitoring · We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.</summary>
+  </entry>
+  <entry>
+    <title>搜索服务异常（Search Service Error）</title>
+    <id>deepseek:7341763777072</id>
+    <updated>2026-12-04T23:09:03Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="DeepSeek"/>
+    <summary>[DeepSeek] investigating · 正在排查问题，以定位原因。
+
+The issue is being investigated to identify the cause.</summary>
+  </entry>
+  <entry>
+    <title>API model outage</title>
+    <id>xai:ps_28040341f6ffcd7c</id>
+    <updated>2026-12-04T22:57:58Z</updated>
+    <link rel="alternate" href="https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c"/>
+    <category term="xAI (Grok)"/>
+    <summary>[xAI (Grok)] monitoring · A fix has been implemented and we are monitoring for service restoration.</summary>
+  </entry>
+  <entry>
+    <title>Intermittent errors starting and resuming Codex Cloud tasks</title>
+    <id>openai:01M917EE0Y1DMFPWYC5PNV4KP1</id>
+    <updated>2026-12-04T19:40:22Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="OpenAI"/>
+    <summary>[OpenAI] monitoring · Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence.</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+    <id>opencode:free-1796404653656</id>
+    <updated>2026-12-04T17:23:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796404653656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+    <id>opencode:free-1796397633656</id>
+    <updated>2026-12-04T15:47:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796397633656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+    <id>opencode:free-1796395173656</id>
+    <updated>2026-12-04T14:57:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796395173656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（iceman-free）</title>
+    <id>opencode:free-1796379453656</id>
+    <updated>2026-12-04T10:21:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796379453656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（iceman-free）</summary>
+  </entry>
+  <entry>
+    <title>Google connectors failing in Grok Bot</title>
+    <id>xai:ps_2e4f00f2688d228a</id>
+    <updated>2026-12-04T07:15:33Z</updated>
+    <link rel="alternate" href="https://status.x.ai/history?incident=grok-bot%2Fps_2e4f00f2688d228a"/>
+    <category term="xAI (Grok)"/>
+    <summary>[xAI (Grok)] investigating · We are investigating an issue causing Google connectors (such as Gmail, Google Calendar and Google Drive) in Grok Bot to fail. Affected users may see connector errors or be asked to reconnect. Other Grok Bot features remain available. Our team is actively working on a fix.</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+    <id>opencode:free-1796329233656</id>
+    <updated>2026-12-04T01:32:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796329233656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gpt-6-luna）</title>
+    <id>opencode:payg-1796346093656</id>
+    <updated>2026-12-04T01:02:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1796346093656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gpt-6-luna）</summary>
+  </entry>
+  <entry>
+    <title>DeepSeek 网页/Chat 性能下降（DeepSeek Web/Chat Degraded Performance）</title>
+    <id>deepseek:7337214859312</id>
+    <updated>2026-12-03T22:28:17Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="DeepSeek"/>
+    <summary>[DeepSeek] investigating · 正在排查问题，以定位原因。
+
+The issue is being investigated to identify the cause.</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+    <id>opencode:free-1796308773656</id>
+    <updated>2026-12-03T15:48:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796308773656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+    <id>opencode:free-1796307333656</id>
+    <updated>2026-12-03T14:17:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796307333656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Go（glm-5.3）</title>
+    <id>opencode:go-1796301573656</id>
+    <updated>2026-12-03T12:41:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1796301573656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Go（glm-5.3）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（iceman-free）</title>
+    <id>opencode:free-1796285613656</id>
+    <updated>2026-12-03T09:42:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796285613656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（iceman-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（glm-5.3-flash）</title>
+    <id>opencode:payg-1796289393656</id>
+    <updated>2026-12-03T09:23:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1796289393656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（glm-5.3-flash）</summary>
+  </entry>
+</feed>

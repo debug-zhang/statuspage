@@ -1,0 +1,831 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>StatusPage · 全部平台</title>
+  <id>https://debug-zhang.github.io/statuspage/全部平台</id>
+  <updated>2026-12-06T17:00:09Z</updated>
+  <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+  <author><name>StatusPage</name></author>
+  <entry>
+    <title>United Kingdom Account Security Carrier Partner Maintenance - Three</title>
+    <id>twilio:8p3g1bbzkx97</id>
+    <updated>2026-12-06T17:00:09Z</updated>
+    <link rel="alternate" href="https://stspg.io/ln5j0gb8dsg3"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt</title>
+    <id>twilio:kr49sgynyhk2</id>
+    <updated>2026-12-06T16:30:44Z</updated>
+    <link rel="alternate" href="https://stspg.io/mk7xr8wvfwgz"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] identified · Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Issue Preventing Account-Related Emails</title>
+    <id>twilio:qbqc2fjrr010</id>
+    <updated>2026-12-06T07:10:47Z</updated>
+    <link rel="alternate" href="https://stspg.io/wjy8zzlkhn04"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] investigating · We are currently experiencing an issue preventing account-related emails such as password resets, signup confirmations, and user invitations from being sent. Our team is investigating and working to restore delivery.We will provide another update in 1 hour or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Delayed sign-in verification in ChatGPT</title>
+    <id>openai:01M94FTRJS73YW2AP7XEB4WSES</id>
+    <updated>2026-12-06T01:34:55Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="OpenAI"/>
+    <summary>[OpenAI] identified · We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive.
+
+We are working on implementing a mitigation.</summary>
+  </entry>
+  <entry>
+    <title>Elevated errors in ChatGPT conversations</title>
+    <id>openai:01M944191D1M1Z7RX5S060K8Y5</id>
+    <updated>2026-12-05T22:25:43Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="OpenAI"/>
+    <summary>[OpenAI] monitoring · Error rates for ChatGPT conversations have decreased after mitigation. We’re monitoring to make sure the improvement holds.</summary>
+  </entry>
+  <entry>
+    <title>Elevated R2 errors for buckets in Western North America</title>
+    <id>cloudflare:nkg8k3b47m44</id>
+    <updated>2026-12-05T21:28:48Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/nkg8k3b47m44"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] investigating · We are investigating an issue where requests to R2 buckets in Western North America may experience elevated error rates.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France</title>
+    <id>twilio:yj5rhgrbppbq</id>
+    <updated>2026-12-05T20:54:28Z</updated>
+    <link rel="alternate" href="https://stspg.io/jl4kw0ykdndh"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] identified · Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Russia SMS Carrier Maintenance - Tele2</title>
+    <id>twilio:rk8swg4d3h6k</id>
+    <updated>2026-12-05T18:00:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/vppxsls7tlmk"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（iceman-free）</title>
+    <id>opencode:free-1796487753660</id>
+    <updated>2026-12-05T16:42:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796487753660"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（iceman-free）</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Failures from Twilio to Telefonica Peru</title>
+    <id>twilio:ycwqz0sbrgzm</id>
+    <updated>2026-12-05T16:29:33Z</updated>
+    <link rel="alternate" href="https://stspg.io/w9hw7qv8zs8r"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Elevated R2 error rates in Dar es Salaam</title>
+    <id>cloudflare:hy3lj647bygg</id>
+    <updated>2026-12-05T16:07:39Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/hy3lj647bygg"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] monitoring · A fix has been implemented and we are monitoring the results.</summary>
+  </entry>
+  <entry>
+    <title>Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM</title>
+    <id>cloudflare:u03uuo520xhp</id>
+    <updated>2026-12-05T14:50:54Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/u03uuo520xhp"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] investigating · We are seeing increased latency and errors for Workflows in the Western North America region (WNAM). Additionally, some users of Pages and Workers Builds may experience errors when starting builds.
+
+We are still investigating this issue.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from Twilio to MTN Nigeria</title>
+    <id>twilio:6bh4gmrdvv6c</id>
+    <updated>2026-12-05T14:50:16Z</updated>
+    <link rel="alternate" href="https://stspg.io/yl0jw8bnkpqj"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Nigeria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（iceman-free）</title>
+    <id>opencode:free-1796473173660</id>
+    <updated>2026-12-05T12:36:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796473173660"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（iceman-free）</summary>
+  </entry>
+  <entry>
+    <title>Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore</title>
+    <id>twilio:8mbm0yphhrq3</id>
+    <updated>2026-12-05T05:59:24Z</updated>
+    <link rel="alternate" href="https://stspg.io/zk748tk2rjhs"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Singapore and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Voice Call Failures between a Subset of Twilio Phone Numbers and Multiple Networks in Romania</title>
+    <id>twilio:sxlg5n9zm5n4</id>
+    <updated>2026-12-05T01:57:08Z</updated>
+    <link rel="alternate" href="https://stspg.io/zc4pqvvgk91v"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Romania and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Scheduled Maintenance for Shared Pooler in ca-central-1</title>
+    <id>supabase:01M91W478BV218GSZ605K3S1KW</id>
+    <updated>2026-12-05T01:12:04Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="Supabase"/>
+    <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the ca-central-1 region on Wednesday, December 16, from 14:00 to 16:00 UTC (09:00 to 11:00 EST).
+
+During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.</summary>
+  </entry>
+  <entry>
+    <title>Scheduled Maintenance for Shared Pooler in ap-southeast-2</title>
+    <id>supabase:01M91W0YN2M2B5SZX0X291FMY4</id>
+    <updated>2026-12-05T01:10:17Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="Supabase"/>
+    <summary>[Supabase] scheduled · ```
+We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the ap-southeast-2 region on Tuesday, December 15, from 22:00 to 24:00 UTC (Wednesday, December 16, 09:00 to 11:00 AEDT).
+
+During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
+
+Direct database connections and the Dedicated Pooler are not affected</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（deepseek-v4.1-flash-free）</title>
+    <id>opencode:free-1796429313660</id>
+    <updated>2026-12-05T00:29:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796429313660"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（deepseek-v4.1-flash-free）</summary>
+  </entry>
+  <entry>
+    <title>Elevated error rates in the Agents API</title>
+    <id>openai:01M91KSA0G2CSC3N9HSRBXSWJC</id>
+    <updated>2026-12-05T00:29:23Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="OpenAI"/>
+    <summary>[OpenAI] monitoring · We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.</summary>
+  </entry>
+  <entry>
+    <title>Issues with loading pipeline data</title>
+    <id>circleci:jd568lzt1ryg</id>
+    <updated>2026-12-05T00:04:41Z</updated>
+    <link rel="alternate" href="https://stspg.io/24z0y8jyls4w"/>
+    <category term="CircleCI"/>
+    <summary>[CircleCI] monitoring · Outbound webhooks have recovered and all systems and interfaces are behaving as expected.
+
+We will monitor for any further issues and update again in 30 minutes to confirm resolution.</summary>
+  </entry>
+  <entry>
+    <title>Voice Calls API Modify Errors</title>
+    <id>twilio:662d5018vbn2</id>
+    <updated>2026-12-04T23:36:55Z</updated>
+    <link rel="alternate" href="https://stspg.io/97xhbf0s3vyf"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · Our engineers have mitigated the issue and are monitoring system performance. Call modifications through the REST API are returning to normal. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>搜索服务异常（Search Service Error）</title>
+    <id>deepseek:7341763777072</id>
+    <updated>2026-12-04T23:09:03Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="DeepSeek"/>
+    <summary>[DeepSeek] investigating · 正在排查问题，以定位原因。
+
+The issue is being investigated to identify the cause.</summary>
+  </entry>
+  <entry>
+    <title>API model outage</title>
+    <id>xai:ps_28040341f6ffcd7c</id>
+    <updated>2026-12-04T22:57:58Z</updated>
+    <link rel="alternate" href="https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c"/>
+    <category term="xAI (Grok)"/>
+    <summary>[xAI (Grok)] monitoring · A fix has been implemented and we are monitoring for service restoration.</summary>
+  </entry>
+  <entry>
+    <title>Workers for Platforms deploy errors in Wrangler</title>
+    <id>cloudflare:8xps7rlanp4j</id>
+    <updated>2026-12-04T22:40:03Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/8xps7rlanp4j"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] identified · Cloudflare has identified an issue impacting new Workers for Platforms scripts being deployed through Wrangler. We are working to mitigate the issue.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from Twilio to Lebara France</title>
+    <id>twilio:v01wg42xzlds</id>
+    <updated>2026-12-04T21:47:58Z</updated>
+    <link rel="alternate" href="https://stspg.io/3xfd1mpn58h1"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Failures from Twilio to Telefonica Peru</title>
+    <id>twilio:83bjmhsq2yj4</id>
+    <updated>2026-12-04T21:47:37Z</updated>
+    <link rel="alternate" href="https://stspg.io/32l2pd73fvbx"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>BOM (Mumbai) on 2026-12-04</title>
+    <id>cloudflare:2cqqujtdujck</id>
+    <updated>2026-12-04T20:00:13Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/2cqqujtdujck"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>Intermittent errors starting and resuming Codex Cloud tasks</title>
+    <id>openai:01M917EE0Y1DMFPWYC5PNV4KP1</id>
+    <updated>2026-12-04T19:40:22Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="OpenAI"/>
+    <summary>[OpenAI] monitoring · Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence.</summary>
+  </entry>
+  <entry>
+    <title>Elevated R2 latency for North America region</title>
+    <id>cloudflare:9g6zesv79jq6</id>
+    <updated>2026-12-04T19:15:19Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/9g6zesv79jq6"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] monitoring · A fix has been implemented and we are monitoring the results.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany</title>
+    <id>twilio:3zvcs99dx6pg</id>
+    <updated>2026-12-04T19:11:27Z</updated>
+    <link rel="alternate" href="https://stspg.io/0gqfwlwxl9bx"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Telekom network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+    <id>opencode:free-1796404653656</id>
+    <updated>2026-12-04T17:23:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796404653656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</summary>
+  </entry>
+  <entry>
+    <title>FUK (Fukuoka) on 2026-12-04</title>
+    <id>cloudflare:kmi63nmldhyw</id>
+    <updated>2026-12-04T16:00:13Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/kmi63nmldhyw"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>OKA (Naha) on 2026-12-04</title>
+    <id>cloudflare:1jsyxh1ukm6v</id>
+    <updated>2026-12-04T16:00:13Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/1jsyxh1ukm6v"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+    <id>opencode:free-1796397633656</id>
+    <updated>2026-12-04T15:47:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796397633656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+    <id>opencode:free-1796395173656</id>
+    <updated>2026-12-04T14:57:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796395173656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</summary>
+  </entry>
+  <entry>
+    <title>SYD (Sydney) on 2026-12-04</title>
+    <id>cloudflare:0si03wxz1u3b</id>
+    <updated>2026-12-04T14:00:17Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/0si03wxz1u3b"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare Observability Dashboard / API</title>
+    <id>cloudflare:d8gph0w0uzdx</id>
+    <updated>2026-12-04T12:53:01Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] investigating · Cloudflare is investigating issues with Cloudflare Observability product and related APIs. 
+These issues do not affect the serving of cached files via the Cloudflare CDN, other security features at the Cloudflare Edge, or Workers functionality. 
+Customers using the Observability pages on the Dashboard / Cloudflare APIs are impacted as requests might fail and/or errors may be displayed.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom</title>
+    <id>twilio:fgdrpf1bnjh1</id>
+    <updated>2026-12-04T12:06:29Z</updated>
+    <link rel="alternate" href="https://stspg.io/75v7w67ks461"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from Twilio to Lebara Germany</title>
+    <id>twilio:gxbmpdd7hg6q</id>
+    <updated>2026-12-04T11:57:59Z</updated>
+    <link rel="alternate" href="https://stspg.io/8lzqflgz0vgm"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in Germany and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Programmable Messaging API Delays</title>
+    <id>twilio:y8gwjx9vrtcm</id>
+    <updated>2026-12-04T11:51:19Z</updated>
+    <link rel="alternate" href="https://stspg.io/dlt5sdzfkc4m"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] investigating · We are investigating an issue with the Programmable Messaging API due to a third-party provider. Users may experience elevated API latency when sending messages. We will provide another update in 1 hour or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（iceman-free）</title>
+    <id>opencode:free-1796379453656</id>
+    <updated>2026-12-04T10:21:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796379453656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（iceman-free）</summary>
+  </entry>
+  <entry>
+    <title>Errors Loading Flex Insights</title>
+    <id>twilio:ls3zq9qjht8s</id>
+    <updated>2026-12-04T09:43:20Z</updated>
+    <link rel="alternate" href="https://stspg.io/pq6c22ql2hxl"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · Flex Insights is now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>JS Event ingestion delayed</title>
+    <id>sentry:9h4pyysfk8k4</id>
+    <updated>2026-12-04T09:42:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/45qn8g27zx8y"/>
+    <category term="Sentry"/>
+    <summary>[Sentry] monitoring · We have identified an issue with Javascript Symbolication and rolled out a fix.</summary>
+  </entry>
+  <entry>
+    <title>SEA (Seattle) on 2026-12-04</title>
+    <id>cloudflare:ebg6dfvonezn</id>
+    <updated>2026-12-04T09:00:14Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/ebg6dfvonezn"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>LAX (Los Angeles) on 2026-12-04</title>
+    <id>cloudflare:hcwng0my5q9k</id>
+    <updated>2026-12-04T09:00:14Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/hcwng0my5q9k"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>SJC (San Jose) on 2026-12-04</title>
+    <id>cloudflare:t5sthcrgh3lq</id>
+    <updated>2026-12-04T09:00:14Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/t5sthcrgh3lq"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>LAS (Las Vegas) on 2026-12-04</title>
+    <id>cloudflare:ocb534hwog1y</id>
+    <updated>2026-12-04T08:00:24Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/ocb534hwog1y"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>New Zealand Voice Carrier Partner Maintenance</title>
+    <id>twilio:rqkj72n58svr</id>
+    <updated>2026-12-04T08:00:08Z</updated>
+    <link rel="alternate" href="https://stspg.io/cpvnsjt9sd7l"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Google connectors failing in Grok Bot</title>
+    <id>xai:ps_2e4f00f2688d228a</id>
+    <updated>2026-12-04T07:15:33Z</updated>
+    <link rel="alternate" href="https://status.x.ai/history?incident=grok-bot%2Fps_2e4f00f2688d228a"/>
+    <category term="xAI (Grok)"/>
+    <summary>[xAI (Grok)] investigating · We are investigating an issue causing Google connectors (such as Gmail, Google Calendar and Google Drive) in Grok Bot to fail. Affected users may see connector errors or be asked to reconnect. Other Grok Bot features remain available. Our team is actively working on a fix.</summary>
+  </entry>
+  <entry>
+    <title>SJO (San José) on 2026-12-04</title>
+    <id>cloudflare:bekxt3ytaksu</id>
+    <updated>2026-12-04T07:00:18Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/bekxt3ytaksu"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>DFW (Dallas) on 2026-12-04</title>
+    <id>cloudflare:939ek8eh3mlp</id>
+    <updated>2026-12-04T07:00:18Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/939ek8eh3mlp"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>PDX (Portland) on 2026-12-04</title>
+    <id>cloudflare:898uta2ktjcc</id>
+    <updated>2026-12-04T07:00:18Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/898uta2ktjcc"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>LAX (Los Angeles) on 2026-12-04</title>
+    <id>cloudflare:nkevhvt3oggl</id>
+    <updated>2026-12-04T07:00:18Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/nkevhvt3oggl"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>CLE (Cleveland) on 2026-12-04</title>
+    <id>cloudflare:wqbh7hpc4m6v</id>
+    <updated>2026-12-04T06:00:22Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/wqbh7hpc4m6v"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>ATL (Atlanta) on 2026-12-04</title>
+    <id>cloudflare:5235akl40trk</id>
+    <updated>2026-12-04T06:00:21Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/5235akl40trk"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>BOG (Bogotá) on 2026-12-04</title>
+    <id>cloudflare:idopukvhae12</id>
+    <updated>2026-12-04T06:00:21Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/idopukvhae12"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>PDX (Portland) on 2026-12-04</title>
+    <id>cloudflare:vdlj1yvttsn9</id>
+    <updated>2026-12-04T05:00:15Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/vdlj1yvttsn9"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>Scheduled maintenance — DigitalOcean Functions (Sydney / SYD1)</title>
+    <id>digitalocean:wm81mrgqxdh6</id>
+    <updated>2026-12-04T04:30:08Z</updated>
+    <link rel="alternate" href="https://stspg.io/fmtxvy9nrrwh"/>
+    <category term="DigitalOcean"/>
+    <summary>[DigitalOcean] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Routing Issues with Emergency Calls in the US and Canada</title>
+    <id>twilio:lbbq2yyw2mw2</id>
+    <updated>2026-12-04T04:23:13Z</updated>
+    <link rel="alternate" href="https://stspg.io/zr93qdpxsrng"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] identified · Our engineers have identified an issue causing some emergency calls with a registered emergency address in the US and Canada to be routed to an Emergency Call Center (ECC) rather than the local Public Safety Answering Point (PSAP). Our team is actively working to deploy a fix for this disruption. We expect to provide another update in 16 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>VIX (Vitoria) on 2026-12-04</title>
+    <id>cloudflare:n7cnxj18q1s2</id>
+    <updated>2026-12-04T04:00:22Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/n7cnxj18q1s2"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>EWR (Newark) on 2026-12-04</title>
+    <id>cloudflare:5bh56ou4oada</id>
+    <updated>2026-12-04T04:00:22Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/5bh56ou4oada"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>Database maintenance in the US region</title>
+    <id>sentry:9m4jzxgsvpvq</id>
+    <updated>2026-12-04T04:00:08Z</updated>
+    <link rel="alternate" href="https://stspg.io/78hmwt5ftly1"/>
+    <category term="Sentry"/>
+    <summary>[Sentry] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>United States MMS Carrier Maintenance - AT&amp;T</title>
+    <id>twilio:tc8zqwjj8lx8</id>
+    <updated>2026-12-04T04:00:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/s17q2znf3y1q"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Network maintenance in LHR</title>
+    <id>flyio:01M8D4WPHDX80K71KJC2KKDPX1</id>
+    <updated>2026-12-04T03:00:01Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="Fly.io"/>
+    <summary>[Fly.io] in_progress · Maintenance has started</summary>
+  </entry>
+  <entry>
+    <title>Incident with Actions</title>
+    <id>github:v78mpshn6902</id>
+    <updated>2026-12-04T01:37:57Z</updated>
+    <link rel="alternate" href="https://stspg.io/ty2lj8g7ps5q"/>
+    <category term="GitHub"/>
+    <summary>[GitHub] monitoring · All service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France</title>
+    <id>twilio:4dc3f6gcrsbt</id>
+    <updated>2026-12-04T01:34:43Z</updated>
+    <link rel="alternate" href="https://stspg.io/ygwpgqbh92sw"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to network subscribers on multiple networks in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+    <id>opencode:free-1796329233656</id>
+    <updated>2026-12-04T01:32:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796329233656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gpt-6-luna）</title>
+    <id>opencode:payg-1796346093656</id>
+    <updated>2026-12-04T01:02:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1796346093656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gpt-6-luna）</summary>
+  </entry>
+  <entry>
+    <title>EU: Ingestion and alerting temporarily delayed for database maintenance</title>
+    <id>sentry:339xyq0z0bjc</id>
+    <updated>2026-12-03T23:00:10Z</updated>
+    <link rel="alternate" href="https://stspg.io/pwlr6jv7m4rq"/>
+    <category term="Sentry"/>
+    <summary>[Sentry] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>DeepSeek 网页/Chat 性能下降（DeepSeek Web/Chat Degraded Performance）</title>
+    <id>deepseek:7337214859312</id>
+    <updated>2026-12-03T22:28:17Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="DeepSeek"/>
+    <summary>[DeepSeek] investigating · 正在排查问题，以定位原因。
+
+The issue is being investigated to identify the cause.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola</title>
+    <id>twilio:ynhhctd2h83b</id>
+    <updated>2026-12-03T22:06:27Z</updated>
+    <link rel="alternate" href="https://stspg.io/q91gtmbf96rt"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio Alphanumeric Sender Type to Africell network subscribers in Angola and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from Twilio to Tigo Guatemala</title>
+    <id>twilio:18j2zrfpxpvm</id>
+    <updated>2026-12-03T21:44:37Z</updated>
+    <link rel="alternate" href="https://stspg.io/cxc79lxyrz0s"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>ATH (Athens) on 2026-12-03</title>
+    <id>cloudflare:0i65nfqmwck0</id>
+    <updated>2026-12-03T21:00:19Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/0i65nfqmwck0"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>Network Performance Issues in Dallas and Amsterdam</title>
+    <id>cloudflare:ocom6bohjq7l</id>
+    <updated>2026-12-03T20:34:18Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/ocom6bohjq7l"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] monitoring · A fix has been implemented and we are monitoring the results.</summary>
+  </entry>
+  <entry>
+    <title>Russia SMS Carrier Maintenance - Gazprombank Mobile</title>
+    <id>twilio:vdpg6m7h6gr5</id>
+    <updated>2026-12-03T20:01:10Z</updated>
+    <link rel="alternate" href="https://stspg.io/84206whqhxbf"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>BOM (Mumbai) on 2026-12-03</title>
+    <id>cloudflare:nmax4kxmckom</id>
+    <updated>2026-12-03T20:00:14Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/nmax4kxmckom"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>MAA (Chennai) on 2026-12-03</title>
+    <id>cloudflare:9gg56fuztq8f</id>
+    <updated>2026-12-03T20:00:14Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/9gg56fuztq8f"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>Russia SMS Carrier Maintenance - MegaFon</title>
+    <id>twilio:zcgwh45sx2hh</id>
+    <updated>2026-12-03T20:00:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/8yzxq6jdsl71"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Delays in Atlas Cluster Management Operations</title>
+    <id>mongodb:35s563pmhwvc</id>
+    <updated>2026-12-03T19:34:52Z</updated>
+    <link rel="alternate" href="https://stspg.io/7ph31wqblrh7"/>
+    <category term="MongoDB Atlas"/>
+    <summary>[MongoDB Atlas] monitoring · We have deployed a fix and are monitoring for any residual errors.</summary>
+  </entry>
+  <entry>
+    <title>Managed Kubernetes Worker Node Connectivity</title>
+    <id>digitalocean:xwt4pl9m092s</id>
+    <updated>2026-12-03T19:16:36Z</updated>
+    <link rel="alternate" href="https://stspg.io/v5c1nmrzf8v3"/>
+    <category term="DigitalOcean"/>
+    <summary>[DigitalOcean] monitoring · Our Engineering team has implemented a fix to restore connectivity for newly provisioned Managed Kubernetes worker nodes. Further investigation confirmed that the disruption also affected Droplets added to tag-based Cloud Firewalls and team creation operations.
+
+Customers should no longer experience connectivity failures with newly provisioned Managed Kubernetes worker nodes or errors when adding Droplets to tag-based Cloud Firewalls or creating teams.
+
+Operations are returning to normal, and ou</summary>
+  </entry>
+  <entry>
+    <title>Indonesia SMS Carrier Maintenance - XL Axiata</title>
+    <id>twilio:prk6q4n7zb9r</id>
+    <updated>2026-12-03T17:01:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/cw90r13ynptz"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>TPE (Taipei) on 2026-12-03</title>
+    <id>cloudflare:c3pzvwsqcg92</id>
+    <updated>2026-12-03T16:00:13Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/c3pzvwsqcg92"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>HKG (Hong Kong) on 2026-12-03</title>
+    <id>cloudflare:xk61w3otp9p7</id>
+    <updated>2026-12-03T16:00:13Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/xk61w3otp9p7"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+    <id>opencode:free-1796308773656</id>
+    <updated>2026-12-03T15:48:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796308773656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from Twilio to Telefonica Colombia</title>
+    <id>twilio:2hsyny07kd5g</id>
+    <updated>2026-12-03T15:40:54Z</updated>
+    <link rel="alternate" href="https://stspg.io/y4t028zdbpr4"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</title>
+    <id>twilio:q0wmp98qd05h</id>
+    <updated>2026-12-03T15:03:32Z</updated>
+    <link rel="alternate" href="https://stspg.io/tbsjgc4grpsw"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] identified · Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（seaglass-alpha-free）</title>
+    <id>opencode:free-1796307333656</id>
+    <updated>2026-12-03T14:17:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796307333656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（seaglass-alpha-free）</summary>
+  </entry>
+  <entry>
+    <title>SYD (Sydney) on 2026-12-03</title>
+    <id>cloudflare:8e4qan4csuop</id>
+    <updated>2026-12-03T14:00:23Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/8e4qan4csuop"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Go（glm-5.3）</title>
+    <id>opencode:go-1796301573656</id>
+    <updated>2026-12-03T12:41:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1796301573656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Go（glm-5.3）</summary>
+  </entry>
+  <entry>
+    <title>On Call Engineers are Investigating</title>
+    <id>twilio:m81xp3xxn1pn</id>
+    <updated>2026-12-03T12:41:21Z</updated>
+    <link rel="alternate" href="https://stspg.io/9qfrvjk0rmvh"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] investigating · Our monitoring systems have detected a potential issue with email delivery. Our engineers have been alerted and are investigating. We will provide an update when we have more details.</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues</title>
+    <id>cloudflare:wmdkamb5j18j</id>
+    <updated>2026-12-03T12:15:27Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/wmdkamb5j18j"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] monitoring · A fix has been implemented and we are monitoring the results.</summary>
+  </entry>
+  <entry>
+    <title>Australia Voice Carrier Partner Maintenance</title>
+    <id>twilio:bthmbxk5pnqf</id>
+    <updated>2026-12-03T12:02:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/bk40wqc94hwt"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Australia SMS and MMS Carrier Partner Maintenance</title>
+    <id>twilio:kyz57pd0vj0c</id>
+    <updated>2026-12-03T12:00:13Z</updated>
+    <link rel="alternate" href="https://stspg.io/4xkkd4dg02d4"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Disruption with some GitHub services</title>
+    <id>github:1hp0szvgfvx1</id>
+    <updated>2026-12-03T11:49:50Z</updated>
+    <link rel="alternate" href="https://stspg.io/44r0zc0cdyxh"/>
+    <category term="GitHub"/>
+    <summary>[GitHub] investigating · Copilot AI Model Providers is experiencing degraded performance. We are continuing to investigate.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Failures from Twilio to A1 Austria</title>
+    <id>twilio:t2fd6zvbtr80</id>
+    <updated>2026-12-03T11:41:53Z</updated>
+    <link rel="alternate" href="https://stspg.io/wryc5tyxm74r"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to A1 network subscribers in Austria and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Australia Voice Carrier Partner Maintenance</title>
+    <id>twilio:618dkh1x1920</id>
+    <updated>2026-12-03T11:00:08Z</updated>
+    <link rel="alternate" href="https://stspg.io/r59vjgl9xywf"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Network maintenance in DFW</title>
+    <id>flyio:01M8D4S3R0KN46HMR4FFHESHRY</id>
+    <updated>2026-12-03T10:00:01Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="Fly.io"/>
+    <summary>[Fly.io] in_progress · Maintenance has started</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（iceman-free）</title>
+    <id>opencode:free-1796285613656</id>
+    <updated>2026-12-03T09:42:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796285613656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（iceman-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（glm-5.3-flash）</title>
+    <id>opencode:payg-1796289393656</id>
+    <updated>2026-12-03T09:23:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1796289393656"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（glm-5.3-flash）</summary>
+  </entry>
+</feed>

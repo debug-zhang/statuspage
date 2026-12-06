@@ -1,0 +1,5958 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-06T17:21:11Z",
+  "days": [
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07"
+  ],
+  "platforms": {
+    "aliyun": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "blocked",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "blocked",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "blocked",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "blocked",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "blocked",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "blocked",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "blocked",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "blocked",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "blocked",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "阿里云"
+    },
+    "anthropic": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 1
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "degraded",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "degraded",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "degraded",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Anthropic (Claude)"
+    },
+    "apple": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 1
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 2,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Apple（中国）"
+    },
+    "atlassian": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Atlassian"
+    },
+    "aws": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 1
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 2,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "AWS（中国）"
+    },
+    "azure": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Microsoft Azure"
+    },
+    "circleci": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "degraded",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-05": {
+          "worst": "degraded",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "CircleCI"
+    },
+    "cloudflare": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 1
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "degraded",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "degraded",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 11
+        },
+        "2026-12-02": {
+          "worst": "degraded",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 20
+        },
+        "2026-12-03": {
+          "worst": "degraded",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 23
+        },
+        "2026-12-04": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 23
+        },
+        "2026-12-05": {
+          "worst": "degraded",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 6
+        },
+        "2026-12-06": {
+          "worst": "degraded",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-07": {
+          "worst": "degraded",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 14
+        }
+      },
+      "name": "Cloudflare"
+    },
+    "deepseek": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "blocked",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-05": {
+          "worst": "degraded",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "DeepSeek"
+    },
+    "devin": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 2,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Devin"
+    },
+    "digitalocean": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "degraded",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-04": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 2
+        }
+      },
+      "name": "DigitalOcean"
+    },
+    "discord": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Discord"
+    },
+    "factory": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 2,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Factory (Droid)"
+    },
+    "flyio": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 2
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "major_outage",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-02": {
+          "worst": "degraded",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 2
+        },
+        "2026-12-03": {
+          "worst": "major_outage",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-04": {
+          "worst": "maintenance",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Fly.io"
+    },
+    "gcloud": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Google Cloud"
+    },
+    "github": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "major_outage",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 4
+        },
+        "2026-12-03": {
+          "worst": "major_outage",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 3
+        },
+        "2026-12-04": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "GitHub"
+    },
+    "minimax": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "blocked",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "MiniMax"
+    },
+    "mongodb": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "degraded",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 3
+        },
+        "2026-12-04": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "MongoDB Atlas"
+    },
+    "moonshot": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 2,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Moonshot AI (Kimi)"
+    },
+    "netlify": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "degraded",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Netlify"
+    },
+    "npm": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "npm"
+    },
+    "openai": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "major_outage",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 3
+        },
+        "2026-12-02": {
+          "worst": "degraded",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 2
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "degraded",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 2
+        },
+        "2026-12-06": {
+          "worst": "degraded",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 2
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "OpenAI"
+    },
+    "opencode": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 15
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 22
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 16
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 15
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 30
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 16
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 18
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 12
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 20
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 13
+        },
+        "2026-11-29": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 8
+        },
+        "2026-11-30": {
+          "worst": "degraded",
+          "samples": 2,
+          "coverage": "partial",
+          "incidents": 17
+        },
+        "2026-12-01": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 24
+        },
+        "2026-12-02": {
+          "worst": "degraded",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 10
+        },
+        "2026-12-03": {
+          "worst": "degraded",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 10
+        },
+        "2026-12-04": {
+          "worst": "major_outage",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 5
+        },
+        "2026-12-05": {
+          "worst": "degraded",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 3
+        },
+        "2026-12-06": {
+          "worst": "degraded",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "OpenCode"
+    },
+    "render": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Render"
+    },
+    "sentry": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "maintenance",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-04": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 3
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Sentry"
+    },
+    "slack": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Slack"
+    },
+    "streamlake": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 2,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "StreamLake (快手)"
+    },
+    "supabase": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 1
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 3
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 1
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "maintenance",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 3
+        },
+        "2026-12-02": {
+          "worst": "degraded",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 2
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 2
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Supabase"
+    },
+    "tencent": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "blocked",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "腾讯云"
+    },
+    "twilio": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 1
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 1
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 1
+        },
+        "2026-11-29": {
+          "worst": "degraded",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "degraded",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 6
+        },
+        "2026-12-01": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 14
+        },
+        "2026-12-02": {
+          "worst": "degraded",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 16
+        },
+        "2026-12-03": {
+          "worst": "degraded",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 19
+        },
+        "2026-12-04": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 16
+        },
+        "2026-12-05": {
+          "worst": "degraded",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 4
+        },
+        "2026-12-06": {
+          "worst": "degraded",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 2
+        },
+        "2026-12-07": {
+          "worst": "degraded",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 4
+        }
+      },
+      "name": "Twilio"
+    },
+    "vercel": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "operational",
+          "samples": 1,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "operational",
+          "samples": 15,
+          "coverage": "partial",
+          "incidents": 0
+        },
+        "2026-12-01": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "operational",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "operational",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-05": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "Vercel"
+    },
+    "xai": {
+      "days": {
+        "2026-11-08": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-09": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-10": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-11": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-12": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-13": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-14": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-15": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-16": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-17": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-18": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-19": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-20": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-21": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-22": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-23": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-24": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-25": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-26": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-27": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-28": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-29": {
+          "worst": "unknown",
+          "samples": 0,
+          "coverage": "none",
+          "incidents": 0
+        },
+        "2026-11-30": {
+          "worst": "degraded",
+          "samples": 2,
+          "coverage": "partial",
+          "incidents": 1
+        },
+        "2026-12-01": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-02": {
+          "worst": "degraded",
+          "samples": 146,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-03": {
+          "worst": "operational",
+          "samples": 144,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-04": {
+          "worst": "degraded",
+          "samples": 145,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-05": {
+          "worst": "major_outage",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 1
+        },
+        "2026-12-06": {
+          "worst": "operational",
+          "samples": 147,
+          "coverage": "full",
+          "incidents": 0
+        },
+        "2026-12-07": {
+          "worst": "operational",
+          "samples": 9,
+          "coverage": "partial",
+          "incidents": 0
+        }
+      },
+      "name": "xAI (Grok)"
+    }
+  }
+}

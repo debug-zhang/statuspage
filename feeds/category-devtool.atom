@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>StatusPage · 开发工具</title>
+  <id>https://debug-zhang.github.io/statuspage/开发工具</id>
+  <updated>2026-12-05T01:12:04Z</updated>
+  <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+  <author><name>StatusPage</name></author>
+  <entry>
+    <title>Scheduled Maintenance for Shared Pooler in ca-central-1</title>
+    <id>supabase:01M91W478BV218GSZ605K3S1KW</id>
+    <updated>2026-12-05T01:12:04Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="Supabase"/>
+    <summary>[Supabase] scheduled · We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the ca-central-1 region on Wednesday, December 16, from 14:00 to 16:00 UTC (09:00 to 11:00 EST).
+
+During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.</summary>
+  </entry>
+  <entry>
+    <title>Scheduled Maintenance for Shared Pooler in ap-southeast-2</title>
+    <id>supabase:01M91W0YN2M2B5SZX0X291FMY4</id>
+    <updated>2026-12-05T01:10:17Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="Supabase"/>
+    <summary>[Supabase] scheduled · ```
+We will perform scheduled maintenance on the Shared Pooler (Supavisor) in the ap-southeast-2 region on Tuesday, December 15, from 22:00 to 24:00 UTC (Wednesday, December 16, 09:00 to 11:00 AEDT).
+
+During the window, existing client connections may be dropped, and you may briefly see connection errors while traffic switches to the new version. Applications that reconnect and retry automatically will recover without action.
+
+Direct database connections and the Dedicated Pooler are not affected</summary>
+  </entry>
+  <entry>
+    <title>Issues with loading pipeline data</title>
+    <id>circleci:jd568lzt1ryg</id>
+    <updated>2026-12-05T00:04:41Z</updated>
+    <link rel="alternate" href="https://stspg.io/24z0y8jyls4w"/>
+    <category term="CircleCI"/>
+    <summary>[CircleCI] monitoring · Outbound webhooks have recovered and all systems and interfaces are behaving as expected.
+
+We will monitor for any further issues and update again in 30 minutes to confirm resolution.</summary>
+  </entry>
+  <entry>
+    <title>JS Event ingestion delayed</title>
+    <id>sentry:9h4pyysfk8k4</id>
+    <updated>2026-12-04T09:42:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/45qn8g27zx8y"/>
+    <category term="Sentry"/>
+    <summary>[Sentry] monitoring · We have identified an issue with Javascript Symbolication and rolled out a fix.</summary>
+  </entry>
+  <entry>
+    <title>Database maintenance in the US region</title>
+    <id>sentry:9m4jzxgsvpvq</id>
+    <updated>2026-12-04T04:00:08Z</updated>
+    <link rel="alternate" href="https://stspg.io/78hmwt5ftly1"/>
+    <category term="Sentry"/>
+    <summary>[Sentry] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Incident with Actions</title>
+    <id>github:v78mpshn6902</id>
+    <updated>2026-12-04T01:37:57Z</updated>
+    <link rel="alternate" href="https://stspg.io/ty2lj8g7ps5q"/>
+    <category term="GitHub"/>
+    <summary>[GitHub] monitoring · All service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog.</summary>
+  </entry>
+  <entry>
+    <title>EU: Ingestion and alerting temporarily delayed for database maintenance</title>
+    <id>sentry:339xyq0z0bjc</id>
+    <updated>2026-12-03T23:00:10Z</updated>
+    <link rel="alternate" href="https://stspg.io/pwlr6jv7m4rq"/>
+    <category term="Sentry"/>
+    <summary>[Sentry] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Delays in Atlas Cluster Management Operations</title>
+    <id>mongodb:35s563pmhwvc</id>
+    <updated>2026-12-03T19:34:52Z</updated>
+    <link rel="alternate" href="https://stspg.io/7ph31wqblrh7"/>
+    <category term="MongoDB Atlas"/>
+    <summary>[MongoDB Atlas] monitoring · We have deployed a fix and are monitoring for any residual errors.</summary>
+  </entry>
+  <entry>
+    <title>Disruption with some GitHub services</title>
+    <id>github:1hp0szvgfvx1</id>
+    <updated>2026-12-03T11:49:50Z</updated>
+    <link rel="alternate" href="https://stspg.io/44r0zc0cdyxh"/>
+    <category term="GitHub"/>
+    <summary>[GitHub] investigating · Copilot AI Model Providers is experiencing degraded performance. We are continuing to investigate.</summary>
+  </entry>
+</feed>

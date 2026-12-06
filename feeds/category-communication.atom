@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>StatusPage · 通信与协作</title>
+  <id>https://debug-zhang.github.io/statuspage/通信与协作</id>
+  <updated>2026-12-06T17:00:09Z</updated>
+  <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+  <author><name>StatusPage</name></author>
+  <entry>
+    <title>United Kingdom Account Security Carrier Partner Maintenance - Three</title>
+    <id>twilio:8p3g1bbzkx97</id>
+    <updated>2026-12-06T17:00:09Z</updated>
+    <link rel="alternate" href="https://stspg.io/ln5j0gb8dsg3"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt</title>
+    <id>twilio:kr49sgynyhk2</id>
+    <updated>2026-12-06T16:30:44Z</updated>
+    <link rel="alternate" href="https://stspg.io/mk7xr8wvfwgz"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] identified · Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Issue Preventing Account-Related Emails</title>
+    <id>twilio:qbqc2fjrr010</id>
+    <updated>2026-12-06T07:10:47Z</updated>
+    <link rel="alternate" href="https://stspg.io/wjy8zzlkhn04"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] investigating · We are currently experiencing an issue preventing account-related emails such as password resets, signup confirmations, and user invitations from being sent. Our team is investigating and working to restore delivery.We will provide another update in 1 hour or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France</title>
+    <id>twilio:yj5rhgrbppbq</id>
+    <updated>2026-12-05T20:54:28Z</updated>
+    <link rel="alternate" href="https://stspg.io/jl4kw0ykdndh"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] identified · Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Russia SMS Carrier Maintenance - Tele2</title>
+    <id>twilio:rk8swg4d3h6k</id>
+    <updated>2026-12-05T18:00:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/vppxsls7tlmk"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Failures from Twilio to Telefonica Peru</title>
+    <id>twilio:ycwqz0sbrgzm</id>
+    <updated>2026-12-05T16:29:33Z</updated>
+    <link rel="alternate" href="https://stspg.io/w9hw7qv8zs8r"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from Twilio to MTN Nigeria</title>
+    <id>twilio:6bh4gmrdvv6c</id>
+    <updated>2026-12-05T14:50:16Z</updated>
+    <link rel="alternate" href="https://stspg.io/yl0jw8bnkpqj"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Nigeria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore</title>
+    <id>twilio:8mbm0yphhrq3</id>
+    <updated>2026-12-05T05:59:24Z</updated>
+    <link rel="alternate" href="https://stspg.io/zk748tk2rjhs"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Singapore and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Voice Call Failures between a Subset of Twilio Phone Numbers and Multiple Networks in Romania</title>
+    <id>twilio:sxlg5n9zm5n4</id>
+    <updated>2026-12-05T01:57:08Z</updated>
+    <link rel="alternate" href="https://stspg.io/zc4pqvvgk91v"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Romania and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Voice Calls API Modify Errors</title>
+    <id>twilio:662d5018vbn2</id>
+    <updated>2026-12-04T23:36:55Z</updated>
+    <link rel="alternate" href="https://stspg.io/97xhbf0s3vyf"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · Our engineers have mitigated the issue and are monitoring system performance. Call modifications through the REST API are returning to normal. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from Twilio to Lebara France</title>
+    <id>twilio:v01wg42xzlds</id>
+    <updated>2026-12-04T21:47:58Z</updated>
+    <link rel="alternate" href="https://stspg.io/3xfd1mpn58h1"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Failures from Twilio to Telefonica Peru</title>
+    <id>twilio:83bjmhsq2yj4</id>
+    <updated>2026-12-04T21:47:37Z</updated>
+    <link rel="alternate" href="https://stspg.io/32l2pd73fvbx"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany</title>
+    <id>twilio:3zvcs99dx6pg</id>
+    <updated>2026-12-04T19:11:27Z</updated>
+    <link rel="alternate" href="https://stspg.io/0gqfwlwxl9bx"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Telekom network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom</title>
+    <id>twilio:fgdrpf1bnjh1</id>
+    <updated>2026-12-04T12:06:29Z</updated>
+    <link rel="alternate" href="https://stspg.io/75v7w67ks461"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from Twilio to Lebara Germany</title>
+    <id>twilio:gxbmpdd7hg6q</id>
+    <updated>2026-12-04T11:57:59Z</updated>
+    <link rel="alternate" href="https://stspg.io/8lzqflgz0vgm"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in Germany and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Programmable Messaging API Delays</title>
+    <id>twilio:y8gwjx9vrtcm</id>
+    <updated>2026-12-04T11:51:19Z</updated>
+    <link rel="alternate" href="https://stspg.io/dlt5sdzfkc4m"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] investigating · We are investigating an issue with the Programmable Messaging API due to a third-party provider. Users may experience elevated API latency when sending messages. We will provide another update in 1 hour or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Errors Loading Flex Insights</title>
+    <id>twilio:ls3zq9qjht8s</id>
+    <updated>2026-12-04T09:43:20Z</updated>
+    <link rel="alternate" href="https://stspg.io/pq6c22ql2hxl"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · Flex Insights is now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>New Zealand Voice Carrier Partner Maintenance</title>
+    <id>twilio:rqkj72n58svr</id>
+    <updated>2026-12-04T08:00:08Z</updated>
+    <link rel="alternate" href="https://stspg.io/cpvnsjt9sd7l"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Routing Issues with Emergency Calls in the US and Canada</title>
+    <id>twilio:lbbq2yyw2mw2</id>
+    <updated>2026-12-04T04:23:13Z</updated>
+    <link rel="alternate" href="https://stspg.io/zr93qdpxsrng"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] identified · Our engineers have identified an issue causing some emergency calls with a registered emergency address in the US and Canada to be routed to an Emergency Call Center (ECC) rather than the local Public Safety Answering Point (PSAP). Our team is actively working to deploy a fix for this disruption. We expect to provide another update in 16 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>United States MMS Carrier Maintenance - AT&amp;T</title>
+    <id>twilio:tc8zqwjj8lx8</id>
+    <updated>2026-12-04T04:00:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/s17q2znf3y1q"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France</title>
+    <id>twilio:4dc3f6gcrsbt</id>
+    <updated>2026-12-04T01:34:43Z</updated>
+    <link rel="alternate" href="https://stspg.io/ygwpgqbh92sw"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to network subscribers on multiple networks in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola</title>
+    <id>twilio:ynhhctd2h83b</id>
+    <updated>2026-12-03T22:06:27Z</updated>
+    <link rel="alternate" href="https://stspg.io/q91gtmbf96rt"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio Alphanumeric Sender Type to Africell network subscribers in Angola and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from Twilio to Tigo Guatemala</title>
+    <id>twilio:18j2zrfpxpvm</id>
+    <updated>2026-12-03T21:44:37Z</updated>
+    <link rel="alternate" href="https://stspg.io/cxc79lxyrz0s"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Russia SMS Carrier Maintenance - Gazprombank Mobile</title>
+    <id>twilio:vdpg6m7h6gr5</id>
+    <updated>2026-12-03T20:01:10Z</updated>
+    <link rel="alternate" href="https://stspg.io/84206whqhxbf"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Russia SMS Carrier Maintenance - MegaFon</title>
+    <id>twilio:zcgwh45sx2hh</id>
+    <updated>2026-12-03T20:00:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/8yzxq6jdsl71"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Indonesia SMS Carrier Maintenance - XL Axiata</title>
+    <id>twilio:prk6q4n7zb9r</id>
+    <updated>2026-12-03T17:01:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/cw90r13ynptz"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Delays from Twilio to Telefonica Colombia</title>
+    <id>twilio:2hsyny07kd5g</id>
+    <updated>2026-12-03T15:40:54Z</updated>
+    <link rel="alternate" href="https://stspg.io/y4t028zdbpr4"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</title>
+    <id>twilio:q0wmp98qd05h</id>
+    <updated>2026-12-03T15:03:32Z</updated>
+    <link rel="alternate" href="https://stspg.io/tbsjgc4grpsw"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] identified · Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>On Call Engineers are Investigating</title>
+    <id>twilio:m81xp3xxn1pn</id>
+    <updated>2026-12-03T12:41:21Z</updated>
+    <link rel="alternate" href="https://stspg.io/9qfrvjk0rmvh"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] investigating · Our monitoring systems have detected a potential issue with email delivery. Our engineers have been alerted and are investigating. We will provide an update when we have more details.</summary>
+  </entry>
+  <entry>
+    <title>Australia Voice Carrier Partner Maintenance</title>
+    <id>twilio:bthmbxk5pnqf</id>
+    <updated>2026-12-03T12:02:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/bk40wqc94hwt"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>Australia SMS and MMS Carrier Partner Maintenance</title>
+    <id>twilio:kyz57pd0vj0c</id>
+    <updated>2026-12-03T12:00:13Z</updated>
+    <link rel="alternate" href="https://stspg.io/4xkkd4dg02d4"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+  <entry>
+    <title>SMS Delivery Failures from Twilio to A1 Austria</title>
+    <id>twilio:t2fd6zvbtr80</id>
+    <updated>2026-12-03T11:41:53Z</updated>
+    <link rel="alternate" href="https://stspg.io/wryc5tyxm74r"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] monitoring · We have observed a recovery in SMS delivery from Twilio to A1 network subscribers in Austria and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.</summary>
+  </entry>
+  <entry>
+    <title>Australia Voice Carrier Partner Maintenance</title>
+    <id>twilio:618dkh1x1920</id>
+    <updated>2026-12-03T11:00:08Z</updated>
+    <link rel="alternate" href="https://stspg.io/r59vjgl9xywf"/>
+    <category term="Twilio"/>
+    <summary>[Twilio] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+</feed>
