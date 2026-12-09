@@ -83,15 +83,17 @@ python3 -m collector --root . --only cloudflare,github
 > 2. 从 git 历史恢复 `.github/workflows/collect.yml` 与 `pages.yml`（`git show <commit>:.github/workflows/collect.yml`），提交到 `main`；
 > 3. 重新部署 Worker 并写入 secret：`cd worker && npx wrangler deploy && npx wrangler secret put GITHUB_TOKEN`。
 
-采集与发布是「外部闹钟 → GitHub Actions → Pages」三段式：
+采集与发布的**历史**链路是「外部闹钟 → GitHub Actions → Pages」三段式：
 
 1. `worker/` 里的 Cloudflare Worker 用 Cron Trigger 每 10 分钟调 GitHub API，触发 `collect.yml`；
 2. `collect.yml` 采集一轮，产物单提交 force push 到 `data` 分支，然后构建并发布 Pages；
 3. `pages.yml` 在 `main` 代码改动时复用 `data` 分支最新数据重新发布。
 
-GitHub 自带的 schedule 也保留在 `collect.yml` 里作兜底，但新仓库实测不可靠（注册要数小时、之后也可能被调度器丢弃），所以定时以 Worker 为准。
+GitHub 自带的 schedule 也曾保留在 `collect.yml` 里作兜底，但新仓库实测不可靠（注册要数小时、之后也可能被调度器丢弃），所以定时以 Worker 为准。
 
-Pages 的 Source 已设为 **GitHub Actions**。两个 workflow 共用同一个 concurrency group 串行部署，避免同时发布互相打断。
+Pages 的 Source 曾设为 **GitHub Actions**。两个 workflow 共用同一个 concurrency group 串行部署，避免同时发布互相打断。
+
+> `main` 里的种子数据仍写着历史域名（`data/index.json` 的 `site.url`、`data/feeds/*.xml|atom` 的链接，来源是 [collector/run.py](collector/run.py) 的 `SITE_URL`）。这些是下线前的采集产物，按「仅保留代码」原则原样保留，不重写。
 
 ### 部署 / 更新 Worker（已删除）
 
@@ -105,7 +107,9 @@ npx wrangler secret put GITHUB_TOKEN                       # 首次或轮换 tok
 - Worker 名称 `statuspage-cron`，健康检查：<https://statuspage-cron.srecloud.workers.dev/health>（已随 Worker 删除，现返回 404）。
 - Worker 与它的 Cron Trigger、secret 已于 2026-12-10 一并删除。
 
-## 订阅
+## 订阅（仅本地可用）
+
+站点已下线，下面这些订阅地址只在本地 `python3 scripts/serve.py` 或 `site/` 静态目录下存在，公网已无对应 URL：
 
 - JSON：`/feeds/all.json`
 - RSS：`/feeds/all.xml`

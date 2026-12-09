@@ -43,5 +43,5 @@ python3 scripts/build_site.py
 - `collect.yml`（每 10 分钟）与 `pages.yml`（`main` push）都部署 Pages，共用 concurrency group 且都设 `cancel-in-progress: false`，避免一次 push 把正在跑的采集部署取消。
 - `deploy-pages` 偶发读不到刚上传的 `github-pages` artifact（`Found 0 artifact(s)`），属于 GitHub 侧短时竞态。两个 workflow 都保留「首次失败后重试一次」的写法，不要简化回单次部署。
 - 部署完用公网 URL 复验：`data/index.json` 的 `revision` 是否更新、首页卡片数与平台数一致、轨迹页日格数 = 平台数 × 30、feeds 是否 200。
-- GitHub 的 schedule 触发可能延迟甚至被丢弃（新仓库首次注册尤其慢）。需要立刻刷新数据时用 `gh workflow run collect.yml`；页面上「最后更新」能看出数据是否过期。
+- GitHub 的 schedule 触发可能延迟甚至被丢弃（新仓库首次注册尤其慢）。历史上需要立刻刷新数据时用 `gh workflow run collect.yml`；该 workflow 已删除，命令当前不可用，本地改为 `python3 -m collector --root .`。
 - `worker/`：Cloudflare Worker（`statuspage-cron`）源码，**已删除线上部署**；原 Cron Trigger `*/10` 调 GitHub API 触发 `collect.yml`，弥补 GitHub schedule 不可靠；`GITHUB_TOKEN` 只存 Worker secret，不进仓库。重建时才需要 `cd worker && npx wrangler deploy`。
