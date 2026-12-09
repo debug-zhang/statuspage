@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>StatusPage · 开发工具</title>
+  <id>https://debug-zhang.github.io/statuspage/开发工具</id>
+  <updated>2026-12-09T21:02:42Z</updated>
+  <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+  <author><name>StatusPage</name></author>
+  <entry>
+    <title>Platform Management Maintenance</title>
+    <id>supabase:01M9E9V6PMFTZS1HH7SMEHGWD1</id>
+    <updated>2026-12-09T21:02:42Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="Supabase"/>
+    <summary>[Supabase] scheduled · We will perform scheduled maintenance on our platform management systems on Tuesday 15th December, 14:15 to 15:15 UTC (09:15-10:15AM US Eastern).
+
+During the window, the Management API will be unavailable. Requests return a 503 with a Retry-After header and aren’t queued, so project creation and changes to existing projects will fail.
+
+Signing in to the Supabase dashboard, and connecting to a database with a personal access token, may not work for some of the window. We may suspend support ticke</summary>
+  </entry>
+  <entry>
+    <title>用户在使用所有服务时曾遇到问题。</title>
+    <id>apple:App Store-2000005842</id>
+    <updated>2026-12-09T05:55:00Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="Apple（中国）"/>
+    <summary>[Apple（中国）] resolved · 已恢复</summary>
+  </entry>
+  <entry>
+    <title>用户在使用此服务时可能遇到过间歇性问题。</title>
+    <id>apple:Apple Music-2000005842</id>
+    <updated>2026-12-09T05:55:00Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="Apple（中国）"/>
+    <summary>[Apple（中国）] resolved · 已恢复</summary>
+  </entry>
+  <entry>
+    <title>用户在使用此服务时遇到了问题。我们正在调查该问题。</title>
+    <id>apple:App Store-2000005841</id>
+    <updated>2026-12-09T00:37:00Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="Apple（中国）"/>
+    <summary>[Apple（中国）] investigating · 用户在使用此服务时遇到了问题。我们正在调查该问题。</summary>
+  </entry>
+  <entry>
+    <title>用户目前在使用此服务时可能遇到间歇性问题。</title>
+    <id>apple:Apple Music-2000005841</id>
+    <updated>2026-12-09T00:37:00Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="Apple（中国）"/>
+    <summary>[Apple（中国）] investigating · 用户目前在使用此服务时可能遇到间歇性问题。</summary>
+  </entry>
+  <entry>
+    <title>US: Ingestion and alerting temporarily delayed for database maintenance</title>
+    <id>sentry:yjb33bq3hmpr</id>
+    <updated>2026-12-08T23:30:07Z</updated>
+    <link rel="alternate" href="https://stspg.io/fds5fvlbq30q"/>
+    <category term="Sentry"/>
+    <summary>[Sentry] in_progress · Scheduled maintenance is currently in progress. We will provide updates as necessary.</summary>
+  </entry>
+</feed>

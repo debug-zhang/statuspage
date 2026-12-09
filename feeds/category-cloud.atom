@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>StatusPage · 云平台</title>
+  <id>https://debug-zhang.github.io/statuspage/云平台</id>
+  <updated>2026-12-09T21:13:38Z</updated>
+  <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+  <author><name>StatusPage</name></author>
+  <entry>
+    <title>Increased errors with Cloudflare Workers and Pages Uploads</title>
+    <id>cloudflare:snoxwzsrkfqo</id>
+    <updated>2026-12-09T21:13:38Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] investigating · We are investigating reports of failures when uploading or deploying Cloudflare Workers and Pages scripts. Customers may encounter errors during script upload operations. Our team is actively investigating the root cause and will share further updates shortly.</summary>
+  </entry>
+  <entry>
+    <title>Consumer WARP Errors</title>
+    <id>cloudflare:rrefzjyk20ah</id>
+    <updated>2026-12-09T21:06:43Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/rrefzjyk20ah"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] investigating · We are currently investigating an issue affecting consumer WARP resulting in authentication errors. New connections, device registrations, and key rotations are failing, while existing established connections remain unaffected. Zero Trust accounts are not impacted.</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare Dashboard issues in EU region</title>
+    <id>cloudflare:g80h2zlfznd0</id>
+    <updated>2026-12-09T20:31:05Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/g80h2zlfznd0"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] monitoring · A fix has been implemented and we are monitoring the results.</summary>
+  </entry>
+  <entry>
+    <title>CMB (Colombo) on 2026-12-09</title>
+    <id>cloudflare:7alxzcbalw3s</id>
+    <updated>2026-12-09T20:00:24Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/7alxzcbalw3s"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>PDX (Portland) on 2026-12-09</title>
+    <id>cloudflare:c1udfrq4lrfl</id>
+    <updated>2026-12-09T19:00:25Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/c1udfrq4lrfl"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>VIX (Vitoria) on 2026-12-09</title>
+    <id>cloudflare:wfi0sxsefws0</id>
+    <updated>2026-12-09T19:00:25Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/wfi0sxsefws0"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>XNH (Nasiriyah) on 2026-12-09</title>
+    <id>cloudflare:zvv7q7g26a1a</id>
+    <updated>2026-12-09T18:30:18Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/zvv7q7g26a1a"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>BGW (Baghdad) on 2026-12-09</title>
+    <id>cloudflare:e8rk1cu23xsp</id>
+    <updated>2026-12-09T18:30:18Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/e8rk1cu23xsp"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>PDX (Portland) on 2026-12-09</title>
+    <id>cloudflare:wsbxy2swk9vn</id>
+    <updated>2026-12-09T18:00:17Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/wsbxy2swk9vn"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>VCP (Campinas) on 2026-12-09</title>
+    <id>cloudflare:99ol9hwknb20</id>
+    <updated>2026-12-09T17:21:18Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/99ol9hwknb20"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>SIN (Singapore) on 2026-12-09</title>
+    <id>cloudflare:2i417bo0zhpr</id>
+    <updated>2026-12-09T17:00:14Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/2i417bo0zhpr"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>PDX (Portland) on 2026-12-09</title>
+    <id>cloudflare:jt0fefjiq23a</id>
+    <updated>2026-12-09T17:00:14Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/jt0fefjiq23a"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>PDX (Portland) on 2026-12-09</title>
+    <id>cloudflare:xu5657wleor7</id>
+    <updated>2026-12-09T16:00:15Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/xu5657wleor7"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>NRT (Tokyo) on 2026-12-09</title>
+    <id>cloudflare:ogrhvxuxgrxj</id>
+    <updated>2026-12-09T15:00:19Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/ogrhvxuxgrxj"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>NRT (Tokyo) on 2026-12-09</title>
+    <id>cloudflare:2k75q1klqc3o</id>
+    <updated>2026-12-09T15:00:19Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/2k75q1klqc3o"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>SYD (Sydney) on 2026-12-09</title>
+    <id>cloudflare:nfx8vh5kixr8</id>
+    <updated>2026-12-09T12:00:20Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/nfx8vh5kixr8"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>LAX (Los Angeles) on 2026-12-09</title>
+    <id>cloudflare:kohxsljtfdvf</id>
+    <updated>2026-12-09T09:00:17Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/kohxsljtfdvf"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>SJC (San Jose) on 2026-12-09</title>
+    <id>cloudflare:uwl5wmaefll7</id>
+    <updated>2026-12-09T09:00:17Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/uwl5wmaefll7"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>SLC (Salt Lake City) on 2026-12-09</title>
+    <id>cloudflare:2ogdburv8z2q</id>
+    <updated>2026-12-09T08:00:19Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/2ogdburv8z2q"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>SLC (Salt Lake City) on 2026-12-09</title>
+    <id>cloudflare:l75ptyk6vn6j</id>
+    <updated>2026-12-09T08:00:19Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/l75ptyk6vn6j"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>ORD (Chicago) on 2026-12-09</title>
+    <id>cloudflare:lg8hl916k1fr</id>
+    <updated>2026-12-09T07:00:18Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/lg8hl916k1fr"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>DFW (Dallas) on 2026-12-09</title>
+    <id>cloudflare:sn19trmjbxcf</id>
+    <updated>2026-12-09T07:00:18Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/sn19trmjbxcf"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>SAN (San Diego) on 2026-12-09</title>
+    <id>cloudflare:7hi6o60ifo03</id>
+    <updated>2026-12-09T07:00:18Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/7hi6o60ifo03"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>IAD (Ashburn) on 2026-12-09</title>
+    <id>cloudflare:x7coapxdgi0l</id>
+    <updated>2026-12-09T06:00:14Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/x7coapxdgi0l"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>ATL (Atlanta) on 2026-12-09</title>
+    <id>cloudflare:zvy7gl259rgo</id>
+    <updated>2026-12-09T06:00:14Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/zvy7gl259rgo"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>MIA (Miami) on 2026-12-09</title>
+    <id>cloudflare:zmarzgl18try</id>
+    <updated>2026-12-09T06:00:14Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/zmarzgl18try"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>GRU (São Paulo) on 2026-12-09</title>
+    <id>cloudflare:3wpn93vmxydy</id>
+    <updated>2026-12-09T06:00:14Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/3wpn93vmxydy"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>EWR (Newark) on 2026-12-09</title>
+    <id>cloudflare:hot0raq2i9mh</id>
+    <updated>2026-12-09T06:00:14Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/hot0raq2i9mh"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>MSP (Minneapolis) on 2026-12-09</title>
+    <id>cloudflare:jmjj38puaku5</id>
+    <updated>2026-12-09T05:00:18Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/jmjj38puaku5"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>Increased Errors for Durable Objects and Downstream Services in Paris datacenter</title>
+    <id>cloudflare:iobqz9kw2ahz</id>
+    <updated>2026-12-09T00:40:07Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] investigating · Cloudflare is investigating issues causing an increase of errors for Durable Objects and downstream services in Paris datacenter (CDG). We are working to analyze and mitigate this problem. 
+
+More updates to follow shortly.
+Included components:
+Durable Objects
+Downstream components: AI Search, Artifacts, Containers, D1, Workers Assets, and Workflows
+“Downstream services” in the message refers to the listed downstream components; it is not a separate component.</summary>
+  </entry>
+  <entry>
+    <title>CDG (Paris) on 2026-12-09</title>
+    <id>cloudflare:1fdsn1ij9sp5</id>
+    <updated>2026-12-08T23:00:12Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/1fdsn1ij9sp5"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>HYD (Hyderabad) on 2026-12-08</title>
+    <id>cloudflare:jldqxfeztqes</id>
+    <updated>2026-12-08T20:00:17Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/jldqxfeztqes"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>KTM (Kathmandu) on 2026-12-08</title>
+    <id>cloudflare:hrssufmasujc</id>
+    <updated>2026-12-08T20:00:17Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/hrssufmasujc"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>KHI (Karachi) on 2026-12-08</title>
+    <id>cloudflare:3k7ijg4z6ty5</id>
+    <updated>2026-12-08T20:00:17Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/3k7ijg4z6ty5"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>ISB (Islamabad) on 2026-12-08</title>
+    <id>cloudflare:9kg3bhmw3e8m</id>
+    <updated>2026-12-08T20:00:17Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/9kg3bhmw3e8m"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>Unable to Change CNI Configuration</title>
+    <id>cloudflare:nmqedpx9x5rc</id>
+    <updated>2026-12-08T19:54:43Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] monitoring · A fix has been implemented and we are monitoring the results.</summary>
+  </entry>
+  <entry>
+    <title>DAC (Dhaka) on 2026-12-08</title>
+    <id>cloudflare:p6o7f1aan8uk</id>
+    <updated>2026-12-08T19:00:22Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/p6o7f1aan8uk"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>DAC (Dhaka) on 2026-12-08</title>
+    <id>cloudflare:avuq1792tp5i</id>
+    <updated>2026-12-08T19:00:22Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/avuq1792tp5i"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>DAC (Dhaka) on 2026-12-08</title>
+    <id>cloudflare:0ebibargzkh0</id>
+    <updated>2026-12-08T19:00:22Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/0ebibargzkh0"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] scheduled · Maintenance will begin soon as scheduled.</summary>
+  </entry>
+  <entry>
+    <title>Access Configuration Update Delays</title>
+    <id>cloudflare:uyxfli4eltgp</id>
+    <updated>2026-12-08T17:47:49Z</updated>
+    <link rel="alternate" href="https://www.cloudflarestatus.com/incidents/uyxfli4eltgp"/>
+    <category term="Cloudflare"/>
+    <summary>[Cloudflare] monitoring · A fix has been implemented and we are monitoring the results.</summary>
+  </entry>
+</feed>

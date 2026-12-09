@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-09T22:21:12Z",
+  "revision": "20261209T222112Z-e86608301f10a469",
+  "site": "StatusPage",
+  "scope": "开发工具",
+  "items": [
+    {
+      "id": "supabase:01M9E9V6PMFTZS1HH7SMEHGWD1",
+      "platform": "supabase",
+      "platform_name": "Supabase",
+      "title": "Platform Management Maintenance",
+      "impact": "maintenance",
+      "status": "scheduled",
+      "started_at": "2026-12-09T21:02:42Z",
+      "updated_at": "2026-12-09T21:02:42Z",
+      "url": "",
+      "summary": "We will perform scheduled maintenance on our platform management systems on Tuesday 15th December, 14:15 to 15:15 UTC (09:15-10:15AM US Eastern).\n\nDuring the window, the Management API will be unavailable. Requests return a 503 with a Retry-After header and aren’t queued, so project creation and changes to existing projects will fail.\n\nSigning in to the Supabase dashboard, and connecting to a database with a personal access token, may not work for some of the window. We may suspend support ticke"
+    },
+    {
+      "id": "apple:App Store-2000005842",
+      "platform": "apple",
+      "platform_name": "Apple（中国）",
+      "title": "用户在使用所有服务时曾遇到问题。",
+      "impact": "major_outage",
+      "status": "resolved",
+      "started_at": "2026-12-09T00:37:00Z",
+      "updated_at": "2026-12-09T05:55:00Z",
+      "url": "",
+      "summary": "已恢复"
+    },
+    {
+      "id": "apple:Apple Music-2000005842",
+      "platform": "apple",
+      "platform_name": "Apple（中国）",
+      "title": "用户在使用此服务时可能遇到过间歇性问题。",
+      "impact": "major_outage",
+      "status": "resolved",
+      "started_at": "2026-12-09T00:37:00Z",
+      "updated_at": "2026-12-09T05:55:00Z",
+      "url": "",
+      "summary": "已恢复"
+    },
+    {
+      "id": "apple:App Store-2000005841",
+      "platform": "apple",
+      "platform_name": "Apple（中国）",
+      "title": "用户在使用此服务时遇到了问题。我们正在调查该问题。",
+      "impact": "major_outage",
+      "status": "investigating",
+      "started_at": "2026-12-09T00:37:00Z",
+      "updated_at": "2026-12-09T00:37:00Z",
+      "url": "",
+      "summary": "用户在使用此服务时遇到了问题。我们正在调查该问题。"
+    },
+    {
+      "id": "apple:Apple Music-2000005841",
+      "platform": "apple",
+      "platform_name": "Apple（中国）",
+      "title": "用户目前在使用此服务时可能遇到间歇性问题。",
+      "impact": "major_outage",
+      "status": "investigating",
+      "started_at": "2026-12-09T00:37:00Z",
+      "updated_at": "2026-12-09T00:37:00Z",
+      "url": "",
+      "summary": "用户目前在使用此服务时可能遇到间歇性问题。"
+    },
+    {
+      "id": "sentry:yjb33bq3hmpr",
+      "platform": "sentry",
+      "platform_name": "Sentry",
+      "title": "US: Ingestion and alerting temporarily delayed for database maintenance",
+      "impact": "maintenance",
+      "status": "in_progress",
+      "started_at": "2026-12-08T23:30:00Z",
+      "updated_at": "2026-12-08T23:30:07Z",
+      "url": "https://stspg.io/fds5fvlbq30q",
+      "summary": "Scheduled maintenance is currently in progress. We will provide updates as necessary."
+    }
+  ]
+}

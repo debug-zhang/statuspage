@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>StatusPage · AI 服务</title>
+  <id>https://debug-zhang.github.io/statuspage/AI 服务</id>
+  <updated>2026-12-09T21:31:33Z</updated>
+  <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+  <author><name>StatusPage</name></author>
+  <entry>
+    <title>上游服务异常 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796850453667</id>
+    <updated>2026-12-09T21:31:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796850453667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796845293667</id>
+    <updated>2026-12-09T19:48:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796845293667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796836413667</id>
+    <updated>2026-12-09T18:03:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796836413667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796826813667</id>
+    <updated>2026-12-09T16:24:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796826813667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Go（deepseek-v4.1-flash）</title>
+    <id>opencode:go-1796827473667</id>
+    <updated>2026-12-09T15:07:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796826813667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Go（deepseek-v4.1-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796825313667</id>
+    <updated>2026-12-09T14:10:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796825313667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796820213667</id>
+    <updated>2026-12-09T13:42:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796820213667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796812773667</id>
+    <updated>2026-12-09T11:01:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796812773667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796806593667</id>
+    <updated>2026-12-09T09:05:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796806593667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Go（mimo-v2.6-flash）</title>
+    <id>opencode:go-1796799513667</id>
+    <updated>2026-12-09T08:00:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1796799513667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Go（mimo-v2.6-flash）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（mimo-v2.6-flash-free）</title>
+    <id>opencode:free-1796799573667</id>
+    <updated>2026-12-09T07:50:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1796799513667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（mimo-v2.6-flash-free）</summary>
+  </entry>
+  <entry>
+    <title>视频生成（H3 系列） 错误率升高</title>
+    <id>minimax:7360760152216</id>
+    <updated>2026-12-09T06:12:46Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="MiniMax"/>
+    <summary>[MiniMax] investigating · 我们正在调查此问题。</summary>
+  </entry>
+  <entry>
+    <title>图片生成 错误率升高</title>
+    <id>minimax:7360752325674</id>
+    <updated>2026-12-09T06:10:13Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="MiniMax"/>
+    <summary>[MiniMax] investigating · 我们正在调查此问题。</summary>
+  </entry>
+  <entry>
+    <title>文本模型 错误率升高</title>
+    <id>minimax:7360749007000</id>
+    <updated>2026-12-09T06:09:09Z</updated>
+    <link rel="alternate" href="https://debug-zhang.github.io/statuspage"/>
+    <category term="MiniMax"/>
+    <summary>[MiniMax] investigating · 我们正在调查此问题。</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796793393667</id>
+    <updated>2026-12-09T05:40:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796793393667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Go（mimo-v2.6-flash）</title>
+    <id>opencode:go-1796782413667</id>
+    <updated>2026-12-09T02:16:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-go-1796782413667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Go（mimo-v2.6-flash）</summary>
+  </entry>
+  <entry>
+    <title>Some users unable to make purchases in the Claude iOS app</title>
+    <id>anthropic:9hy5kp9hjyd2</id>
+    <updated>2026-12-09T01:17:10Z</updated>
+    <link rel="alternate" href="https://stspg.io/w8qh6bxhn3vr"/>
+    <category term="Anthropic (Claude)"/>
+    <summary>[Anthropic (Claude)] identified · We have identified an issue with an upstream provider that is causing purchases in the Claude iOS app to fail, including new subscriptions, plan upgrades, and usage credits. We will provide an update as soon as possible.</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796774733667</id>
+    <updated>2026-12-09T00:17:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796774733667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796771373667</id>
+    <updated>2026-12-08T23:11:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796771373667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796769213667</id>
+    <updated>2026-12-08T22:42:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796769213667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>上游服务异常 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796765613667</id>
+    <updated>2026-12-08T22:10:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796765613667"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 上游服务异常 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gpt-6-luna）</title>
+    <id>opencode:payg-1796760273664</id>
+    <updated>2026-12-08T20:10:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1796760273664"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gpt-6-luna）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796758713664</id>
+    <updated>2026-12-08T19:41:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-free-1796758713664"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Free inference（subq-savant-1.4-free）</title>
+    <id>opencode:free-1796740293664</id>
+    <updated>2026-12-08T19:07:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-console-1796739633664"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Free inference（subq-savant-1.4-free）</summary>
+  </entry>
+  <entry>
+    <title>响应变慢 · Pay-as-you-go（gpt-6-luna）</title>
+    <id>opencode:payg-1796750253664</id>
+    <updated>2026-12-08T17:18:33Z</updated>
+    <link rel="alternate" href="https://status.opencode.ai#incident-payg-1796750253664"/>
+    <category term="OpenCode"/>
+    <summary>[OpenCode] resolved · 响应变慢 · Pay-as-you-go（gpt-6-luna）</summary>
+  </entry>
+</feed>

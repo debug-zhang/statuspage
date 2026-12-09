@@ -1,0 +1,3110 @@
+{
+  "schema": 1,
+  "days": {
+    "2026-11-29": {
+      "cloudflare": {
+        "samples": 1,
+        "counts": {
+          "degraded": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "digitalocean": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "flyio": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "azure": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "gcloud": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "aliyun": {
+        "samples": 1,
+        "counts": {
+          "blocked": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "tencent": {
+        "samples": 1,
+        "counts": {
+          "blocked": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "openai": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "anthropic": {
+        "samples": 1,
+        "counts": {
+          "degraded": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "deepseek": {
+        "samples": 1,
+        "counts": {
+          "blocked": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "minimax": {
+        "samples": 1,
+        "counts": {
+          "blocked": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "github": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "npm": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "vercel": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "netlify": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "render": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "circleci": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "sentry": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "atlassian": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "supabase": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "mongodb": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "twilio": {
+        "samples": 1,
+        "counts": {
+          "degraded": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "slack": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      },
+      "discord": {
+        "samples": 1,
+        "counts": {
+          "operational": 1
+        },
+        "first_at": "2026-11-29T15:43:48Z",
+        "last_at": "2026-11-29T15:43:48Z"
+      }
+    },
+    "2026-11-30": {
+      "cloudflare": {
+        "samples": 15,
+        "counts": {
+          "degraded": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "digitalocean": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "flyio": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "azure": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "gcloud": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "aliyun": {
+        "samples": 15,
+        "counts": {
+          "blocked": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "tencent": {
+        "samples": 15,
+        "counts": {
+          "blocked": 13,
+          "operational": 2
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "openai": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "anthropic": {
+        "samples": 15,
+        "counts": {
+          "degraded": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "deepseek": {
+        "samples": 15,
+        "counts": {
+          "blocked": 13,
+          "operational": 2
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "minimax": {
+        "samples": 15,
+        "counts": {
+          "blocked": 13,
+          "operational": 2
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "github": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "npm": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "vercel": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "netlify": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "render": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "circleci": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "sentry": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "atlassian": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "supabase": {
+        "samples": 15,
+        "counts": {
+          "operational": 11,
+          "maintenance": 4
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "mongodb": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "twilio": {
+        "samples": 15,
+        "counts": {
+          "degraded": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "slack": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "discord": {
+        "samples": 15,
+        "counts": {
+          "operational": 15
+        },
+        "first_at": "2026-11-30T02:00:35Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "aws": {
+        "samples": 2,
+        "counts": {
+          "operational": 2
+        },
+        "first_at": "2026-11-30T15:41:19Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "moonshot": {
+        "samples": 2,
+        "counts": {
+          "operational": 2
+        },
+        "first_at": "2026-11-30T15:41:19Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "xai": {
+        "samples": 2,
+        "counts": {
+          "degraded": 2
+        },
+        "first_at": "2026-11-30T15:41:19Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "opencode": {
+        "samples": 2,
+        "counts": {
+          "degraded": 2
+        },
+        "first_at": "2026-11-30T15:41:19Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "devin": {
+        "samples": 2,
+        "counts": {
+          "operational": 2
+        },
+        "first_at": "2026-11-30T15:41:19Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "factory": {
+        "samples": 2,
+        "counts": {
+          "operational": 2
+        },
+        "first_at": "2026-11-30T15:41:19Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "streamlake": {
+        "samples": 2,
+        "counts": {
+          "operational": 2
+        },
+        "first_at": "2026-11-30T15:41:19Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      },
+      "apple": {
+        "samples": 2,
+        "counts": {
+          "operational": 2
+        },
+        "first_at": "2026-11-30T15:41:19Z",
+        "last_at": "2026-11-30T15:51:20Z"
+      }
+    },
+    "2026-12-01": {
+      "cloudflare": {
+        "samples": 145,
+        "counts": {
+          "degraded": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "digitalocean": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "flyio": {
+        "samples": 145,
+        "counts": {
+          "operational": 137,
+          "major_outage": 8
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "azure": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "gcloud": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "aliyun": {
+        "samples": 145,
+        "counts": {
+          "blocked": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "tencent": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "aws": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "openai": {
+        "samples": 145,
+        "counts": {
+          "operational": 137,
+          "major_outage": 4,
+          "degraded": 4
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "anthropic": {
+        "samples": 145,
+        "counts": {
+          "degraded": 30,
+          "operational": 115
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "deepseek": {
+        "samples": 145,
+        "counts": {
+          "operational": 143,
+          "degraded": 2
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "minimax": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "moonshot": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "xai": {
+        "samples": 145,
+        "counts": {
+          "degraded": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "opencode": {
+        "samples": 145,
+        "counts": {
+          "degraded": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "devin": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "factory": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "streamlake": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "apple": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "github": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "npm": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "vercel": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "netlify": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "render": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "circleci": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "sentry": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "atlassian": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "supabase": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "mongodb": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "twilio": {
+        "samples": 145,
+        "counts": {
+          "degraded": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "slack": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      },
+      "discord": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-11-30T16:01:23Z",
+        "last_at": "2026-12-01T15:51:18Z"
+      }
+    },
+    "2026-12-02": {
+      "cloudflare": {
+        "samples": 146,
+        "counts": {
+          "degraded": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "digitalocean": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "flyio": {
+        "samples": 146,
+        "counts": {
+          "operational": 138,
+          "degraded": 8
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "azure": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "gcloud": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "aliyun": {
+        "samples": 146,
+        "counts": {
+          "blocked": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "tencent": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "aws": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "openai": {
+        "samples": 146,
+        "counts": {
+          "operational": 133,
+          "degraded": 13
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "anthropic": {
+        "samples": 146,
+        "counts": {
+          "operational": 139,
+          "degraded": 7
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "deepseek": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "minimax": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "moonshot": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "xai": {
+        "samples": 146,
+        "counts": {
+          "degraded": 4,
+          "operational": 142
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "opencode": {
+        "samples": 146,
+        "counts": {
+          "degraded": 57,
+          "operational": 89
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "devin": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "factory": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "streamlake": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "apple": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "github": {
+        "samples": 146,
+        "counts": {
+          "operational": 119,
+          "degraded": 16,
+          "major_outage": 11
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "npm": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "vercel": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "netlify": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "render": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "circleci": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "sentry": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "atlassian": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "supabase": {
+        "samples": 146,
+        "counts": {
+          "operational": 67,
+          "degraded": 79
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "mongodb": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "twilio": {
+        "samples": 146,
+        "counts": {
+          "degraded": 143,
+          "maintenance": 3
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "slack": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      },
+      "discord": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-01T16:01:24Z",
+        "last_at": "2026-12-02T15:51:19Z"
+      }
+    },
+    "2026-12-03": {
+      "cloudflare": {
+        "samples": 144,
+        "counts": {
+          "degraded": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "digitalocean": {
+        "samples": 144,
+        "counts": {
+          "operational": 127,
+          "degraded": 17
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "flyio": {
+        "samples": 144,
+        "counts": {
+          "degraded": 10,
+          "major_outage": 3,
+          "operational": 119,
+          "maintenance": 12
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "azure": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "gcloud": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "aliyun": {
+        "samples": 144,
+        "counts": {
+          "blocked": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "tencent": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "aws": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "openai": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "anthropic": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "deepseek": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "minimax": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "moonshot": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "xai": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "opencode": {
+        "samples": 144,
+        "counts": {
+          "degraded": 40,
+          "operational": 104
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "devin": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "factory": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "streamlake": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "apple": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "github": {
+        "samples": 144,
+        "counts": {
+          "operational": 110,
+          "degraded": 7,
+          "major_outage": 27
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "npm": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "vercel": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "netlify": {
+        "samples": 144,
+        "counts": {
+          "operational": 128,
+          "degraded": 16
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "render": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "circleci": {
+        "samples": 144,
+        "counts": {
+          "operational": 127,
+          "degraded": 17
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "sentry": {
+        "samples": 144,
+        "counts": {
+          "operational": 132,
+          "maintenance": 12
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "atlassian": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "supabase": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "mongodb": {
+        "samples": 144,
+        "counts": {
+          "operational": 118,
+          "degraded": 26
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "twilio": {
+        "samples": 144,
+        "counts": {
+          "degraded": 86,
+          "operational": 18,
+          "maintenance": 40
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "slack": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      },
+      "discord": {
+        "samples": 144,
+        "counts": {
+          "operational": 144
+        },
+        "first_at": "2026-12-02T16:01:25Z",
+        "last_at": "2026-12-03T15:51:20Z"
+      }
+    },
+    "2026-12-04": {
+      "cloudflare": {
+        "samples": 145,
+        "counts": {
+          "degraded": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "digitalocean": {
+        "samples": 145,
+        "counts": {
+          "degraded": 57,
+          "operational": 39,
+          "maintenance": 49
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "flyio": {
+        "samples": 145,
+        "counts": {
+          "operational": 134,
+          "maintenance": 11
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "azure": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "gcloud": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "aliyun": {
+        "samples": 145,
+        "counts": {
+          "blocked": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "tencent": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "aws": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "openai": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "anthropic": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "deepseek": {
+        "samples": 145,
+        "counts": {
+          "operational": 144,
+          "degraded": 1
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "minimax": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "moonshot": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "xai": {
+        "samples": 145,
+        "counts": {
+          "operational": 137,
+          "degraded": 8
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "opencode": {
+        "samples": 145,
+        "counts": {
+          "degraded": 43,
+          "operational": 101,
+          "major_outage": 1
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "devin": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "factory": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "streamlake": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "apple": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "github": {
+        "samples": 145,
+        "counts": {
+          "operational": 136,
+          "degraded": 9
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "npm": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "vercel": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "netlify": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "render": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "circleci": {
+        "samples": 145,
+        "counts": {
+          "operational": 140,
+          "degraded": 5
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "sentry": {
+        "samples": 145,
+        "counts": {
+          "operational": 109,
+          "maintenance": 35,
+          "degraded": 1
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "atlassian": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "supabase": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "mongodb": {
+        "samples": 145,
+        "counts": {
+          "degraded": 25,
+          "operational": 120
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "twilio": {
+        "samples": 145,
+        "counts": {
+          "degraded": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "slack": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      },
+      "discord": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-03T16:01:20Z",
+        "last_at": "2026-12-04T15:51:17Z"
+      }
+    },
+    "2026-12-05": {
+      "cloudflare": {
+        "samples": 147,
+        "counts": {
+          "degraded": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "digitalocean": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "flyio": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "azure": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "gcloud": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "aliyun": {
+        "samples": 147,
+        "counts": {
+          "blocked": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "tencent": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "aws": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "openai": {
+        "samples": 147,
+        "counts": {
+          "operational": 42,
+          "degraded": 105
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "anthropic": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "deepseek": {
+        "samples": 147,
+        "counts": {
+          "operational": 146,
+          "degraded": 1
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "minimax": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "moonshot": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "xai": {
+        "samples": 147,
+        "counts": {
+          "operational": 139,
+          "major_outage": 8
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "opencode": {
+        "samples": 147,
+        "counts": {
+          "degraded": 12,
+          "operational": 135
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "devin": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "factory": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "streamlake": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "apple": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "github": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "npm": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "vercel": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "netlify": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "render": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "circleci": {
+        "samples": 147,
+        "counts": {
+          "degraded": 56,
+          "operational": 91
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "sentry": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "atlassian": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "supabase": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "mongodb": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "twilio": {
+        "samples": 147,
+        "counts": {
+          "degraded": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "slack": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      },
+      "discord": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-04T16:01:18Z",
+        "last_at": "2026-12-05T15:51:17Z"
+      }
+    },
+    "2026-12-06": {
+      "cloudflare": {
+        "samples": 147,
+        "counts": {
+          "degraded": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "digitalocean": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "flyio": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "azure": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "gcloud": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "aliyun": {
+        "samples": 147,
+        "counts": {
+          "blocked": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "tencent": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "aws": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "openai": {
+        "samples": 147,
+        "counts": {
+          "degraded": 50,
+          "operational": 97
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "anthropic": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "deepseek": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "minimax": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "moonshot": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "xai": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "opencode": {
+        "samples": 147,
+        "counts": {
+          "operational": 143,
+          "degraded": 4
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "devin": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "factory": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "streamlake": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "apple": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "github": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "npm": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "vercel": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "netlify": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "render": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "circleci": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "sentry": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "atlassian": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "supabase": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "mongodb": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "twilio": {
+        "samples": 147,
+        "counts": {
+          "degraded": 101,
+          "operational": 46
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "slack": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      },
+      "discord": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-05T16:01:16Z",
+        "last_at": "2026-12-06T15:51:14Z"
+      }
+    },
+    "2026-12-07": {
+      "cloudflare": {
+        "samples": 147,
+        "counts": {
+          "degraded": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "digitalocean": {
+        "samples": 147,
+        "counts": {
+          "operational": 138,
+          "maintenance": 9
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "flyio": {
+        "samples": 147,
+        "counts": {
+          "operational": 143,
+          "degraded": 4
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "azure": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "gcloud": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "aliyun": {
+        "samples": 147,
+        "counts": {
+          "blocked": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "tencent": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "aws": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "openai": {
+        "samples": 147,
+        "counts": {
+          "operational": 110,
+          "degraded": 37
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "anthropic": {
+        "samples": 147,
+        "counts": {
+          "operational": 141,
+          "major_outage": 6
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "deepseek": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "minimax": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "moonshot": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "xai": {
+        "samples": 147,
+        "counts": {
+          "operational": 140,
+          "degraded": 7
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "opencode": {
+        "samples": 147,
+        "counts": {
+          "operational": 144,
+          "degraded": 3
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "devin": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "factory": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "streamlake": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "apple": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "github": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "npm": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "vercel": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "netlify": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "render": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "circleci": {
+        "samples": 147,
+        "counts": {
+          "operational": 142,
+          "major_outage": 5
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "sentry": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "atlassian": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "supabase": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "mongodb": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "twilio": {
+        "samples": 147,
+        "counts": {
+          "degraded": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "slack": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      },
+      "discord": {
+        "samples": 147,
+        "counts": {
+          "operational": 147
+        },
+        "first_at": "2026-12-06T16:01:15Z",
+        "last_at": "2026-12-07T15:51:19Z"
+      }
+    },
+    "2026-12-08": {
+      "cloudflare": {
+        "samples": 145,
+        "counts": {
+          "degraded": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "digitalocean": {
+        "samples": 145,
+        "counts": {
+          "maintenance": 26,
+          "operational": 119
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "flyio": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "azure": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "gcloud": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "aliyun": {
+        "samples": 145,
+        "counts": {
+          "blocked": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "tencent": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "aws": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "openai": {
+        "samples": 145,
+        "counts": {
+          "operational": 144,
+          "degraded": 1
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "anthropic": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "deepseek": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "minimax": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "moonshot": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "xai": {
+        "samples": 145,
+        "counts": {
+          "degraded": 4,
+          "operational": 141
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "opencode": {
+        "samples": 145,
+        "counts": {
+          "degraded": 34,
+          "operational": 111
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "devin": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "factory": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "streamlake": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "apple": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "github": {
+        "samples": 145,
+        "counts": {
+          "operational": 141,
+          "major_outage": 4
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "npm": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "vercel": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "netlify": {
+        "samples": 145,
+        "counts": {
+          "operational": 137,
+          "degraded": 8
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "render": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "circleci": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "sentry": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "atlassian": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "supabase": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "mongodb": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "twilio": {
+        "samples": 145,
+        "counts": {
+          "degraded": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "slack": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      },
+      "discord": {
+        "samples": 145,
+        "counts": {
+          "operational": 145
+        },
+        "first_at": "2026-12-07T16:01:29Z",
+        "last_at": "2026-12-08T15:51:16Z"
+      }
+    },
+    "2026-12-09": {
+      "cloudflare": {
+        "samples": 146,
+        "counts": {
+          "degraded": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "digitalocean": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "flyio": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "azure": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "gcloud": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "aliyun": {
+        "samples": 146,
+        "counts": {
+          "blocked": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "tencent": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "aws": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "openai": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "anthropic": {
+        "samples": 146,
+        "counts": {
+          "operational": 140,
+          "degraded": 6
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "deepseek": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "minimax": {
+        "samples": 146,
+        "counts": {
+          "operational": 144,
+          "partial_outage": 2
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "moonshot": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "xai": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "opencode": {
+        "samples": 146,
+        "counts": {
+          "degraded": 75,
+          "operational": 71
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "devin": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "factory": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "streamlake": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "apple": {
+        "samples": 146,
+        "counts": {
+          "operational": 117,
+          "major_outage": 29
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "github": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "npm": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "vercel": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "netlify": {
+        "samples": 146,
+        "counts": {
+          "degraded": 9,
+          "operational": 137
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "render": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "circleci": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "sentry": {
+        "samples": 146,
+        "counts": {
+          "operational": 134,
+          "maintenance": 12
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "atlassian": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "supabase": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "mongodb": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "twilio": {
+        "samples": 146,
+        "counts": {
+          "degraded": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "slack": {
+        "samples": 146,
+        "counts": {
+          "operational": 39,
+          "degraded": 107
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      },
+      "discord": {
+        "samples": 146,
+        "counts": {
+          "operational": 146
+        },
+        "first_at": "2026-12-08T16:01:20Z",
+        "last_at": "2026-12-09T15:51:17Z"
+      }
+    },
+    "2026-12-10": {
+      "cloudflare": {
+        "samples": 40,
+        "counts": {
+          "degraded": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "digitalocean": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "flyio": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "azure": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "gcloud": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "aliyun": {
+        "samples": 40,
+        "counts": {
+          "blocked": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "tencent": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "aws": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "openai": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "anthropic": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "deepseek": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "minimax": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "moonshot": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "xai": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "opencode": {
+        "samples": 40,
+        "counts": {
+          "degraded": 16,
+          "operational": 24
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "devin": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "factory": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "streamlake": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "apple": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "github": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "npm": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "vercel": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "netlify": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "render": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "circleci": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "sentry": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "atlassian": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "supabase": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "mongodb": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "twilio": {
+        "samples": 40,
+        "counts": {
+          "degraded": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "slack": {
+        "samples": 40,
+        "counts": {
+          "degraded": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      },
+      "discord": {
+        "samples": 40,
+        "counts": {
+          "operational": 40
+        },
+        "first_at": "2026-12-09T16:01:14Z",
+        "last_at": "2026-12-09T22:21:12Z"
+      }
+    }
+  },
+  "updated_at": "2026-12-09T22:21:12Z"
+}
