@@ -2,7 +2,7 @@
 
 各家的 Status Page，一个链接就够了。
 
-**线上地址：<https://debug-zhang.github.io/statuspage/>**（每 10 分钟自动刷新）
+> **本项目已下线（2026-12-10）。** Cloudflare Worker `statuspage-cron` 与 GitHub Actions 的 `collect` / `pages` 两个 workflow 已删除，GitHub Pages 站点已删除，原线上地址 <https://debug-zhang.github.io/statuspage/> 不再可访问。仓库只保留代码：采集器、前端、种子数据与文档全部可用，本地 `python3 scripts/serve.py` 仍能起站。恢复方法见[部署（已下线）](#部署已下线)。
 
 一个给自己日常使用的服务商状态看板：把云平台、AI 服务、开发工具、通信与协作平台的官方状态页聚到一屏，快速确认「哪家有异常、哪家在维护、哪家只是没采到数据」。
 
@@ -75,7 +75,13 @@ python3 scripts/serve.py
 python3 -m collector --root . --only cloudflare,github
 ```
 
-## 部署
+## 部署（已下线）
+
+> 以下流程为历史记录，对应组件已于 2026-12-10 全部删除。想重新上线时按此顺序重建：
+>
+> 1. 用 API 启用 Pages（`build_type=workflow`），否则 `configure-pages` 会 404；
+> 2. 从 git 历史恢复 `.github/workflows/collect.yml` 与 `pages.yml`（`git show <commit>:.github/workflows/collect.yml`），提交到 `main`；
+> 3. 重新部署 Worker 并写入 secret：`cd worker && npx wrangler deploy && npx wrangler secret put GITHUB_TOKEN`。
 
 采集与发布是「外部闹钟 → GitHub Actions → Pages」三段式：
 
@@ -87,7 +93,7 @@ GitHub 自带的 schedule 也保留在 `collect.yml` 里作兜底，但新仓库
 
 Pages 的 Source 已设为 **GitHub Actions**。两个 workflow 共用同一个 concurrency group 串行部署，避免同时发布互相打断。
 
-### 部署 / 更新 Worker
+### 部署 / 更新 Worker（已删除）
 
 ```bash
 cd worker
@@ -96,7 +102,8 @@ npx wrangler secret put GITHUB_TOKEN                       # 首次或轮换 tok
 ```
 
 - `GITHUB_TOKEN` 是 fine-grained PAT，只勾选 `statuspage` 仓库 + **Actions: Read and write**，只存进 Worker secret，不进仓库。
-- Worker 名称 `statuspage-cron`，健康检查：<https://statuspage-cron.srecloud.workers.dev/health>。
+- Worker 名称 `statuspage-cron`，健康检查：<https://statuspage-cron.srecloud.workers.dev/health>（已随 Worker 删除，现返回 404）。
+- Worker 与它的 Cron Trigger、secret 已于 2026-12-10 一并删除。
 
 ## 订阅
 
@@ -110,8 +117,5 @@ npx wrangler secret put GITHUB_TOKEN                       # 首次或轮换 tok
 ## 边界
 
 聚合的是厂商公开信号。官方状态页本身可能有延迟，采样统计也不代表厂商 SLA。排查具体业务问题，仍需结合自己的监控与调用链路。
-需要立刻刷新数据（不必等下一轮定时）：
 
-```bash
-gh workflow run collect.yml --repo debug-zhang/statuspage
-```
+项目已下线，`gh workflow run collect.yml` 之类的刷新命令不再可用；本地重新采集用 `python3 -m collector --root .` 后再 `python3 scripts/build_site.py`。
