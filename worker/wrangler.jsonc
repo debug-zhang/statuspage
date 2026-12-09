@@ -1,4 +1,5 @@
 {
+  // 线上部署已于 2026-12-10 删除（含下面的 Cron Trigger 与 GITHUB_TOKEN secret），本配置仅留作重建参考。
   // 定时触发 statuspage 的 collect workflow，弥补 GitHub Actions schedule 不可靠。
   "name": "statuspage-cron",
   "main": "src/index.js",

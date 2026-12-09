@@ -2,7 +2,7 @@
 
 各家的 Status Page，一个链接就够了。
 
-> **本项目已下线（2026-12-10）。** Cloudflare Worker `statuspage-cron` 与 GitHub Actions 的 `collect` / `pages` 两个 workflow 已删除，GitHub Pages 站点已删除，原线上地址 <https://debug-zhang.github.io/statuspage/> 不再可访问。仓库只保留代码：采集器、前端、种子数据与文档全部可用，本地 `python3 scripts/serve.py` 仍能起站。恢复方法见[部署（已下线）](#部署已下线)。
+> **本项目已下线（2026-12-10）。** Cloudflare Worker `statuspage-cron` 与 GitHub Actions 的 `collect` / `pages` 两个 workflow 已删除，GitHub Pages 站点已删除，原线上地址 <https://debug-zhang.github.io/statuspage/> 不再可访问。仓库只保留代码：采集器、前端、种子数据与文档全部可用，本地 `python3 scripts/build_site.py && python3 scripts/serve.py` 仍能起站。恢复方法见[部署（已下线）](#部署已下线)。
 
 一个给自己日常使用的服务商状态看板：把云平台、AI 服务、开发工具、通信与协作平台的官方状态页聚到一屏，快速确认「哪家有异常、哪家在维护、哪家只是没采到数据」。
 
@@ -78,11 +78,19 @@ python3 -m collector --root . --only cloudflare,github
 
 ## 部署（已下线）
 
-> 以下流程为历史记录，对应组件已于 2026-12-10 全部删除。想重新上线时按此顺序重建：
+> 以下流程为历史记录，对应组件已于 2026-12-10 全部删除，仓库级 Actions 开关也已关闭（`actions/permissions` → `enabled: false`）。想重新上线时按此顺序重建：
 >
+> 0. 重开 Actions：`gh api -X PUT repos/debug-zhang/statuspage/actions/permissions -F enabled=true`；
 > 1. 用 API 启用 Pages（`build_type=workflow`），否则 `configure-pages` 会 404；
 > 2. 从 git 历史恢复 `.github/workflows/collect.yml` 与 `pages.yml`（`git show <commit>:.github/workflows/collect.yml`），提交到 `main`；
 > 3. 重新部署 Worker 并写入 secret：`cd worker && npx wrangler deploy && npx wrangler secret put GITHUB_TOKEN`。
+
+**已知残留（下线后仍可在平台侧看到，但都不再执行任何任务）：**
+
+- 历史运行记录已批量删除，只剩 1 条孤儿 queued run `47900144740`（其 workflow 已删）：`cancel` / `force-cancel` 返回 409，`DELETE` 返回 403，只能等 GitHub 自动过期（按 2026-12-07 创建推算，14 天后，未实测）或走 Support。
+- Actions artifacts 与 `github-pages` deployment 记录是部署历史元数据，指向已 404 的站点，不构成运行面。
+- 原 Worker secret 里的 fine-grained PAT 仍然有效，需账号所有者在 GitHub → Settings → Developer settings → Fine-grained tokens 手动撤销；删 Worker 不会让 PAT 失效。
+- `data` 分支（运行时快照 `fe54906`）有意保留，已无写入者。
 
 采集与发布的**历史**链路是「外部闹钟 → GitHub Actions → Pages」三段式：
 
@@ -94,7 +102,7 @@ GitHub 自带的 schedule 也曾保留在 `collect.yml` 里作兜底，但新仓
 
 Pages 的 Source 曾设为 **GitHub Actions**。两个 workflow 共用同一个 concurrency group 串行部署，避免同时发布互相打断。
 
-> `main` 里的种子数据仍写着历史域名（`data/index.json` 的 `site.url`、`data/feeds/*.xml|atom` 的链接，来源是 [collector/run.py](collector/run.py) 的 `SITE_URL`）。这些是下线前的采集产物，按「仅保留代码」原则原样保留，不重写。
+> `main` 里的种子数据仍写着历史域名（`data/index.json` 的 `site` 段、`data/feeds/*.xml|atom` 的链接，来源是 [collector/run.py](collector/run.py) 的 `SITE_URL`）。这些是下线前的采集产物，按「仅保留代码」原则原样保留，不重写。
 
 ### 部署 / 更新 Worker（已删除）
 

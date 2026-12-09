@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
-"""把 web/（前端）与 data/（采集产物）合成可发布的 site/。
+"""把 web/（前端）与 data/（采集产物）合成 site/，本地预览入口。
 
-GitHub Pages 发布 site/ 目录；本地预览也用它。
+历史上 site/ 由 GitHub Actions 部署到 Pages；2026-12-10 下线后 Pages 已删除，
+这里只剩本地构建用途。
 """
 
 import argparse

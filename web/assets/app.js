@@ -1308,7 +1308,7 @@
     return '<div class="overview-hero" aria-hidden="true">' +
       '<div class="hero-eyebrow"><span class="hero-live"></span>LIVE STATUS MATRIX<span class="eyebrow-sep">/</span>服务状态矩阵</div>' +
       '<p class="hero-title">' + total + ' 家服务商，一屏看清<span class="hero-accent">.</span></p>' +
-      '<p class="hero-sub">官方公开状态源聚合 · 每 10 分钟自动采集 · 30 天轨迹与事件账本</p>' +
+      '<p class="hero-sub">官方公开状态源聚合 · 30 天轨迹与事件账本</p>' +
     '</div>';
   }
 

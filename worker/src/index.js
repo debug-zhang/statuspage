@@ -1,6 +1,9 @@
 /**
  * StatusPage 定时触发器。
  *
+ * 线上部署（Worker `statuspage-cron` + Cron Trigger + `GITHUB_TOKEN` secret）已于
+ * 2026-12-10 删除，本文件仅为保留的源码；下面的描述是它当年的工作方式。
+ *
  * Cloudflare Worker 的 Cron Trigger 每 10 分钟醒来一次，调用 GitHub API
  * 触发 `collect.yml`（workflow_dispatch）。GitHub Actions 自带的 schedule
  * 在新仓库上实测不可靠（注册延迟数小时、之后也可能被调度器丢弃），
