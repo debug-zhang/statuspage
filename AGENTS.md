@@ -40,7 +40,7 @@ python3 scripts/build_site.py
 
 **项目已于 2026-12-10 下线：** Cloudflare Worker `statuspage-cron`（含 Cron Trigger 与 `GITHUB_TOKEN` secret）已删除，`.github/workflows/collect.yml` 与 `pages.yml` 已删除，GitHub Pages 站点已删除（线上 URL 返回 404），仓库级 Actions 开关已关闭（`actions/permissions` → `enabled: false`）。以下为历史记录与重建步骤，不要在当前状态下直接执行；重新上线顺序：先 `PUT actions/permissions -F enabled=true` 重开 Actions，再 API 启用 Pages（`build_type=workflow`），然后从 git 历史恢复两个 workflow 文件并部署 Worker。
 
-- **已知残留（不执行任何任务）：** 1 条孤儿 queued run `47900144740`（workflow 已删，`cancel` 409 / `DELETE` 403，等 GitHub 自动过期或走 Support）；artifacts 与 `github-pages` deployment 记录是历史元数据；原 Worker secret 的 fine-grained PAT 仍有效，需账号所有者手动撤销；`data` 分支有意保留。
+- **已知残留（不执行任何任务）：** 1 条孤儿 queued run `47900144740`（workflow 已删，`jobs.total_count=0`，`cancel` 409 / `DELETE` 403，等 GitHub 自动过期或走 Support；恢复 `collect.yml` 前必须先确认它消失）；artifacts 与 `github-pages` deployment 记录已清空；原 Worker secret 的 fine-grained PAT 删 Worker 时只销毁绑定、不会自动撤销，需账号所有者自行核对并撤销；`data` 分支有意保留。
 - 历史线上站点 <https://debug-zhang.github.io/statuspage/>（已下线），Pages Source 用 **GitHub Actions**（`build_type=workflow`）。新仓库第一次要先用 API 启用 Pages 再触发 workflow，否则 `configure-pages` 会因 404 失败。
 - `main` 里的 `data/` 是种子数据；`data` 分支是 Actions 写入的运行时产物（单提交 force push，根目录直接是 `data/` 的内容）。排查线上数据先看 `data` 分支。
 - `collect.yml`（每 10 分钟）与 `pages.yml`（`main` push）都部署 Pages，共用 concurrency group 且都设 `cancel-in-progress: false`，避免一次 push 把正在跑的采集部署取消。

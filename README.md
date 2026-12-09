@@ -87,9 +87,9 @@ python3 -m collector --root . --only cloudflare,github
 
 **已知残留（下线后仍可在平台侧看到，但都不再执行任何任务）：**
 
-- 历史运行记录已批量删除，只剩 1 条孤儿 queued run `47900144740`（其 workflow 已删）：`cancel` / `force-cancel` 返回 409，`DELETE` 返回 403，只能等 GitHub 自动过期（按 2026-12-07 创建推算，14 天后，未实测）或走 Support。
-- Actions artifacts 与 `github-pages` deployment 记录是部署历史元数据，指向已 404 的站点，不构成运行面。
-- 原 Worker secret 里的 fine-grained PAT 仍然有效，需账号所有者在 GitHub → Settings → Developer settings → Fine-grained tokens 手动撤销；删 Worker 不会让 PAT 失效。
+- 历史运行记录已批量删除（1385 → 1），Actions artifacts 32 个与 `github-pages` deployment 记录 1341 条也已清空，都实测为 0。
+- 唯一剩下的是 1 条孤儿 queued run `47900144740`（2026-12-07 创建，其 workflow 已删，`jobs.total_count=0`，从未派发）：`cancel` / `force-cancel` 返回 409，`DELETE` 返回 403，只能等 GitHub 自动过期（未实测）或走 Support。**重新上线前先确认它已消失**，否则恢复 `collect.yml` 后它可能被重新派发。
+- 原 Worker secret 里的 fine-grained PAT：删 Worker 只销毁 secret 绑定，**不会自动撤销该 PAT**。它是否仍有效需账号所有者自行核对（仓库侧查不到），建议直接到 GitHub → Settings → Developer settings → Fine-grained personal access tokens 撤销仅勾 `statuspage` + Actions: Read and write 的那把。
 - `data` 分支（运行时快照 `fe54906`）有意保留，已无写入者。
 
 采集与发布的**历史**链路是「外部闹钟 → GitHub Actions → Pages」三段式：
