@@ -47,12 +47,13 @@ collector/      Python 采集器（stdlib only）
   run.py        主流程
 web/            纯静态前端（无构建、无外部依赖）
 data/           采集产物（同时作为种子数据提交）
-site/           构建产物（git 忽略，部署到 Pages）
+site/           构建产物（git 忽略，本地预览用）
 scripts/        build_site.py / serve.py
 docs/           数据契约
-.github/        collect + pages 工作流
-worker/         Cloudflare Worker（Cron Trigger 定时触发 collect）
+worker/         Cloudflare Worker 源码（线上部署与 Cron Trigger 已删除）
 ```
+
+`.github/workflows/` 已随下线删除，`collect.yml` 与 `pages.yml` 只存在于 git 历史（`git show 1929fea:.github/workflows/collect.yml`）。
 
 ## 本地运行
 
